@@ -1,31 +1,35 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/japan/",
-  "page_title": "TOP 10 on Streaming in Japan on November 29, 2026",
+  "page_title": "TOP 10 on Streaming in Japan on November 30, 2026",
   "region": "japan",
-  "date": "November 29, 2026",
-  "scraped_at_utc": "2026-11-29T22:21:09.977942+00:00",
+  "date": "November 30, 2026",
+  "scraped_at_utc": "2026-12-01T06:05:51.560744+00:00",
   "charts": [
     {
       "catalog_id": "netflix.movies",
-      "heading": "TOP Movies on Netflix in Japan on November 29, 2026",
+      "heading": "TOP Movies on Netflix in Japan on November 30, 2026",
       "category": "movies",
       "platform": "Netflix",
-      "date": "November 29, 2026",
+      "date": "November 30, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "I Don't Know You",
+          "tmdb": {
+            "id": 1628081,
+            "media_type": "movie",
+            "release_date": "2026-08-28"
+          }
+        },
+        {
+          "rank": 2,
           "title": "The Final Piece",
           "tmdb": {
             "id": 1418217,
             "media_type": "movie",
             "release_date": "2025-10-31"
           }
-        },
-        {
-          "rank": 2,
-          "title": "I Don&#39;t Know You",
-          "tmdb": null
         },
         {
           "rank": 3,
@@ -47,15 +51,6 @@
         },
         {
           "rank": 5,
-          "title": "I Am Kirishima",
-          "tmdb": {
-            "id": 1442021,
-            "media_type": "movie",
-            "release_date": "2025-07-04"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Men of Plastic",
           "tmdb": {
             "id": 717090,
@@ -64,7 +59,7 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 6,
           "title": "HIGUMA!! The Killer Bear",
           "tmdb": {
             "id": 1559125,
@@ -73,12 +68,21 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Steps",
+          "rank": 7,
+          "title": "Bad Boys: The Movie",
           "tmdb": {
-            "id": 1595124,
+            "id": 1482240,
             "media_type": "movie",
-            "release_date": "2026-11-20"
+            "release_date": "2025-05-30"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "I Am Kirishima",
+          "tmdb": {
+            "id": 1442021,
+            "media_type": "movie",
+            "release_date": "2025-07-04"
           }
         },
         {
@@ -92,34 +96,25 @@
         },
         {
           "rank": 10,
-          "title": "Bad Boys: The Movie",
+          "title": "Kaneko's Commissary",
           "tmdb": {
-            "id": 1482240,
+            "id": 1339611,
             "media_type": "movie",
-            "release_date": "2025-05-30"
+            "release_date": "2025-05-16"
           }
         }
       ]
     },
     {
       "catalog_id": "netflix.series",
-      "heading": "TOP TV Shows on Netflix in Japan on November 29, 2026",
+      "heading": "TOP TV Shows on Netflix in Japan on November 30, 2026",
       "category": "tv shows",
       "platform": "Netflix",
-      "date": "November 29, 2026",
+      "date": "November 30, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "LOST10",
-          "tmdb": {
-            "id": 329490,
-            "media_type": "tv",
-            "release_date": "2026-10-16"
-          }
-        },
-        {
-          "rank": 2,
           "title": "ピクチャログ ー ESCAPE from 大喜利 LABYRINTH ー",
           "tmdb": {
             "id": 343634,
@@ -128,21 +123,30 @@
           }
         },
         {
-          "rank": 3,
-          "title": "The Apothecary Diaries",
-          "tmdb": {
-            "id": 220542,
-            "media_type": "tv",
-            "release_date": "2023-10-22"
-          }
-        },
-        {
-          "rank": 4,
+          "rank": 2,
           "title": "Fool Night",
           "tmdb": {
             "id": 326247,
             "media_type": "tv",
             "release_date": "2026-11-26"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "LOST10",
+          "tmdb": {
+            "id": 329490,
+            "media_type": "tv",
+            "release_date": "2026-10-16"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "The Apothecary Diaries",
+          "tmdb": {
+            "id": 220542,
+            "media_type": "tv",
+            "release_date": "2023-10-22"
           }
         },
         {
@@ -152,20 +156,20 @@
         },
         {
           "rank": 6,
-          "title": "Firefly Wedding",
-          "tmdb": {
-            "id": 320909,
-            "media_type": "tv",
-            "release_date": "2026-10-09"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Extraordinary Attorney Minami",
           "tmdb": {
             "id": 332713,
             "media_type": "tv",
             "release_date": "2026-10-19"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Bones of Steel",
+          "tmdb": {
+            "id": 104033,
+            "media_type": "tv",
+            "release_date": "2020-04-18"
           }
         },
         {
@@ -179,30 +183,30 @@
         },
         {
           "rank": 9,
-          "title": "Bones of Steel",
-          "tmdb": {
-            "id": 104033,
-            "media_type": "tv",
-            "release_date": "2020-04-18"
-          }
-        },
-        {
-          "rank": 10,
           "title": "Last One Standing",
           "tmdb": {
             "id": 157926,
             "media_type": "tv",
             "release_date": "2022-03-08"
           }
+        },
+        {
+          "rank": 10,
+          "title": "Firefly Wedding",
+          "tmdb": {
+            "id": 320909,
+            "media_type": "tv",
+            "release_date": "2026-10-09"
+          }
         }
       ]
     },
     {
       "catalog_id": "netflix.kids-movies",
-      "heading": "TOP Kids Movies on Netflix in Japan on November 29, 2026",
+      "heading": "TOP Kids Movies on Netflix in Japan on November 30, 2026",
       "category": "kids movies",
       "platform": "Netflix",
-      "date": "November 29, 2026",
+      "date": "November 30, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -261,15 +265,6 @@
         },
         {
           "rank": 7,
-          "title": "KPop Demon Hunters",
-          "tmdb": {
-            "id": 803796,
-            "media_type": "movie",
-            "release_date": "2025-06-20"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Crayon Shin-chan: Very Tasty! B-class Gourmet Survival!!",
           "tmdb": {
             "id": 163786,
@@ -278,7 +273,7 @@
           }
         },
         {
-          "rank": 9,
+          "rank": 8,
           "title": "Sore Ike! Anpanman: Chapon no Hero!",
           "tmdb": {
             "id": 1504914,
@@ -287,22 +282,31 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Go! Anpanman: Nyanii of the Country of Dream Cats",
+          "rank": 9,
+          "title": "KPop Demon Hunters",
           "tmdb": {
-            "id": 390950,
+            "id": 803796,
             "media_type": "movie",
-            "release_date": "2004-07-14"
+            "release_date": "2025-06-20"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Crayon Shin-chan: The Legend Called: Dance! Amigo!",
+          "tmdb": {
+            "id": 128883,
+            "media_type": "movie",
+            "release_date": "2006-04-15"
           }
         }
       ]
     },
     {
       "catalog_id": "netflix.kids-tv-shows",
-      "heading": "TOP Kids TV Shows on Netflix in Japan on November 29, 2026",
+      "heading": "TOP Kids TV Shows on Netflix in Japan on November 30, 2026",
       "category": "kids tv shows",
       "platform": "Netflix",
-      "date": "November 29, 2026",
+      "date": "November 30, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -357,20 +361,20 @@
         },
         {
           "rank": 7,
-          "title": "Sheriff Labrador",
-          "tmdb": {
-            "id": 219799,
-            "media_type": "tv",
-            "release_date": "2022-10-20"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Nontan",
           "tmdb": {
             "id": 305493,
             "media_type": "tv",
             "release_date": "1992-01-01"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Sheriff Labrador",
+          "tmdb": {
+            "id": 219799,
+            "media_type": "tv",
+            "release_date": "2022-10-20"
           }
         },
         {
@@ -384,21 +388,21 @@
         },
         {
           "rank": 10,
-          "title": "Haikyu!!",
+          "title": "Salish's 12 Games of Christmas",
           "tmdb": {
-            "id": 60863,
+            "id": 341600,
             "media_type": "tv",
-            "release_date": "2014-04-06"
+            "release_date": "2026-11-28"
           }
         }
       ]
     },
     {
       "catalog_id": "disney.overall",
-      "heading": "TOP Overall on Disney+ in Japan on November 29, 2026",
+      "heading": "TOP Overall on Disney+ in Japan on November 30, 2026",
       "category": "overall",
       "platform": "Disney+",
-      "date": "November 29, 2026",
+      "date": "November 30, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -457,15 +461,6 @@
         },
         {
           "rank": 7,
-          "title": "Mickey and Minnie Wish Upon a Christmas",
-          "tmdb": {
-            "id": 864390,
-            "media_type": "movie",
-            "release_date": "2021-12-02"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Home Alone",
           "tmdb": {
             "id": 65282,
@@ -474,7 +469,7 @@
           }
         },
         {
-          "rank": 9,
+          "rank": 8,
           "title": "Toy Story That Time Forgot",
           "tmdb": {
             "id": 256835,
@@ -483,40 +478,49 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Mickey and the Very Many Christmases",
+          "rank": 9,
+          "title": "Mickey and Minnie Wish Upon a Christmas",
           "tmdb": {
-            "id": 1389038,
+            "id": 864390,
             "media_type": "movie",
-            "release_date": "2024-12-01"
+            "release_date": "2021-12-02"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "The Perfect Lie",
+          "tmdb": {
+            "id": 307478,
+            "media_type": "tv",
+            "release_date": "2026-10-30"
           }
         }
       ]
     },
     {
       "catalog_id": "disney.movies",
-      "heading": "TOP Movies on Disney+ in Japan on November 29, 2026",
+      "heading": "TOP Movies on Disney+ in Japan on November 30, 2026",
       "category": "movies",
       "platform": "Disney+",
-      "date": "November 29, 2026",
+      "date": "November 30, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Mickey's Home Alone",
-          "tmdb": {
-            "id": 1715686,
-            "media_type": "movie",
-            "release_date": "2026-11-26"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Toy Story 5",
           "tmdb": {
             "id": 1084244,
             "media_type": "movie",
             "release_date": "2026-06-17"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "Mickey's Home Alone",
+          "tmdb": {
+            "id": 1715686,
+            "media_type": "movie",
+            "release_date": "2026-11-26"
           }
         },
         {
@@ -566,20 +570,20 @@
         },
         {
           "rank": 8,
+          "title": "Thunderbolts*",
+          "tmdb": {
+            "id": 986056,
+            "media_type": "movie",
+            "release_date": "2025-04-30"
+          }
+        },
+        {
+          "rank": 9,
           "title": "X-Men",
           "tmdb": {
             "id": 36657,
             "media_type": "movie",
             "release_date": "2000-07-13"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "X2: X-Men United",
-          "tmdb": {
-            "id": 36658,
-            "media_type": "movie",
-            "release_date": "2003-04-27"
           }
         },
         {
@@ -595,10 +599,10 @@
     },
     {
       "catalog_id": "disney.series",
-      "heading": "TOP TV Shows on Disney+ in Japan on November 29, 2026",
+      "heading": "TOP TV Shows on Disney+ in Japan on November 30, 2026",
       "category": "tv shows",
       "platform": "Disney+",
-      "date": "November 29, 2026",
+      "date": "November 30, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -675,11 +679,11 @@
         },
         {
           "rank": 9,
-          "title": "Firefly Wedding",
+          "title": "Blue Box",
           "tmdb": {
-            "id": 320909,
+            "id": 207347,
             "media_type": "tv",
-            "release_date": "2026-10-09"
+            "release_date": "2024-10-03"
           }
         },
         {
@@ -695,14 +699,23 @@
     },
     {
       "catalog_id": "amazon-prime.overall",
-      "heading": "TOP Overall on Amazon Prime in Japan on November 29, 2026",
+      "heading": "TOP Overall on Amazon Prime in Japan on November 30, 2026",
       "category": "overall",
       "platform": "Amazon Prime",
-      "date": "November 29, 2026",
+      "date": "November 30, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "A Tale of the Secret Saint",
+          "tmdb": {
+            "id": 285899,
+            "media_type": "tv",
+            "release_date": "2026-10-03"
+          }
+        },
+        {
+          "rank": 2,
           "title": "The Apothecary Diaries",
           "tmdb": {
             "id": 220542,
@@ -711,30 +724,21 @@
           }
         },
         {
-          "rank": 2,
+          "rank": 3,
+          "title": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!",
+          "tmdb": {
+            "id": 313068,
+            "media_type": "tv",
+            "release_date": "2026-10-05"
+          }
+        },
+        {
+          "rank": 4,
           "title": "Firefly Wedding",
           "tmdb": {
             "id": 320909,
             "media_type": "tv",
             "release_date": "2026-10-09"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
-          "tmdb": {
-            "id": 313346,
-            "media_type": "tv",
-            "release_date": "2026-10-07"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Complete Close-Up Documentary Godzilla Minus Zero: Takashi Yamazaki, Beyond Surprising the World",
-          "tmdb": {
-            "id": 1843479,
-            "media_type": "movie",
-            "release_date": "2026-11-27"
           }
         },
         {
@@ -748,6 +752,15 @@
         },
         {
           "rank": 6,
+          "title": "Shelter",
+          "tmdb": {
+            "id": 1290821,
+            "media_type": "movie",
+            "release_date": "2026-01-28"
+          }
+        },
+        {
+          "rank": 7,
           "title": "ROCK PAPER LANDMINE",
           "tmdb": {
             "id": 332683,
@@ -756,7 +769,44 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 8,
+          "title": "Blue Box",
+          "tmdb": {
+            "id": 207347,
+            "media_type": "tv",
+            "release_date": "2024-10-03"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+          "tmdb": {
+            "id": 313346,
+            "media_type": "tv",
+            "release_date": "2026-10-07"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Full Clearing Another World Under a Goddess with Zero Believers",
+          "tmdb": {
+            "id": 288588,
+            "media_type": "tv",
+            "release_date": "2026-10-11"
+          }
+        }
+      ]
+    },
+    {
+      "catalog_id": "amazon-prime.movies",
+      "heading": "TOP Movies on Amazon Prime in Japan on November 30, 2026",
+      "category": "movies",
+      "platform": "Amazon Prime",
+      "date": "November 30, 2026",
+      "title_count": 10,
+      "entries": [
+        {
+          "rank": 1,
           "title": "Shelter",
           "tmdb": {
             "id": 1290821,
@@ -765,44 +815,16 @@
           }
         },
         {
-          "rank": 8,
-          "title": "The Apothecary Diaries",
+          "rank": 2,
+          "title": "Magical Secret Tour",
           "tmdb": {
-            "id": 220542,
-            "media_type": "tv",
-            "release_date": "2023-10-22"
+            "id": 1624812,
+            "media_type": "movie",
+            "release_date": "2026-06-19"
           }
         },
         {
-          "rank": 9,
-          "title": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet from My Cunning Fiancé",
-          "tmdb": {
-            "id": 303060,
-            "media_type": "tv",
-            "release_date": "2026-10-04"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "The Ramparts of Ice",
-          "tmdb": {
-            "id": 283428,
-            "media_type": "tv",
-            "release_date": "2026-04-02"
-          }
-        }
-      ]
-    },
-    {
-      "catalog_id": "amazon-prime.movies",
-      "heading": "TOP Movies on Amazon Prime in Japan on November 29, 2026",
-      "category": "movies",
-      "platform": "Amazon Prime",
-      "date": "November 29, 2026",
-      "title_count": 10,
-      "entries": [
-        {
-          "rank": 1,
+          "rank": 3,
           "title": "Complete Close-Up Documentary Godzilla Minus Zero: Takashi Yamazaki, Beyond Surprising the World",
           "tmdb": {
             "id": 1843479,
@@ -811,30 +833,12 @@
           }
         },
         {
-          "rank": 2,
-          "title": "Shelter",
-          "tmdb": {
-            "id": 1290821,
-            "media_type": "movie",
-            "release_date": "2026-01-28"
-          }
-        },
-        {
-          "rank": 3,
+          "rank": 4,
           "title": "Sakamoto Days",
           "tmdb": {
             "id": 1548708,
             "media_type": "movie",
             "release_date": "2026-04-29"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Magical Secret Tour",
-          "tmdb": {
-            "id": 1624812,
-            "media_type": "movie",
-            "release_date": "2026-06-19"
           }
         },
         {
@@ -866,15 +870,6 @@
         },
         {
           "rank": 8,
-          "title": "Godzilla: Resurgence",
-          "tmdb": {
-            "id": 315011,
-            "media_type": "movie",
-            "release_date": "2016-07-29"
-          }
-        },
-        {
-          "rank": 9,
           "title": "A Minecraft Movie",
           "tmdb": {
             "id": 950387,
@@ -883,22 +878,31 @@
           }
         },
         {
-          "rank": 10,
+          "rank": 9,
           "title": "28 Years Later: The Bone Temple",
           "tmdb": {
             "id": 1272837,
             "media_type": "movie",
             "release_date": "2026-01-14"
           }
+        },
+        {
+          "rank": 10,
+          "title": "Exit 8",
+          "tmdb": {
+            "id": 1408208,
+            "media_type": "movie",
+            "release_date": "2025-08-03"
+          }
         }
       ]
     },
     {
       "catalog_id": "amazon-prime.series",
-      "heading": "TOP TV Shows on Amazon Prime in Japan on November 29, 2026",
+      "heading": "TOP TV Shows on Amazon Prime in Japan on November 30, 2026",
       "category": "tv shows",
       "platform": "Amazon Prime",
-      "date": "November 29, 2026",
+      "date": "November 30, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -921,29 +925,29 @@
         },
         {
           "rank": 3,
-          "title": "Firefly Wedding",
+          "title": "Overgeared",
           "tmdb": {
-            "id": 320909,
+            "id": 324502,
             "media_type": "tv",
-            "release_date": "2026-10-09"
+            "release_date": "2026-10-02"
           }
         },
         {
           "rank": 4,
-          "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
-          "tmdb": {
-            "id": 313346,
-            "media_type": "tv",
-            "release_date": "2026-10-07"
-          }
-        },
-        {
-          "rank": 5,
           "title": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!",
           "tmdb": {
             "id": 313068,
             "media_type": "tv",
             "release_date": "2026-10-05"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Blue Box",
+          "tmdb": {
+            "id": 207347,
+            "media_type": "tv",
+            "release_date": "2024-10-03"
           }
         },
         {
@@ -957,20 +961,20 @@
         },
         {
           "rank": 7,
+          "title": "Firefly Wedding",
+          "tmdb": {
+            "id": 320909,
+            "media_type": "tv",
+            "release_date": "2026-10-09"
+          }
+        },
+        {
+          "rank": 8,
           "title": "ROCK PAPER LANDMINE",
           "tmdb": {
             "id": 332683,
             "media_type": "tv",
             "release_date": "2026-11-13"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "The Apothecary Diaries",
-          "tmdb": {
-            "id": 220542,
-            "media_type": "tv",
-            "release_date": "2023-10-22"
           }
         },
         {
@@ -984,21 +988,21 @@
         },
         {
           "rank": 10,
-          "title": "Full Clearing Another World Under a Goddess with Zero Believers",
+          "title": "The Apothecary Diaries",
           "tmdb": {
-            "id": 288588,
+            "id": 220542,
             "media_type": "tv",
-            "release_date": "2026-10-11"
+            "release_date": "2023-10-22"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.movies",
-      "heading": "TOP Movies on Apple TV in Japan on November 29, 2026",
+      "heading": "TOP Movies on Apple TV in Japan on November 30, 2026",
       "category": "movies",
       "platform": "Apple TV",
-      "date": "November 29, 2026",
+      "date": "November 30, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1021,20 +1025,20 @@
         },
         {
           "rank": 3,
-          "title": "Sunshine",
-          "tmdb": {
-            "id": 1272,
-            "media_type": "movie",
-            "release_date": "2007-04-05"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Wolfs",
           "tmdb": {
             "id": 877817,
             "media_type": "movie",
             "release_date": "2024-09-20"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Sunshine",
+          "tmdb": {
+            "id": 1272,
+            "media_type": "movie",
+            "release_date": "2007-04-05"
           }
         },
         {
@@ -1095,10 +1099,10 @@
     },
     {
       "catalog_id": "apple-tv.series",
-      "heading": "TOP TV Shows on Apple TV in Japan on November 29, 2026",
+      "heading": "TOP TV Shows on Apple TV in Japan on November 30, 2026",
       "category": "tv shows",
       "platform": "Apple TV",
-      "date": "November 29, 2026",
+      "date": "November 30, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1130,20 +1134,20 @@
         },
         {
           "rank": 4,
-          "title": "Stick",
-          "tmdb": {
-            "id": 248830,
-            "media_type": "tv",
-            "release_date": "2025-06-03"
-          }
-        },
-        {
-          "rank": 5,
           "title": "Ted Lasso",
           "tmdb": {
             "id": 97546,
             "media_type": "tv",
             "release_date": "2020-08-14"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Stick",
+          "tmdb": {
+            "id": 248830,
+            "media_type": "tv",
+            "release_date": "2025-06-03"
           }
         },
         {
@@ -1166,20 +1170,20 @@
         },
         {
           "rank": 8,
-          "title": "Severance",
-          "tmdb": {
-            "id": 95396,
-            "media_type": "tv",
-            "release_date": "2022-02-17"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Monarch: Legacy of Monsters",
           "tmdb": {
             "id": 202411,
             "media_type": "tv",
             "release_date": "2023-11-16"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Severance",
+          "tmdb": {
+            "id": 95396,
+            "media_type": "tv",
+            "release_date": "2022-02-17"
           }
         },
         {
@@ -1195,10 +1199,10 @@
     },
     {
       "catalog_id": "apple-tv.overall",
-      "heading": "TOP Overall (from Amazon Channels) on Apple TV in Japan on November 29, 2026",
+      "heading": "TOP Overall (from Amazon Channels) on Apple TV in Japan on November 30, 2026",
       "category": "overall",
       "platform": "Apple TV",
-      "date": "November 29, 2026",
+      "date": "November 30, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1212,15 +1216,6 @@
         },
         {
           "rank": 2,
-          "title": "Nocturne",
-          "tmdb": {
-            "id": 292741,
-            "media_type": "tv",
-            "release_date": "2026-10-29"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Way of the Warrior Kid",
           "tmdb": {
             "id": 1280115,
@@ -1229,12 +1224,21 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 3,
           "title": "F1",
           "tmdb": {
             "id": 911430,
             "media_type": "movie",
             "release_date": "2025-06-25"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Nocturne",
+          "tmdb": {
+            "id": 292741,
+            "media_type": "tv",
+            "release_date": "2026-10-29"
           }
         },
         {
@@ -1257,15 +1261,6 @@
         },
         {
           "rank": 7,
-          "title": "The Gorge",
-          "tmdb": {
-            "id": 950396,
-            "media_type": "movie",
-            "release_date": "2025-02-13"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Matchbox",
           "tmdb": {
             "id": 47106,
@@ -1274,7 +1269,7 @@
           }
         },
         {
-          "rank": 9,
+          "rank": 8,
           "title": "Black Bird",
           "tmdb": {
             "id": 155537,
@@ -1283,22 +1278,31 @@
           }
         },
         {
-          "rank": 10,
-          "title": "The Last Frontier",
+          "rank": 9,
+          "title": "The Family Plan 2",
           "tmdb": {
-            "id": 221079,
+            "id": 1363123,
+            "media_type": "movie",
+            "release_date": "2025-11-11"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Masters of the Air",
+          "tmdb": {
+            "id": 46518,
             "media_type": "tv",
-            "release_date": "2025-10-09"
+            "release_date": "2024-01-25"
           }
         }
       ]
     },
     {
       "catalog_id": "amazon.movies",
-      "heading": "TOP Movies on Amazon in Japan on November 29, 2026",
+      "heading": "TOP Movies on Amazon in Japan on November 30, 2026",
       "category": "movies",
       "platform": "Amazon",
-      "date": "November 29, 2026",
+      "date": "November 30, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1330,6 +1334,15 @@
         },
         {
           "rank": 4,
+          "title": "Sing 2",
+          "tmdb": {
+            "id": 438695,
+            "media_type": "movie",
+            "release_date": "2021-12-01"
+          }
+        },
+        {
+          "rank": 5,
           "title": "The Super Mario Galaxy Movie",
           "tmdb": {
             "id": 1226863,
@@ -1338,7 +1351,7 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 6,
           "title": "Minions & Monsters",
           "tmdb": {
             "id": 1315772,
@@ -1347,7 +1360,7 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 7,
           "title": "The Devil Wears Prada 2",
           "tmdb": {
             "id": 1314481,
@@ -1356,7 +1369,7 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 8,
           "title": "Michael",
           "tmdb": {
             "id": 936075,
@@ -1365,40 +1378,31 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Kamen Rider ZEZTZ: Farewell Mission",
-          "tmdb": {
-            "id": 1659696,
-            "media_type": "movie",
-            "release_date": "2026-07-24"
-          }
-        },
-        {
           "rank": 9,
-          "title": "Doctor Dolittle",
+          "title": "PAW Patrol: The Dino Movie",
           "tmdb": {
-            "id": 3050,
+            "id": 1185806,
             "media_type": "movie",
-            "release_date": "1998-06-26"
+            "release_date": "2026-07-23"
           }
         },
         {
           "rank": 10,
-          "title": "Muroi Shinji: Stay Alive",
+          "title": "Home Alone",
           "tmdb": {
-            "id": 1285375,
+            "id": 771,
             "media_type": "movie",
-            "release_date": "2024-11-15"
+            "release_date": "1990-11-16"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv-store.movies",
-      "heading": "TOP Movies on Apple TV Store in Japan on November 29, 2026",
+      "heading": "TOP Movies on Apple TV Store in Japan on November 30, 2026",
       "category": "movies",
       "platform": "Apple TV Store",
-      "date": "November 29, 2026",
+      "date": "November 30, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1421,20 +1425,20 @@
         },
         {
           "rank": 3,
-          "title": "Toy Story 5",
-          "tmdb": {
-            "id": 1084244,
-            "media_type": "movie",
-            "release_date": "2026-06-17"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Heart of the Beast",
           "tmdb": {
             "id": 1263337,
             "media_type": "movie",
             "release_date": "2026-09-23"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Toy Story 5",
+          "tmdb": {
+            "id": 1084244,
+            "media_type": "movie",
+            "release_date": "2026-06-17"
           }
         },
         {
@@ -1448,15 +1452,6 @@
         },
         {
           "rank": 6,
-          "title": "Hidden Figures",
-          "tmdb": {
-            "id": 381284,
-            "media_type": "movie",
-            "release_date": "2016-12-10"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Minions & Monsters",
           "tmdb": {
             "id": 1315772,
@@ -1465,40 +1460,49 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Scream 7",
+          "rank": 7,
+          "title": "The Lord of the Rings: The Fellowship of the Ring",
           "tmdb": {
-            "id": 1159559,
+            "id": 120,
             "media_type": "movie",
-            "release_date": "2026-02-25"
+            "release_date": "2001-12-18"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "The Devil Wears Prada 2",
+          "tmdb": {
+            "id": 1314481,
+            "media_type": "movie",
+            "release_date": "2026-04-29"
           }
         },
         {
           "rank": 9,
-          "title": "New Initial D the Movie - Legend 1: Awakening",
+          "title": "The Mandalorian and Grogu",
           "tmdb": {
-            "id": 271709,
+            "id": 1228710,
             "media_type": "movie",
-            "release_date": "2014-08-24"
+            "release_date": "2026-05-20"
           }
         },
         {
           "rank": 10,
-          "title": "New Initial D the Movie - Legend 2: Racer",
+          "title": "The Super Mario Galaxy Movie",
           "tmdb": {
-            "id": 321487,
+            "id": 1226863,
             "media_type": "movie",
-            "release_date": "2015-05-23"
+            "release_date": "2026-04-01"
           }
         }
       ]
     },
     {
       "catalog_id": "google.movies",
-      "heading": "TOP Movies on Google in Japan on November 29, 2026",
+      "heading": "TOP Movies on Google in Japan on November 30, 2026",
       "category": "movies",
       "platform": "Google",
-      "date": "November 29, 2026",
+      "date": "November 30, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1539,6 +1543,33 @@
         },
         {
           "rank": 5,
+          "title": "Hidden Figures",
+          "tmdb": {
+            "id": 381284,
+            "media_type": "movie",
+            "release_date": "2016-12-10"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Ballerina",
+          "tmdb": {
+            "id": 541671,
+            "media_type": "movie",
+            "release_date": "2025-06-04"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Woman who married into a farm family, fine fingers of a future wife",
+          "tmdb": {
+            "id": 1381067,
+            "media_type": "movie",
+            "release_date": "2024-01-01"
+          }
+        },
+        {
+          "rank": 8,
           "title": "Lady Kaga",
           "tmdb": {
             "id": 1304951,
@@ -1547,7 +1578,7 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 9,
           "title": "Godzilla Minus One",
           "tmdb": {
             "id": 940721,
@@ -1556,41 +1587,22 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Aoikai: Sensei no \"Tokubetsu Jugyou\" ni Ochita Boku",
-          "tmdb": null
-        },
-        {
-          "rank": 8,
-          "title": "青い密会 ～美人課長と新人、秘密 of 同行営業～",
-          "tmdb": null
-        },
-        {
-          "rank": 9,
-          "title": "Doctor Dolittle",
-          "tmdb": {
-            "id": 3050,
-            "media_type": "movie",
-            "release_date": "1998-06-26"
-          }
-        },
-        {
           "rank": 10,
-          "title": "Ballerina",
+          "title": "The Devil Wears Prada 2",
           "tmdb": {
-            "id": 541671,
+            "id": 1314481,
             "media_type": "movie",
-            "release_date": "2025-06-04"
+            "release_date": "2026-04-29"
           }
         }
       ]
     },
     {
       "catalog_id": "hulu-nippon.overall",
-      "heading": "TOP Overall on Hulu (Nippon) in Japan on November 29, 2026",
+      "heading": "TOP Overall on Hulu (Nippon) in Japan on November 30, 2026",
       "category": "overall",
       "platform": "Hulu (Nippon)",
-      "date": "November 29, 2026",
+      "date": "November 30, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1604,15 +1616,6 @@
         },
         {
           "rank": 2,
-          "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
-          "tmdb": {
-            "id": 313346,
-            "media_type": "tv",
-            "release_date": "2026-10-07"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Detective Conan",
           "tmdb": {
             "id": 30983,
@@ -1621,7 +1624,7 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 3,
           "title": "Downtown no Gaki no Tsukai ya Arahende!!",
           "tmdb": {
             "id": 72974,
@@ -1630,12 +1633,21 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Firefly Wedding",
+          "rank": 4,
+          "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
           "tmdb": {
-            "id": 320909,
+            "id": 313346,
             "media_type": "tv",
-            "release_date": "2026-10-09"
+            "release_date": "2026-10-07"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "The Quest",
+          "tmdb": {
+            "id": 8024,
+            "media_type": "tv",
+            "release_date": "1976-05-13"
           }
         },
         {
@@ -1649,15 +1661,6 @@
         },
         {
           "rank": 7,
-          "title": "The Quest",
-          "tmdb": {
-            "id": 8024,
-            "media_type": "tv",
-            "release_date": "1976-05-13"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
           "tmdb": {
             "id": 283692,
@@ -1666,7 +1669,7 @@
           }
         },
         {
-          "rank": 9,
+          "rank": 8,
           "title": "The Equalizer",
           "tmdb": {
             "id": 4297,
@@ -1675,40 +1678,49 @@
           }
         },
         {
-          "rank": 10,
+          "rank": 9,
           "title": "Hakone Ekiden: Our Story",
           "tmdb": {
             "id": 311955,
             "media_type": "tv",
             "release_date": "2026-10-10"
           }
+        },
+        {
+          "rank": 10,
+          "title": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World",
+          "tmdb": {
+            "id": 237150,
+            "media_type": "tv",
+            "release_date": "2024-04-07"
+          }
         }
       ]
     },
     {
       "catalog_id": "hulu-nippon.movies",
-      "heading": "TOP Movies (in English) on Hulu (Nippon) in Japan on November 29, 2026",
+      "heading": "TOP Movies (in English) on Hulu (Nippon) in Japan on November 30, 2026",
       "category": "movies",
       "platform": "Hulu (Nippon)",
-      "date": "November 29, 2026",
+      "date": "November 30, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Harry Potter and the Philosopher's Stone",
-          "tmdb": {
-            "id": 671,
-            "media_type": "movie",
-            "release_date": "2001-11-16"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Mortal Kombat II",
           "tmdb": {
             "id": 931285,
             "media_type": "movie",
             "release_date": "2026-05-06"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "Harry Potter and the Philosopher's Stone",
+          "tmdb": {
+            "id": 671,
+            "media_type": "movie",
+            "release_date": "2001-11-16"
           }
         },
         {
@@ -1758,11 +1770,11 @@
         },
         {
           "rank": 8,
-          "title": "Harry Potter and the Deathly Hallows: Part 1",
+          "title": "A Minecraft Movie",
           "tmdb": {
-            "id": 12444,
+            "id": 950387,
             "media_type": "movie",
-            "release_date": "2010-11-17"
+            "release_date": "2025-03-31"
           }
         },
         {
@@ -1776,11 +1788,11 @@
         },
         {
           "rank": 10,
-          "title": "Harry Potter and the Deathly Hallows: Part 2",
+          "title": "Harry Potter and the Deathly Hallows: Part 1",
           "tmdb": {
-            "id": 12445,
+            "id": 12444,
             "media_type": "movie",
-            "release_date": "2011-07-12"
+            "release_date": "2010-11-17"
           }
         }
       ]
@@ -1791,10 +1803,10 @@
         "id": "ja",
         "label": "Japanese"
       },
-      "heading": "TOP Movies (in Japanese) on Hulu (Nippon) in Japan on November 29, 2026",
+      "heading": "TOP Movies (in Japanese) on Hulu (Nippon) in Japan on November 30, 2026",
       "category": "movies",
       "platform": "Hulu (Nippon)",
-      "date": "November 29, 2026",
+      "date": "November 30, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1887,10 +1899,10 @@
     },
     {
       "catalog_id": "hulu-nippon.series",
-      "heading": "TOP TV Shows (in English) on Hulu (Nippon) in Japan on November 29, 2026",
+      "heading": "TOP TV Shows (in English) on Hulu (Nippon) in Japan on November 30, 2026",
       "category": "tv shows",
       "platform": "Hulu (Nippon)",
-      "date": "November 29, 2026",
+      "date": "November 30, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1958,20 +1970,20 @@
         },
         {
           "rank": 8,
+          "title": "The Hunting Party",
+          "tmdb": {
+            "id": 247723,
+            "media_type": "tv",
+            "release_date": "2025-01-19"
+          }
+        },
+        {
+          "rank": 9,
           "title": "The Walking Dead",
           "tmdb": {
             "id": 1402,
             "media_type": "tv",
             "release_date": "2010-10-31"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "The Rookie",
-          "tmdb": {
-            "id": 79744,
-            "media_type": "tv",
-            "release_date": "2018-10-16"
           }
         },
         {
@@ -1991,10 +2003,10 @@
         "id": "ja",
         "label": "Japanese"
       },
-      "heading": "TOP TV Shows (in Japanese) on Hulu (Nippon) in Japan on November 29, 2026",
+      "heading": "TOP TV Shows (in Japanese) on Hulu (Nippon) in Japan on November 30, 2026",
       "category": "tv shows",
       "platform": "Hulu (Nippon)",
-      "date": "November 29, 2026",
+      "date": "November 30, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -2035,20 +2047,20 @@
         },
         {
           "rank": 5,
-          "title": "Kamen Kyoushi",
-          "tmdb": {
-            "id": 332636,
-            "media_type": "tv",
-            "release_date": "2026-10-08"
-          }
-        },
-        {
-          "rank": 6,
           "title": "From Today, It's My Turn!!",
           "tmdb": {
             "id": 83119,
             "media_type": "tv",
             "release_date": "2018-10-13"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Kamen Kyoushi",
+          "tmdb": {
+            "id": 332636,
+            "media_type": "tv",
+            "release_date": "2026-10-08"
           }
         },
         {
@@ -2062,17 +2074,17 @@
         },
         {
           "rank": 8,
-          "title": "Captured TV Station",
-          "tmdb": null
-        },
-        {
-          "rank": 9,
           "title": "十六夜膳房",
           "tmdb": {
             "id": 334351,
             "media_type": "tv",
             "release_date": "2026-10-12"
           }
+        },
+        {
+          "rank": 9,
+          "title": "Captured TV Station",
+          "tmdb": null
         },
         {
           "rank": 10,
@@ -2091,10 +2103,10 @@
         "id": "ko",
         "label": "Korean"
       },
-      "heading": "TOP TV Shows (in Korean) on Hulu (Nippon) in Japan on November 29, 2026",
+      "heading": "TOP TV Shows (in Korean) on Hulu (Nippon) in Japan on November 30, 2026",
       "category": "tv shows",
       "platform": "Hulu (Nippon)",
-      "date": "November 29, 2026",
+      "date": "November 30, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -2126,20 +2138,20 @@
         },
         {
           "rank": 4,
-          "title": "Heo's Diner",
-          "tmdb": {
-            "id": 285872,
-            "media_type": "tv",
-            "release_date": "2025-03-24"
-          }
-        },
-        {
-          "rank": 5,
           "title": "For Eagle Brothers",
           "tmdb": {
             "id": 271890,
             "media_type": "tv",
             "release_date": "2025-02-01"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "The Legend of ShenLi",
+          "tmdb": {
+            "id": 207668,
+            "media_type": "tv",
+            "release_date": "2024-03-18"
           }
         },
         {
@@ -2153,12 +2165,8 @@
         },
         {
           "rank": 7,
-          "title": "The Legend of ShenLi",
-          "tmdb": {
-            "id": 207668,
-            "media_type": "tv",
-            "release_date": "2024-03-18"
-          }
+          "title": "Dong Yi",
+          "tmdb": null
         },
         {
           "rank": 8,
@@ -2171,8 +2179,12 @@
         },
         {
           "rank": 9,
-          "title": "Dong Yi",
-          "tmdb": null
+          "title": "Love Andante",
+          "tmdb": {
+            "id": 215003,
+            "media_type": "tv",
+            "release_date": "2024-08-07"
+          }
         },
         {
           "rank": 10,
@@ -2187,10 +2199,10 @@
     },
     {
       "catalog_id": "hulu-nippon.documentaries",
-      "heading": "TOP Documentaries on Hulu (Nippon) in Japan on November 29, 2026",
+      "heading": "TOP Documentaries on Hulu (Nippon) in Japan on November 30, 2026",
       "category": "documentaries",
       "platform": "Hulu (Nippon)",
-      "date": "November 29, 2026",
+      "date": "November 30, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -2228,15 +2240,6 @@
         },
         {
           "rank": 6,
-          "title": "Finding Harry: The Craft Behind the Magic",
-          "tmdb": {
-            "id": 1662432,
-            "media_type": "movie",
-            "release_date": "2026-04-05"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Old Enough!",
           "tmdb": {
             "id": 106322,
@@ -2245,13 +2248,22 @@
           }
         },
         {
+          "rank": 7,
+          "title": "Finding Harry: The Craft Behind the Magic",
+          "tmdb": {
+            "id": 1662432,
+            "media_type": "movie",
+            "release_date": "2026-04-05"
+          }
+        },
+        {
           "rank": 8,
-          "title": "Life Without Limits: The Isle of Man TT",
+          "title": "IDOL1ST KENTY Documentary",
           "tmdb": null
         },
         {
           "rank": 9,
-          "title": "IDOL1ST KENTY Documentary",
+          "title": "Life Without Limits: The Isle of Man TT",
           "tmdb": null
         },
         {
@@ -2267,10 +2279,10 @@
     },
     {
       "catalog_id": "hulu-nippon.entertainment-shows",
-      "heading": "TOP Entertainment Shows (in English) on Hulu (Nippon) in Japan on November 29, 2026",
+      "heading": "TOP Entertainment Shows (in English) on Hulu (Nippon) in Japan on November 30, 2026",
       "category": "entertainment shows",
       "platform": "Hulu (Nippon)",
-      "date": "November 29, 2026",
+      "date": "November 30, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -2329,24 +2341,6 @@
         },
         {
           "rank": 7,
-          "title": "Married at First Sight",
-          "tmdb": {
-            "id": 60989,
-            "media_type": "tv",
-            "release_date": "2014-07-08"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Seatbelt Psychic",
-          "tmdb": {
-            "id": 85761,
-            "media_type": "tv",
-            "release_date": "2018-07-11"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Counting Cars",
           "tmdb": {
             "id": 45669,
@@ -2355,12 +2349,30 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Atsuko Okatsuka: The Intruder",
+          "rank": 8,
+          "title": "Married at First Sight",
           "tmdb": {
-            "id": 1052393,
-            "media_type": "movie",
-            "release_date": "2022-12-10"
+            "id": 60989,
+            "media_type": "tv",
+            "release_date": "2014-07-08"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Seatbelt Psychic",
+          "tmdb": {
+            "id": 85761,
+            "media_type": "tv",
+            "release_date": "2018-07-11"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Ex on the Beach",
+          "tmdb": {
+            "id": 78976,
+            "media_type": "tv",
+            "release_date": "2018-04-19"
           }
         }
       ]
@@ -2371,10 +2383,10 @@
         "id": "ja",
         "label": "Japanese"
       },
-      "heading": "TOP Entertainment Shows (in Japanese) on Hulu (Nippon) in Japan on November 29, 2026",
+      "heading": "TOP Entertainment Shows (in Japanese) on Hulu (Nippon) in Japan on November 30, 2026",
       "category": "entertainment shows",
       "platform": "Hulu (Nippon)",
-      "date": "November 29, 2026",
+      "date": "November 30, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -2411,20 +2423,20 @@
         },
         {
           "rank": 5,
-          "title": "Shabekuri 007",
-          "tmdb": {
-            "id": 107550,
-            "media_type": "tv",
-            "release_date": "2008-07-12"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Monday Late Show",
           "tmdb": {
             "id": 103810,
             "media_type": "tv",
             "release_date": "2012-04-10"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Shabekuri 007",
+          "tmdb": {
+            "id": 107550,
+            "media_type": "tv",
+            "release_date": "2008-07-12"
           }
         },
         {
@@ -2438,12 +2450,8 @@
         },
         {
           "rank": 8,
-          "title": "Golden SixTONES",
-          "tmdb": {
-            "id": 289046,
-            "media_type": "tv",
-            "release_date": "2025-04-06"
-          }
+          "title": "CityGirl Meets CountryBoy",
+          "tmdb": null
         },
         {
           "rank": 9,
@@ -2456,17 +2464,21 @@
         },
         {
           "rank": 10,
-          "title": "Ueda to Onna ga Deepni Hoeruyoru",
-          "tmdb": null
+          "title": "金曜ミステリークラブ!!!",
+          "tmdb": {
+            "id": 319435,
+            "media_type": "tv",
+            "release_date": "2026-04-17"
+          }
         }
       ]
     },
     {
       "catalog_id": "hulu-nippon.rental-movies",
-      "heading": "TOP Rental Movies on Hulu (Nippon) in Japan on November 29, 2026",
+      "heading": "TOP Rental Movies on Hulu (Nippon) in Japan on November 30, 2026",
       "category": "rental movies",
       "platform": "Hulu (Nippon)",
-      "date": "November 29, 2026",
+      "date": "November 30, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -2498,15 +2510,6 @@
         },
         {
           "rank": 4,
-          "title": "The Super Mario Galaxy Movie",
-          "tmdb": {
-            "id": 1226863,
-            "media_type": "movie",
-            "release_date": "2026-04-01"
-          }
-        },
-        {
-          "rank": 5,
           "title": "Minions & Monsters",
           "tmdb": {
             "id": 1315772,
@@ -2515,16 +2518,7 @@
           }
         },
         {
-          "rank": 6,
-          "title": "The Devil Wears Prada 2",
-          "tmdb": {
-            "id": 1314481,
-            "media_type": "movie",
-            "release_date": "2026-04-29"
-          }
-        },
-        {
-          "rank": 7,
+          "rank": 5,
           "title": "Zootopia 2",
           "tmdb": {
             "id": 1084242,
@@ -2533,7 +2527,16 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 6,
+          "title": "The Super Mario Galaxy Movie",
+          "tmdb": {
+            "id": 1226863,
+            "media_type": "movie",
+            "release_date": "2026-04-01"
+          }
+        },
+        {
+          "rank": 7,
           "title": "The End of Oak Street",
           "tmdb": {
             "id": 1101383,
@@ -2542,12 +2545,21 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Chō Uchū Keiji Gyaban Infiniti Taiyō ga Naita Hi",
+          "rank": 8,
+          "title": "The Devil Wears Prada 2",
           "tmdb": {
-            "id": 1659702,
+            "id": 1314481,
             "media_type": "movie",
-            "release_date": "2026-07-24"
+            "release_date": "2026-04-29"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Until We Meet Again",
+          "tmdb": {
+            "id": 209572,
+            "media_type": "tv",
+            "release_date": "2016-03-07"
           }
         },
         {
@@ -2563,32 +2575,14 @@
     },
     {
       "catalog_id": "hulu-nippon.anime",
-      "heading": "TOP Anime on Hulu (Nippon) in Japan on November 29, 2026",
+      "heading": "TOP Anime on Hulu (Nippon) in Japan on November 30, 2026",
       "category": "anime",
       "platform": "Hulu (Nippon)",
-      "date": "November 29, 2026",
+      "date": "November 30, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Detective Conan",
-          "tmdb": {
-            "id": 30983,
-            "media_type": "tv",
-            "release_date": "1996-01-08"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Black Clover",
-          "tmdb": {
-            "id": 73223,
-            "media_type": "tv",
-            "release_date": "2017-10-03"
-          }
-        },
-        {
-          "rank": 3,
           "title": "The Apothecary Diaries",
           "tmdb": {
             "id": 220542,
@@ -2597,52 +2591,25 @@
           }
         },
         {
+          "rank": 2,
+          "title": "Detective Conan",
+          "tmdb": {
+            "id": 30983,
+            "media_type": "tv",
+            "release_date": "1996-01-08"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+          "tmdb": {
+            "id": 313346,
+            "media_type": "tv",
+            "release_date": "2026-10-07"
+          }
+        },
+        {
           "rank": 4,
-          "title": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World",
-          "tmdb": {
-            "id": 237150,
-            "media_type": "tv",
-            "release_date": "2024-04-07"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "The Ramparts of Ice",
-          "tmdb": {
-            "id": 283428,
-            "media_type": "tv",
-            "release_date": "2026-04-02"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Ace of Diamond",
-          "tmdb": {
-            "id": 60761,
-            "media_type": "tv",
-            "release_date": "2013-10-06"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "The Exiled Heavy Knight Knows How to Game the System",
-          "tmdb": {
-            "id": 270603,
-            "media_type": "tv",
-            "release_date": "2026-07-03"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Nia Liston: The Merciless Maiden",
-          "tmdb": {
-            "id": 312850,
-            "media_type": "tv",
-            "release_date": "2026-10-06"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
           "tmdb": {
             "id": 283692,
@@ -2651,22 +2618,67 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Isekai Office Worker: The Other World's Books Depend on the Bean Counter",
+          "rank": 5,
+          "title": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World",
           "tmdb": {
-            "id": 284495,
+            "id": 237150,
             "media_type": "tv",
-            "release_date": "2026-01-06"
+            "release_date": "2024-04-07"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "A Tale of the Secret Saint",
+          "tmdb": {
+            "id": 285899,
+            "media_type": "tv",
+            "release_date": "2026-10-03"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Black Clover",
+          "tmdb": {
+            "id": 73223,
+            "media_type": "tv",
+            "release_date": "2017-10-03"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "The Ramparts of Ice",
+          "tmdb": {
+            "id": 283428,
+            "media_type": "tv",
+            "release_date": "2026-04-02"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "The Apothecary Diaries",
+          "tmdb": {
+            "id": 220542,
+            "media_type": "tv",
+            "release_date": "2023-10-22"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Ace of Diamond",
+          "tmdb": {
+            "id": 60761,
+            "media_type": "tv",
+            "release_date": "2013-10-06"
           }
         }
       ]
     },
     {
       "catalog_id": "hulu-nippon.anime-movies",
-      "heading": "TOP Anime Movies on Hulu (Nippon) in Japan on November 29, 2026",
+      "heading": "TOP Anime Movies on Hulu (Nippon) in Japan on November 30, 2026",
       "category": "anime movies",
       "platform": "Hulu (Nippon)",
-      "date": "November 29, 2026",
+      "date": "November 30, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -2698,15 +2710,6 @@
         },
         {
           "rank": 4,
-          "title": "Minions",
-          "tmdb": {
-            "id": 211672,
-            "media_type": "movie",
-            "release_date": "2015-06-17"
-          }
-        },
-        {
-          "rank": 5,
           "title": "PAW Patrol: Jet to the Rescue",
           "tmdb": {
             "id": 743439,
@@ -2715,12 +2718,21 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 5,
           "title": "PAW Patrol: Ready, Race, Rescue!",
           "tmdb": {
             "id": 624620,
             "media_type": "movie",
             "release_date": "2019-08-02"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Minions",
+          "tmdb": {
+            "id": 211672,
+            "media_type": "movie",
+            "release_date": "2015-06-17"
           }
         },
         {
@@ -2759,10 +2771,10 @@
     },
     {
       "catalog_id": "lemino.overall",
-      "heading": "TOP Overall on Lemino in Japan on November 29, 2026",
+      "heading": "TOP Overall on Lemino in Japan on November 30, 2026",
       "category": "overall",
       "platform": "Lemino",
-      "date": "November 29, 2026",
+      "date": "November 30, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -2777,6 +2789,15 @@
         },
         {
           "rank": 3,
+          "title": "A Tale of the Secret Saint",
+          "tmdb": {
+            "id": 285899,
+            "media_type": "tv",
+            "release_date": "2026-10-03"
+          }
+        },
+        {
+          "rank": 4,
           "title": "The Apothecary Diaries",
           "tmdb": {
             "id": 220542,
@@ -2785,7 +2806,34 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 5,
+          "title": "Black Clover",
+          "tmdb": {
+            "id": 73223,
+            "media_type": "tv",
+            "release_date": "2017-10-03"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!",
+          "tmdb": {
+            "id": 313068,
+            "media_type": "tv",
+            "release_date": "2026-10-05"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Full Clearing Another World Under a Goddess with Zero Believers",
+          "tmdb": {
+            "id": 288588,
+            "media_type": "tv",
+            "release_date": "2026-10-11"
+          }
+        },
+        {
+          "rank": 8,
           "title": "Naoya Inoue vs. Junto Nakatani",
           "tmdb": {
             "id": 1647168,
@@ -2794,86 +2842,58 @@
           }
         },
         {
-          "rank": 5,
-          "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
-          "tmdb": {
-            "id": 313346,
-            "media_type": "tv",
-            "release_date": "2026-10-07"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Firefly Wedding",
-          "tmdb": {
-            "id": 320909,
-            "media_type": "tv",
-            "release_date": "2026-10-09"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "2026 Nations Championship Finals Weekend",
-          "tmdb": null
-        },
-        {
-          "rank": 8,
-          "title": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet from My Cunning Fiancé",
-          "tmdb": {
-            "id": 303060,
-            "media_type": "tv",
-            "release_date": "2026-10-04"
-          }
-        },
-        {
           "rank": 9,
-          "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+          "title": "Oh! My Guard",
           "tmdb": {
-            "id": 283692,
+            "id": 334517,
             "media_type": "tv",
-            "release_date": "2026-10-04"
+            "release_date": "2026-10-24"
           }
         },
         {
           "rank": 10,
-          "title": "SUPER BEAVER「都会のラクダ DOME TOUR 2026」",
-          "tmdb": null
+          "title": "A Returner's Magic Should Be Special",
+          "tmdb": {
+            "id": 230050,
+            "media_type": "tv",
+            "release_date": "2023-10-08"
+          }
         }
       ]
     },
     {
       "catalog_id": "lemino.entertainment-shows",
-      "heading": "TOP Entertainment Shows on Lemino in Japan on November 29, 2026",
+      "heading": "TOP Entertainment Shows on Lemino in Japan on November 30, 2026",
       "category": "entertainment shows",
       "platform": "Lemino",
-      "date": "November 29, 2026",
+      "date": "November 30, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Red Light Elegy",
+          "title": "東京パソコンクラブ 〜プログラミング女子のゼロからゲーム作り〜",
           "tmdb": {
-            "id": 332635,
+            "id": 250824,
             "media_type": "tv",
-            "release_date": "2026-10-09"
+            "release_date": "2022-04-16"
           }
         },
         {
           "rank": 2,
-          "title": "Wakako Zake",
-          "tmdb": {
-            "id": 110397,
-            "media_type": "tv",
-            "release_date": "2015-01-08"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Achikochi Audrey",
           "tmdb": {
             "id": 123945,
             "media_type": "tv",
             "release_date": "2019-10-06"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Wakako Zake",
+          "tmdb": {
+            "id": 110397,
+            "media_type": "tv",
+            "release_date": "2015-01-08"
           }
         },
         {
@@ -2883,15 +2903,6 @@
         },
         {
           "rank": 5,
-          "title": "まめとむぎ",
-          "tmdb": {
-            "id": 333357,
-            "media_type": "tv",
-            "release_date": "2026-10-03"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Life Trade",
           "tmdb": {
             "id": 333359,
@@ -2900,17 +2911,26 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Niketsu!!",
+          "rank": 6,
+          "title": "まめとむぎ",
           "tmdb": {
-            "id": 111158,
+            "id": 333357,
             "media_type": "tv",
-            "release_date": "2008-10-08"
+            "release_date": "2026-10-03"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Complicated SUMMERS2",
+          "tmdb": {
+            "id": 45908,
+            "media_type": "tv",
+            "release_date": null
           }
         },
         {
           "rank": 8,
-          "title": "Kodoku no gurume",
+          "title": "Audrey Kasuga's self-funded 1000-yen drinking adventure in an unfamiliar town",
           "tmdb": null
         },
         {
@@ -2935,10 +2955,10 @@
     },
     {
       "catalog_id": "u-next.overall",
-      "heading": "TOP Overall on U-Next in Japan on November 29, 2026",
+      "heading": "TOP Overall on U-Next in Japan on November 30, 2026",
       "category": "overall",
       "platform": "U-Next",
-      "date": "November 29, 2026",
+      "date": "November 30, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -3031,10 +3051,10 @@
     },
     {
       "catalog_id": "u-next.movies",
-      "heading": "TOP Movies on U-Next in Japan on November 29, 2026",
+      "heading": "TOP Movies on U-Next in Japan on November 30, 2026",
       "category": "movies",
       "platform": "U-Next",
-      "date": "November 29, 2026",
+      "date": "November 30, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -3131,10 +3151,10 @@
     },
     {
       "catalog_id": "u-next.series",
-      "heading": "TOP TV Shows on U-Next in Japan on November 29, 2026",
+      "heading": "TOP TV Shows on U-Next in Japan on November 30, 2026",
       "category": "tv shows",
       "platform": "U-Next",
-      "date": "November 29, 2026",
+      "date": "November 30, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -3227,10 +3247,10 @@
     },
     {
       "catalog_id": "u-next.entertainment-shows",
-      "heading": "TOP Entertainment Shows on U-Next in Japan on November 29, 2026",
+      "heading": "TOP Entertainment Shows on U-Next in Japan on November 30, 2026",
       "category": "entertainment shows",
       "platform": "U-Next",
-      "date": "November 29, 2026",
+      "date": "November 30, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -3323,10 +3343,10 @@
     },
     {
       "catalog_id": "u-next.anime",
-      "heading": "TOP Anime on U-Next in Japan on November 29, 2026",
+      "heading": "TOP Anime on U-Next in Japan on November 30, 2026",
       "category": "anime",
       "platform": "U-Next",
-      "date": "November 29, 2026",
+      "date": "November 30, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -3423,10 +3443,10 @@
     },
     {
       "catalog_id": "amazon-channels.overall",
-      "heading": "TOP Overall (from Amazon Channels) on Amazon Channels in Japan on November 29, 2026",
+      "heading": "TOP Overall (from Amazon Channels) on Amazon Channels in Japan on November 30, 2026",
       "category": "overall",
       "platform": "Amazon Channels",
-      "date": "November 29, 2026",
+      "date": "November 30, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -3523,86 +3543,14 @@
     },
     {
       "catalog_id": "telasa.overall",
-      "heading": "TOP Overall on Telasa in Japan on November 29, 2026",
+      "heading": "TOP Overall on Telasa in Japan on November 30, 2026",
       "category": "overall",
       "platform": "Telasa",
-      "date": "November 29, 2026",
+      "date": "November 30, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "The Apothecary Diaries Movie",
-          "tmdb": {
-            "id": 1566920,
-            "media_type": "movie",
-            "release_date": "2026-12-11"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "The Nurse X",
-          "tmdb": {
-            "id": 334253,
-            "media_type": "tv",
-            "release_date": "2026-10-22"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
-          "tmdb": {
-            "id": 313346,
-            "media_type": "tv",
-            "release_date": "2026-10-07"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "AIBOU: Tokyo Detective Duo",
-          "tmdb": {
-            "id": 40663,
-            "media_type": "tv",
-            "release_date": "2002-10-09"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
-          "tmdb": {
-            "id": 283692,
-            "media_type": "tv",
-            "release_date": "2026-10-04"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Shadows of the Ten Ninja",
-          "tmdb": {
-            "id": 332649,
-            "media_type": "tv",
-            "release_date": "2026-10-23"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Naniwa Danshi-no Gyakuten Danshi",
-          "tmdb": {
-            "id": 124111,
-            "media_type": "tv",
-            "release_date": "2021-04-17"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Genjibu House",
-          "tmdb": {
-            "id": 337082,
-            "media_type": "tv",
-            "release_date": "2026-10-02"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Acchi Kocchi Aぇ!",
           "tmdb": {
             "id": 254204,
@@ -3611,22 +3559,94 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet from My Cunning Fiancé",
+          "rank": 2,
+          "title": "はだかんぼうたち",
           "tmdb": {
-            "id": 303060,
+            "id": 333068,
             "media_type": "tv",
-            "release_date": "2026-10-04"
+            "release_date": "2026-10-03"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "A Tale of the Secret Saint",
+          "tmdb": {
+            "id": 285899,
+            "media_type": "tv",
+            "release_date": "2026-10-03"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Full Clearing Another World Under a Goddess with Zero Believers",
+          "tmdb": {
+            "id": 288588,
+            "media_type": "tv",
+            "release_date": "2026-10-11"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Kamen Rider MY-TH",
+          "tmdb": {
+            "id": 318445,
+            "media_type": "tv",
+            "release_date": "2026-09-06"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Naniwa Danshi-no Gyakuten Danshi",
+          "tmdb": {
+            "id": 124111,
+            "media_type": "tv",
+            "release_date": "2021-04-17"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "The Nurse X",
+          "tmdb": {
+            "id": 334253,
+            "media_type": "tv",
+            "release_date": "2026-10-22"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "アイ＝ラブ！げーみんぐ",
+          "tmdb": {
+            "id": 304077,
+            "media_type": "tv",
+            "release_date": "2022-10-08"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "AIBOU: Tokyo Detective Duo",
+          "tmdb": {
+            "id": 40663,
+            "media_type": "tv",
+            "release_date": "2002-10-09"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "あにいもうと",
+          "tmdb": {
+            "id": 334856,
+            "media_type": "tv",
+            "release_date": "2026-10-17"
           }
         }
       ]
     },
     {
       "catalog_id": "telasa.movies",
-      "heading": "TOP Movies on Telasa in Japan on November 29, 2026",
+      "heading": "TOP Movies on Telasa in Japan on November 30, 2026",
       "category": "movies",
       "platform": "Telasa",
-      "date": "November 29, 2026",
+      "date": "November 30, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -3649,15 +3669,6 @@
         },
         {
           "rank": 3,
-          "title": "Déja vu",
-          "tmdb": {
-            "id": 7551,
-            "media_type": "movie",
-            "release_date": "2006-11-22"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Unstoppable",
           "tmdb": {
             "id": 44048,
@@ -3666,16 +3677,16 @@
           }
         },
         {
-          "rank": 5,
-          "title": "The Martian",
+          "rank": 4,
+          "title": "Déja vu",
           "tmdb": {
-            "id": 286217,
+            "id": 7551,
             "media_type": "movie",
-            "release_date": "2015-09-30"
+            "release_date": "2006-11-22"
           }
         },
         {
-          "rank": 6,
+          "rank": 5,
           "title": "The Day After Tomorrow",
           "tmdb": {
             "id": 435,
@@ -3684,7 +3695,7 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 6,
           "title": "Love in the Big City",
           "tmdb": {
             "id": 1154154,
@@ -3693,12 +3704,21 @@
           }
         },
         {
-          "rank": 8,
-          "title": "The Amateur",
+          "rank": 7,
+          "title": "The Martian",
           "tmdb": {
-            "id": 1087891,
+            "id": 286217,
             "media_type": "movie",
-            "release_date": "2025-04-09"
+            "release_date": "2015-09-30"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "AVP: Alien vs. Predator",
+          "tmdb": {
+            "id": 395,
+            "media_type": "movie",
+            "release_date": "2004-08-12"
           }
         },
         {
@@ -3712,11 +3732,11 @@
         },
         {
           "rank": 10,
-          "title": "The Fifth Element",
+          "title": "American Star",
           "tmdb": {
-            "id": 18,
+            "id": 1170824,
             "media_type": "movie",
-            "release_date": "1997-05-02"
+            "release_date": "2024-01-26"
           }
         }
       ]
@@ -3727,10 +3747,10 @@
         "id": "ja",
         "label": "Japanese"
       },
-      "heading": "TOP Movies (in Japanese) on Telasa in Japan on November 29, 2026",
+      "heading": "TOP Movies (in Japanese) on Telasa in Japan on November 30, 2026",
       "category": "movies",
       "platform": "Telasa",
-      "date": "November 29, 2026",
+      "date": "November 30, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -3753,15 +3773,6 @@
         },
         {
           "rank": 3,
-          "title": "Kaiji: The Ultimate Gambler",
-          "tmdb": {
-            "id": 37961,
-            "media_type": "movie",
-            "release_date": "2009-10-10"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Kaiji: Final Game",
           "tmdb": {
             "id": 663509,
@@ -3770,12 +3781,21 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 4,
           "title": "Killing",
           "tmdb": {
             "id": 531753,
             "media_type": "movie",
             "release_date": "2018-10-08"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Kaiji: The Ultimate Gambler",
+          "tmdb": {
+            "id": 37961,
+            "media_type": "movie",
+            "release_date": "2009-10-10"
           }
         },
         {
@@ -3789,11 +3809,11 @@
         },
         {
           "rank": 7,
-          "title": "AIBOU: The Movie II",
+          "title": "Doctor X: The Movie Final",
           "tmdb": {
-            "id": 439056,
+            "id": 1306434,
             "media_type": "movie",
-            "release_date": "2010-12-23"
+            "release_date": "2024-12-06"
           }
         },
         {
@@ -3807,39 +3827,39 @@
         },
         {
           "rank": 9,
-          "title": "Doctor X: The Movie Final",
+          "title": "AIBOU: The Movie II",
           "tmdb": {
-            "id": 1306434,
+            "id": 439056,
             "media_type": "movie",
-            "release_date": "2024-12-06"
+            "release_date": "2010-12-23"
           }
         },
         {
           "rank": 10,
-          "title": "AIBOU: The Movie",
+          "title": "Godzilla Minus One",
           "tmdb": {
-            "id": 434990,
+            "id": 940721,
             "media_type": "movie",
-            "release_date": "2008-05-01"
+            "release_date": "2023-11-03"
           }
         }
       ]
     },
     {
       "catalog_id": "telasa.series",
-      "heading": "TOP TV Shows on Telasa in Japan on November 29, 2026",
+      "heading": "TOP TV Shows on Telasa in Japan on November 30, 2026",
       "category": "tv shows",
       "platform": "Telasa",
-      "date": "November 29, 2026",
+      "date": "November 30, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Fighting for Love",
+          "title": "Suspicious Partner",
           "tmdb": {
-            "id": 233968,
+            "id": 71349,
             "media_type": "tv",
-            "release_date": "2024-01-31"
+            "release_date": "2017-05-10"
           }
         },
         {
@@ -3853,20 +3873,20 @@
         },
         {
           "rank": 3,
+          "title": "Fighting for Love",
+          "tmdb": {
+            "id": 233968,
+            "media_type": "tv",
+            "release_date": "2024-01-31"
+          }
+        },
+        {
+          "rank": 4,
           "title": "Ticket to Heaven",
           "tmdb": {
             "id": 278158,
             "media_type": "tv",
             "release_date": "2026-05-30"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Suspicious Partner",
-          "tmdb": {
-            "id": 71349,
-            "media_type": "tv",
-            "release_date": "2017-05-10"
           }
         },
         {
@@ -3889,6 +3909,15 @@
         },
         {
           "rank": 7,
+          "title": "Only You",
+          "tmdb": {
+            "id": 199332,
+            "media_type": "tv",
+            "release_date": "2010-10-30"
+          }
+        },
+        {
+          "rank": 8,
           "title": "Only Friends: Dream On",
           "tmdb": {
             "id": 315472,
@@ -3897,7 +3926,7 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 9,
           "title": "We Are",
           "tmdb": {
             "id": 237333,
@@ -3906,21 +3935,12 @@
           }
         },
         {
-          "rank": 9,
-          "title": "One Day Off",
-          "tmdb": {
-            "id": 210272,
-            "media_type": "tv",
-            "release_date": "2023-05-24"
-          }
-        },
-        {
           "rank": 10,
-          "title": "Only You",
+          "title": "GAP The Series",
           "tmdb": {
-            "id": 199332,
+            "id": 155513,
             "media_type": "tv",
-            "release_date": "2010-10-30"
+            "release_date": "2022-11-19"
           }
         }
       ]
@@ -3931,41 +3951,14 @@
         "id": "ja",
         "label": "Japanese"
       },
-      "heading": "TOP TV Shows (in Japanese) on Telasa in Japan on November 29, 2026",
+      "heading": "TOP TV Shows (in Japanese) on Telasa in Japan on November 30, 2026",
       "category": "tv shows",
       "platform": "Telasa",
-      "date": "November 29, 2026",
+      "date": "November 30, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "The Nurse X",
-          "tmdb": {
-            "id": 334253,
-            "media_type": "tv",
-            "release_date": "2026-10-22"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "AIBOU: Tokyo Detective Duo",
-          "tmdb": {
-            "id": 40663,
-            "media_type": "tv",
-            "release_date": "2002-10-09"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Shadows of the Ten Ninja",
-          "tmdb": {
-            "id": 332649,
-            "media_type": "tv",
-            "release_date": "2026-10-23"
-          }
-        },
-        {
-          "rank": 4,
           "title": "はだかんぼうたち",
           "tmdb": {
             "id": 333068,
@@ -3974,21 +3967,48 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Doubt",
+          "rank": 2,
+          "title": "The Nurse X",
           "tmdb": {
-            "id": 68950,
+            "id": 334253,
             "media_type": "tv",
-            "release_date": "2017-02-15"
+            "release_date": "2026-10-22"
           }
         },
         {
-          "rank": 6,
+          "rank": 3,
+          "title": "AIBOU: Tokyo Detective Duo",
+          "tmdb": {
+            "id": 40663,
+            "media_type": "tv",
+            "release_date": "2002-10-09"
+          }
+        },
+        {
+          "rank": 4,
           "title": "あにいもうと",
           "tmdb": {
             "id": 334856,
             "media_type": "tv",
             "release_date": "2026-10-17"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Shadows of the Ten Ninja",
+          "tmdb": {
+            "id": 332649,
+            "media_type": "tv",
+            "release_date": "2026-10-23"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "AIBOU: Tokyo Detective Duo",
+          "tmdb": {
+            "id": 40663,
+            "media_type": "tv",
+            "release_date": "2002-10-09"
           }
         },
         {
@@ -4020,39 +4040,39 @@
         },
         {
           "rank": 10,
-          "title": "AIBOU: Tokyo Detective Duo",
+          "title": "Doubt",
           "tmdb": {
-            "id": 40663,
+            "id": 68950,
             "media_type": "tv",
-            "release_date": "2002-10-09"
+            "release_date": "2017-02-15"
           }
         }
       ]
     },
     {
       "catalog_id": "telasa.kids-overall",
-      "heading": "TOP Kids Overall on Telasa in Japan on November 29, 2026",
+      "heading": "TOP Kids Overall on Telasa in Japan on November 30, 2026",
       "category": "kids overall",
       "platform": "Telasa",
-      "date": "November 29, 2026",
+      "date": "November 30, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Detective Conan",
-          "tmdb": {
-            "id": 30983,
-            "media_type": "tv",
-            "release_date": "1996-01-08"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Kamen Rider MY-TH",
           "tmdb": {
             "id": 318445,
             "media_type": "tv",
             "release_date": "2026-09-06"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "PROJECT R.E.D.",
+          "tmdb": {
+            "id": 306479,
+            "media_type": "tv",
+            "release_date": "2026-02-15"
           }
         },
         {
@@ -4066,6 +4086,15 @@
         },
         {
           "rank": 4,
+          "title": "Detective Conan",
+          "tmdb": {
+            "id": 30983,
+            "media_type": "tv",
+            "release_date": "1996-01-08"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Shin Chan",
           "tmdb": {
             "id": 333589,
@@ -4074,21 +4103,12 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 6,
           "title": "Doraemon",
           "tmdb": {
             "id": 65733,
             "media_type": "tv",
             "release_date": "2005-04-22"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "PROJECT R.E.D.",
-          "tmdb": {
-            "id": 306479,
-            "media_type": "tv",
-            "release_date": "2026-02-15"
           }
         },
         {
@@ -4111,34 +4131,43 @@
         },
         {
           "rank": 9,
-          "title": "Paw Patrol",
+          "title": "Super Space Sheriff Gavan Infinity",
           "tmdb": {
-            "id": 57532,
+            "id": 340157,
             "media_type": "tv",
-            "release_date": "2013-08-12"
+            "release_date": "2026-02-15"
           }
         },
         {
           "rank": 10,
-          "title": "Pokémon",
+          "title": "Sirotan",
           "tmdb": {
-            "id": 60572,
+            "id": 337195,
             "media_type": "tv",
-            "release_date": "1997-04-01"
+            "release_date": "2026-10-03"
           }
         }
       ]
     },
     {
       "catalog_id": "telasa.entertainment-shows",
-      "heading": "TOP Entertainment Shows on Telasa in Japan on November 29, 2026",
+      "heading": "TOP Entertainment Shows on Telasa in Japan on November 30, 2026",
       "category": "entertainment shows",
       "platform": "Telasa",
-      "date": "November 29, 2026",
+      "date": "November 30, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Acchi Kocchi Aぇ!",
+          "tmdb": {
+            "id": 254204,
+            "media_type": "tv",
+            "release_date": "2024-05-12"
+          }
+        },
+        {
+          "rank": 2,
           "title": "Naniwa Danshi-no Gyakuten Danshi",
           "tmdb": {
             "id": 124111,
@@ -4147,21 +4176,12 @@
           }
         },
         {
-          "rank": 2,
-          "title": "Genjibu House",
-          "tmdb": {
-            "id": 337082,
-            "media_type": "tv",
-            "release_date": "2026-10-02"
-          }
-        },
-        {
           "rank": 3,
-          "title": "Acchi Kocchi Aぇ!",
+          "title": "アイ＝ラブ！げーみんぐ",
           "tmdb": {
-            "id": 254204,
+            "id": 304077,
             "media_type": "tv",
-            "release_date": "2024-05-12"
+            "release_date": "2022-10-08"
           }
         },
         {
@@ -4175,16 +4195,25 @@
         },
         {
           "rank": 5,
-          "title": "Kamaitachi Hamaie no Ippin Ippai Ikkyoku",
-          "tmdb": null
+          "title": "Genjibu House",
+          "tmdb": {
+            "id": 337082,
+            "media_type": "tv",
+            "release_date": "2026-10-02"
+          }
         },
         {
           "rank": 6,
-          "title": "Nika Game",
+          "title": "Bachi Bachi Star",
           "tmdb": null
         },
         {
           "rank": 7,
+          "title": "Kamaitachi Hamaie no Ippin Ippai Ikkyoku",
+          "tmdb": null
+        },
+        {
+          "rank": 8,
           "title": "Acchi Kocchi Aぇ!",
           "tmdb": {
             "id": 254204,
@@ -4193,44 +4222,53 @@
           }
         },
         {
-          "rank": 8,
-          "title": "アイ＝ラブ！げーみんぐ",
-          "tmdb": {
-            "id": 304077,
-            "media_type": "tv",
-            "release_date": "2022-10-08"
-          }
-        },
-        {
           "rank": 9,
-          "title": "M-1 Grand Prix",
+          "title": "マツコ&有吉 かりそめ天国",
           "tmdb": {
-            "id": 216290,
+            "id": 110998,
             "media_type": "tv",
-            "release_date": "2001-12-25"
+            "release_date": "2017-04-05"
           }
         },
         {
           "rank": 10,
-          "title": "TV Chidori",
+          "title": "Kamen Rider ZEZTZ: Final Stage",
           "tmdb": {
-            "id": 111161,
-            "media_type": "tv",
-            "release_date": "2019-04-02"
+            "id": 1780564,
+            "media_type": "movie",
+            "release_date": "2026-10-25"
           }
         }
       ]
     },
     {
       "catalog_id": "telasa.anime",
-      "heading": "TOP Anime on Telasa in Japan on November 29, 2026",
+      "heading": "TOP Anime on Telasa in Japan on November 30, 2026",
       "category": "anime",
       "platform": "Telasa",
-      "date": "November 29, 2026",
+      "date": "November 30, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "A Tale of the Secret Saint",
+          "tmdb": {
+            "id": 285899,
+            "media_type": "tv",
+            "release_date": "2026-10-03"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "Full Clearing Another World Under a Goddess with Zero Believers",
+          "tmdb": {
+            "id": 288588,
+            "media_type": "tv",
+            "release_date": "2026-10-11"
+          }
+        },
+        {
+          "rank": 3,
           "title": "The Apothecary Diaries Movie",
           "tmdb": {
             "id": 1566920,
@@ -4239,12 +4277,194 @@
           }
         },
         {
-          "rank": 2,
+          "rank": 4,
+          "title": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!",
+          "tmdb": {
+            "id": 313068,
+            "media_type": "tv",
+            "release_date": "2026-10-05"
+          }
+        },
+        {
+          "rank": 5,
           "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
           "tmdb": {
             "id": 313346,
             "media_type": "tv",
             "release_date": "2026-10-07"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Magical Explorer",
+          "tmdb": {
+            "id": 335194,
+            "media_type": "tv",
+            "release_date": "2026-10-04"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "A Returner's Magic Should Be Special",
+          "tmdb": {
+            "id": 230050,
+            "media_type": "tv",
+            "release_date": "2023-10-08"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "With Vengeance, Sincerely, Your Broken Saintess",
+          "tmdb": {
+            "id": 293124,
+            "media_type": "tv",
+            "release_date": "2025-07-10"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+          "tmdb": {
+            "id": 283692,
+            "media_type": "tv",
+            "release_date": "2026-10-04"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet from My Cunning Fiancé",
+          "tmdb": {
+            "id": 303060,
+            "media_type": "tv",
+            "release_date": "2026-10-04"
+          }
+        }
+      ]
+    },
+    {
+      "catalog_id": "sony-pictures-core.overall",
+      "heading": "TOP Overall (from Amazon Channels) on Sony Pictures Core in Japan on November 30, 2026",
+      "category": "overall",
+      "platform": "Sony Pictures Core",
+      "date": "November 30, 2026",
+      "title_count": 10,
+      "entries": [
+        {
+          "rank": 1,
+          "title": "The Pursuit of Happyness",
+          "tmdb": {
+            "id": 1402,
+            "media_type": "movie",
+            "release_date": "2006-12-14"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "Hannibal",
+          "tmdb": {
+            "id": 40008,
+            "media_type": "tv",
+            "release_date": "2013-04-04"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Hotel Transylvania 2",
+          "tmdb": {
+            "id": 159824,
+            "media_type": "movie",
+            "release_date": "2015-09-21"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Jumanji: The Next Level",
+          "tmdb": {
+            "id": 512200,
+            "media_type": "movie",
+            "release_date": "2019-12-04"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Jumanji: Welcome to the Jungle",
+          "tmdb": {
+            "id": 353486,
+            "media_type": "movie",
+            "release_date": "2017-12-20"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "White Chicks",
+          "tmdb": {
+            "id": 12153,
+            "media_type": "movie",
+            "release_date": "2004-06-23"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Kung Fu Hustle",
+          "tmdb": {
+            "id": 9470,
+            "media_type": "movie",
+            "release_date": "2004-02-10"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Tears of the Sun",
+          "tmdb": {
+            "id": 9567,
+            "media_type": "movie",
+            "release_date": "2003-03-07"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "The Punisher",
+          "tmdb": {
+            "id": 7220,
+            "media_type": "movie",
+            "release_date": "2004-04-15"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "A Man Called Otto",
+          "tmdb": {
+            "id": 937278,
+            "media_type": "movie",
+            "release_date": "2022-12-28"
+          }
+        }
+      ]
+    },
+    {
+      "catalog_id": "danime.overall",
+      "heading": "TOP Overall (from Amazon Channels) on dAnime in Japan on November 30, 2026",
+      "category": "overall",
+      "platform": "dAnime",
+      "date": "November 30, 2026",
+      "title_count": 10,
+      "entries": [
+        {
+          "rank": 1,
+          "title": "Magic Repo Man: Dumped by My Party, I'll Cash In with a Cute Support Fairy to Become the Strongest!",
+          "tmdb": {
+            "id": 333622,
+            "media_type": "tv",
+            "release_date": "2026-10-04"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "The Apothecary Diaries",
+          "tmdb": {
+            "id": 220542,
+            "media_type": "tv",
+            "release_date": "2023-10-22"
           }
         },
         {
@@ -4258,24 +4478,6 @@
         },
         {
           "rank": 4,
-          "title": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet from My Cunning Fiancé",
-          "tmdb": {
-            "id": 303060,
-            "media_type": "tv",
-            "release_date": "2026-10-04"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Firefly Wedding",
-          "tmdb": {
-            "id": 320909,
-            "media_type": "tv",
-            "release_date": "2026-10-09"
-          }
-        },
-        {
-          "rank": 6,
           "title": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World",
           "tmdb": {
             "id": 237150,
@@ -4284,216 +4486,7 @@
           }
         },
         {
-          "rank": 7,
-          "title": "The Ramparts of Ice",
-          "tmdb": {
-            "id": 283428,
-            "media_type": "tv",
-            "release_date": "2026-04-02"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Ace of Diamond",
-          "tmdb": {
-            "id": 60761,
-            "media_type": "tv",
-            "release_date": "2013-10-06"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Nia Liston: The Merciless Maiden",
-          "tmdb": {
-            "id": 312850,
-            "media_type": "tv",
-            "release_date": "2026-10-06"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "Black Clover",
-          "tmdb": {
-            "id": 73223,
-            "media_type": "tv",
-            "release_date": "2017-10-03"
-          }
-        }
-      ]
-    },
-    {
-      "catalog_id": "sony-pictures-core.overall",
-      "heading": "TOP Overall (from Amazon Channels) on Sony Pictures Core in Japan on November 29, 2026",
-      "category": "overall",
-      "platform": "Sony Pictures Core",
-      "date": "November 29, 2026",
-      "title_count": 10,
-      "entries": [
-        {
-          "rank": 1,
-          "title": "Hotel Transylvania 2",
-          "tmdb": {
-            "id": 159824,
-            "media_type": "movie",
-            "release_date": "2015-09-21"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Black Hawk Down",
-          "tmdb": {
-            "id": 855,
-            "media_type": "movie",
-            "release_date": "2001-12-28"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Jumanji: Welcome to the Jungle",
-          "tmdb": {
-            "id": 353486,
-            "media_type": "movie",
-            "release_date": "2017-12-20"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Hannibal",
-          "tmdb": {
-            "id": 40008,
-            "media_type": "tv",
-            "release_date": "2013-04-04"
-          }
-        },
-        {
           "rank": 5,
-          "title": "Kung Fu Hustle",
-          "tmdb": {
-            "id": 9470,
-            "media_type": "movie",
-            "release_date": "2004-02-10"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Hotel Transylvania 3: Summer Vacation",
-          "tmdb": {
-            "id": 400155,
-            "media_type": "movie",
-            "release_date": "2018-06-28"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "The Pursuit of Happyness",
-          "tmdb": {
-            "id": 1402,
-            "media_type": "movie",
-            "release_date": "2006-12-14"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "A Man Called Otto",
-          "tmdb": {
-            "id": 937278,
-            "media_type": "movie",
-            "release_date": "2022-12-28"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Jumanji: The Next Level",
-          "tmdb": {
-            "id": 512200,
-            "media_type": "movie",
-            "release_date": "2019-12-04"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "White Chicks",
-          "tmdb": {
-            "id": 12153,
-            "media_type": "movie",
-            "release_date": "2004-06-23"
-          }
-        }
-      ]
-    },
-    {
-      "catalog_id": "danime.overall",
-      "heading": "TOP Overall (from Amazon Channels) on dAnime in Japan on November 29, 2026",
-      "category": "overall",
-      "platform": "dAnime",
-      "date": "November 29, 2026",
-      "title_count": 10,
-      "entries": [
-        {
-          "rank": 1,
-          "title": "The Apothecary Diaries",
-          "tmdb": {
-            "id": 220542,
-            "media_type": "tv",
-            "release_date": "2023-10-22"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Firefly Wedding",
-          "tmdb": {
-            "id": 320909,
-            "media_type": "tv",
-            "release_date": "2026-10-09"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Magic Repo Man: Dumped by My Party, I'll Cash In with a Cute Support Fairy to Become the Strongest!",
-          "tmdb": {
-            "id": 333622,
-            "media_type": "tv",
-            "release_date": "2026-10-04"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Nia Liston: The Merciless Maiden",
-          "tmdb": {
-            "id": 312850,
-            "media_type": "tv",
-            "release_date": "2026-10-06"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Tougen Anki",
-          "tmdb": {
-            "id": 253811,
-            "media_type": "tv",
-            "release_date": "2025-07-11"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "The World's Strongest Witch",
-          "tmdb": {
-            "id": 321518,
-            "media_type": "tv",
-            "release_date": "2026-10-07"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Please Excuse My Younger Brothers",
-          "tmdb": {
-            "id": 307585,
-            "media_type": "tv",
-            "release_date": "2026-07-04"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Magical Explorer",
           "tmdb": {
             "id": 335194,
@@ -4502,68 +4495,34 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!",
-          "tmdb": {
-            "id": 313068,
-            "media_type": "tv",
-            "release_date": "2026-10-05"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
-          "tmdb": {
-            "id": 313346,
-            "media_type": "tv",
-            "release_date": "2026-10-07"
-          }
-        }
-      ]
-    },
-    {
-      "catalog_id": "abema.overall",
-      "heading": "TOP Overall on Abema in Japan on November 29, 2026",
-      "category": "overall",
-      "platform": "Abema",
-      "date": "November 29, 2026",
-      "title_count": 10,
-      "entries": [
-        {
-          "rank": 1,
-          "title": "The Apothecary Diaries",
-          "tmdb": {
-            "id": 220542,
-            "media_type": "tv",
-            "release_date": "2023-10-22"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Kono Saiteina Fufu no Owari",
-          "tmdb": null
-        },
-        {
-          "rank": 3,
-          "title": "RAPSTAR",
-          "tmdb": {
-            "id": 201211,
-            "media_type": "tv",
-            "release_date": "2017-07-01"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Ariyoshi Hiroiki no Kono Yo ni Doku wa Hitsuyou na no ka?",
-          "tmdb": null
-        },
-        {
-          "rank": 5,
-          "title": "Abstinence Club ~I can't take it anymore~",
-          "tmdb": null
-        },
-        {
           "rank": 6,
+          "title": "Full Clearing Another World Under a Goddess with Zero Believers",
+          "tmdb": {
+            "id": 288588,
+            "media_type": "tv",
+            "release_date": "2026-10-11"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet from My Cunning Fiancé",
+          "tmdb": {
+            "id": 303060,
+            "media_type": "tv",
+            "release_date": "2026-10-04"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Blue Box",
+          "tmdb": {
+            "id": 207347,
+            "media_type": "tv",
+            "release_date": "2024-10-03"
+          }
+        },
+        {
+          "rank": 9,
           "title": "Nia Liston: The Merciless Maiden",
           "tmdb": {
             "id": 312850,
@@ -4572,12 +4531,35 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Subatamu no nibi tami",
-          "tmdb": null
+          "rank": 10,
+          "title": "The World's Strongest Witch",
+          "tmdb": {
+            "id": 321518,
+            "media_type": "tv",
+            "release_date": "2026-10-07"
+          }
+        }
+      ]
+    },
+    {
+      "catalog_id": "abema.overall",
+      "heading": "TOP Overall on Abema in Japan on November 30, 2026",
+      "category": "overall",
+      "platform": "Abema",
+      "date": "November 30, 2026",
+      "title_count": 10,
+      "entries": [
+        {
+          "rank": 1,
+          "title": "RAPSTAR",
+          "tmdb": {
+            "id": 201211,
+            "media_type": "tv",
+            "release_date": "2017-07-01"
+          }
         },
         {
-          "rank": 8,
+          "rank": 2,
           "title": "Magic Repo Man: Dumped by My Party, I'll Cash In with a Cute Support Fairy to Become the Strongest!",
           "tmdb": {
             "id": 333622,
@@ -4586,31 +4568,69 @@
           }
         },
         {
-          "rank": 9,
-          "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+          "rank": 3,
+          "title": "Kono Saiteina Fufu no Owari",
+          "tmdb": null
+        },
+        {
+          "rank": 4,
+          "title": "The Apothecary Diaries",
           "tmdb": {
-            "id": 313346,
+            "id": 220542,
             "media_type": "tv",
-            "release_date": "2026-10-07"
+            "release_date": "2023-10-22"
           }
         },
         {
-          "rank": 10,
-          "title": "Firefly Wedding",
+          "rank": 5,
+          "title": "A Tale of the Secret Saint",
           "tmdb": {
-            "id": 320909,
+            "id": 285899,
             "media_type": "tv",
-            "release_date": "2026-10-09"
+            "release_date": "2026-10-03"
           }
+        },
+        {
+          "rank": 6,
+          "title": "A Wild Last Boss Appeared!",
+          "tmdb": {
+            "id": 280042,
+            "media_type": "tv",
+            "release_date": "2025-10-04"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Abstinence Club ~I can't take it anymore~",
+          "tmdb": null
+        },
+        {
+          "rank": 8,
+          "title": "Full Clearing Another World Under a Goddess with Zero Believers",
+          "tmdb": {
+            "id": 288588,
+            "media_type": "tv",
+            "release_date": "2026-10-11"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Subatamu no nibi tami",
+          "tmdb": null
+        },
+        {
+          "rank": 10,
+          "title": "Ariyoshi Hiroiki no Kono Yo ni Doku wa Hitsuyou na no ka?",
+          "tmdb": null
         }
       ]
     },
     {
       "catalog_id": "abema.reality-shows",
-      "heading": "TOP Reality Shows on Abema in Japan on November 29, 2026",
+      "heading": "TOP Reality Shows on Abema in Japan on November 30, 2026",
       "category": "reality shows",
       "platform": "Abema",
-      "date": "November 29, 2026",
+      "date": "November 30, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -4652,20 +4672,20 @@
         },
         {
           "rank": 6,
-          "title": "さよならプロポーズ",
-          "tmdb": {
-            "id": 241766,
-            "media_type": "tv",
-            "release_date": "2019-08-24"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Love War",
           "tmdb": {
             "id": 1526215,
             "media_type": "movie",
             "release_date": "2025-10-24"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "さよならプロポーズ",
+          "tmdb": {
+            "id": 241766,
+            "media_type": "tv",
+            "release_date": "2019-08-24"
           }
         },
         {
@@ -4699,10 +4719,10 @@
     },
     {
       "catalog_id": "abema.entertainment-shows",
-      "heading": "TOP Entertainment Shows on Abema in Japan on November 29, 2026",
+      "heading": "TOP Entertainment Shows on Abema in Japan on November 30, 2026",
       "category": "entertainment shows",
       "platform": "Abema",
-      "date": "November 29, 2026",
+      "date": "November 30, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -4716,35 +4736,31 @@
         },
         {
           "rank": 2,
-          "title": "Ariyoshi Hiroiki no Kono Yo ni Doku wa Hitsuyou na no ka?",
-          "tmdb": null
-        },
-        {
-          "rank": 3,
           "title": "Abstinence Club ~I can't take it anymore~",
           "tmdb": null
         },
         {
-          "rank": 4,
+          "rank": 3,
           "title": "Subatamu no nibi tami",
           "tmdb": null
         },
         {
+          "rank": 4,
+          "title": "Ariyoshi Hiroiki no Kono Yo ni Doku wa Hitsuyou na no ka?",
+          "tmdb": null
+        },
+        {
           "rank": 5,
+          "title": "Uraaka Uraraka",
+          "tmdb": null
+        },
+        {
+          "rank": 6,
           "title": "Naokiman Horror Show",
           "tmdb": {
             "id": 224801,
             "media_type": "tv",
             "release_date": "2023-08-19"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "しくじり先生 俺みたいになるな!!",
-          "tmdb": {
-            "id": 154845,
-            "media_type": "tv",
-            "release_date": "2014-10-03"
           }
         },
         {
@@ -4763,22 +4779,26 @@
         },
         {
           "rank": 9,
-          "title": "Parlor Kachimori ABEMA-ten",
-          "tmdb": null
+          "title": "しくじり先生 俺みたいになるな!!",
+          "tmdb": {
+            "id": 154845,
+            "media_type": "tv",
+            "release_date": "2014-10-03"
+          }
         },
         {
           "rank": 10,
-          "title": "Uraaka Uraraka",
+          "title": "Parlor Kachimori ABEMA-ten",
           "tmdb": null
         }
       ]
     },
     {
       "catalog_id": "abema.anime",
-      "heading": "TOP Anime on Abema in Japan on November 29, 2026",
+      "heading": "TOP Anime on Abema in Japan on November 30, 2026",
       "category": "anime",
       "platform": "Abema",
-      "date": "November 29, 2026",
+      "date": "November 30, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -4801,74 +4821,74 @@
         },
         {
           "rank": 3,
-          "title": "Reincarnated as a Sword",
+          "title": "A Tale of the Secret Saint",
           "tmdb": {
-            "id": 134667,
+            "id": 285899,
             "media_type": "tv",
-            "release_date": "2022-10-05"
+            "release_date": "2026-10-03"
           }
         },
         {
           "rank": 4,
-          "title": "The Exiled Heavy Knight Knows How to Game the System",
+          "title": "A Wild Last Boss Appeared!",
           "tmdb": {
-            "id": 270603,
+            "id": 280042,
             "media_type": "tv",
-            "release_date": "2026-07-03"
+            "release_date": "2025-10-04"
           }
         },
         {
           "rank": 5,
+          "title": "Full Clearing Another World Under a Goddess with Zero Believers",
+          "tmdb": {
+            "id": 288588,
+            "media_type": "tv",
+            "release_date": "2026-10-11"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!",
+          "tmdb": {
+            "id": 313068,
+            "media_type": "tv",
+            "release_date": "2026-10-05"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Magical Explorer",
+          "tmdb": {
+            "id": 335194,
+            "media_type": "tv",
+            "release_date": "2026-10-04"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Blue Box",
+          "tmdb": {
+            "id": 207347,
+            "media_type": "tv",
+            "release_date": "2024-10-03"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "A Returner's Magic Should Be Special",
+          "tmdb": {
+            "id": 230050,
+            "media_type": "tv",
+            "release_date": "2023-10-08"
+          }
+        },
+        {
+          "rank": 10,
           "title": "Nia Liston: The Merciless Maiden",
           "tmdb": {
             "id": 312850,
             "media_type": "tv",
             "release_date": "2026-10-06"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World",
-          "tmdb": {
-            "id": 237150,
-            "media_type": "tv",
-            "release_date": "2024-04-07"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "A Certain Dark Item",
-          "tmdb": {
-            "id": 284580,
-            "media_type": "tv",
-            "release_date": "2026-10-09"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "FX Fighter Kurumi-chan",
-          "tmdb": {
-            "id": 311842,
-            "media_type": "tv",
-            "release_date": "2026-10-01"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
-          "tmdb": {
-            "id": 313346,
-            "media_type": "tv",
-            "release_date": "2026-10-07"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "Black Clover",
-          "tmdb": {
-            "id": 73223,
-            "media_type": "tv",
-            "release_date": "2017-10-03"
           }
         }
       ]
