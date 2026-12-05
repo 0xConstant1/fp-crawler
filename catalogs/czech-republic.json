@@ -1,20 +1,29 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/czech-republic/",
-  "page_title": "TOP 10 on Streaming in the Czech Republic on December 4, 2026",
+  "page_title": "TOP 10 on Streaming in the Czech Republic on December 5, 2026",
   "region": "czech-republic",
-  "date": "December 4, 2026",
-  "scraped_at_utc": "2026-12-04T09:19:59.909754+00:00",
+  "date": "December 5, 2026",
+  "scraped_at_utc": "2026-12-05T22:30:57.211461+00:00",
   "charts": [
     {
       "catalog_id": "netflix.movies",
-      "heading": "TOP Movies on Netflix in the Czech Republic on December 4, 2026",
+      "heading": "TOP Movies on Netflix in the Czech Republic on December 5, 2026",
       "category": "movies",
       "platform": "Netflix",
-      "date": "December 4, 2026",
+      "date": "December 5, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Dokonalý den",
+          "tmdb": {
+            "id": 1733409,
+            "media_type": "movie",
+            "release_date": "2026-09-03"
+          }
+        },
+        {
+          "rank": 2,
           "title": "In a Holidaze",
           "tmdb": {
             "id": 1588626,
@@ -23,7 +32,7 @@
           }
         },
         {
-          "rank": 2,
+          "rank": 3,
           "title": "The Grinch",
           "tmdb": {
             "id": 360920,
@@ -32,21 +41,12 @@
           }
         },
         {
-          "rank": 3,
-          "title": "The Hunchback, Soul of Paris",
-          "tmdb": {
-            "id": 1480665,
-            "media_type": "movie",
-            "release_date": "2026-11-27"
-          }
-        },
-        {
           "rank": 4,
-          "title": "The Mosquito Bowl",
+          "title": "Steps",
           "tmdb": {
-            "id": 1458300,
+            "id": 1595124,
             "media_type": "movie",
-            "release_date": "2026-10-29"
+            "release_date": "2026-11-20"
           }
         },
         {
@@ -60,20 +60,20 @@
         },
         {
           "rank": 6,
-          "title": "Steps",
+          "title": "The Hunchback, Soul of Paris",
           "tmdb": {
-            "id": 1595124,
+            "id": 1480665,
             "media_type": "movie",
-            "release_date": "2026-11-20"
+            "release_date": "2026-11-27"
           }
         },
         {
           "rank": 7,
-          "title": "The Child",
+          "title": "The Mosquito Bowl",
           "tmdb": {
-            "id": 1506401,
+            "id": 1458300,
             "media_type": "movie",
-            "release_date": "2026-11-13"
+            "release_date": "2026-10-29"
           }
         },
         {
@@ -87,30 +87,30 @@
         },
         {
           "rank": 9,
+          "title": "Who Killed the Banker’s Widow?",
+          "tmdb": {
+            "id": 1824685,
+            "media_type": "movie",
+            "release_date": "2026-12-04"
+          }
+        },
+        {
+          "rank": 10,
           "title": "The Holiday",
           "tmdb": {
             "id": 1581,
             "media_type": "movie",
             "release_date": "2006-12-05"
           }
-        },
-        {
-          "rank": 10,
-          "title": "The Christmas Switch",
-          "tmdb": {
-            "id": 1757174,
-            "media_type": "movie",
-            "release_date": "2026-11-12"
-          }
         }
       ]
     },
     {
       "catalog_id": "netflix.series",
-      "heading": "TOP TV Shows on Netflix in the Czech Republic on December 4, 2026",
+      "heading": "TOP TV Shows on Netflix in the Czech Republic on December 5, 2026",
       "category": "tv shows",
       "platform": "Netflix",
-      "date": "December 4, 2026",
+      "date": "December 5, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -124,11 +124,11 @@
         },
         {
           "rank": 2,
-          "title": "Salish's 12 Games of Christmas",
+          "title": "Pride and Prejudice",
           "tmdb": {
-            "id": 341600,
+            "id": 288672,
             "media_type": "tv",
-            "release_date": "2026-11-28"
+            "release_date": "2026-12-03"
           }
         },
         {
@@ -142,6 +142,15 @@
         },
         {
           "rank": 4,
+          "title": "Salish's 12 Games of Christmas",
+          "tmdb": {
+            "id": 341600,
+            "media_type": "tv",
+            "release_date": "2026-11-28"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Toos: The Van der Valk Kidnapping",
           "tmdb": {
             "id": 302837,
@@ -150,30 +159,21 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Always on Call",
+          "rank": 6,
+          "title": "Selling Sunset",
           "tmdb": {
-            "id": 338930,
+            "id": 87826,
             "media_type": "tv",
-            "release_date": "2026-11-26"
+            "release_date": "2019-03-22"
           }
         },
         {
-          "rank": 6,
+          "rank": 7,
           "title": "The Body",
           "tmdb": {
             "id": 291507,
             "media_type": "tv",
             "release_date": "2026-11-11"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "The Trials of Karen Read",
-          "tmdb": {
-            "id": 340615,
-            "media_type": "tv",
-            "release_date": "2026-11-23"
           }
         },
         {
@@ -187,30 +187,230 @@
         },
         {
           "rank": 9,
-          "title": "ChiaroScuro",
+          "title": "Always on Call",
           "tmdb": {
-            "id": 336243,
+            "id": 338930,
             "media_type": "tv",
-            "release_date": "2026-11-11"
+            "release_date": "2026-11-26"
           }
         },
         {
           "rank": 10,
-          "title": "The Law of Beasts",
+          "title": "The Trials of Karen Read",
           "tmdb": {
-            "id": 332839,
+            "id": 340615,
             "media_type": "tv",
-            "release_date": "2026-11-18"
+            "release_date": "2026-11-23"
+          }
+        }
+      ]
+    },
+    {
+      "catalog_id": "netflix.kids-movies",
+      "heading": "TOP Kids Movies on Netflix in the Czech Republic on December 5, 2026",
+      "category": "kids movies",
+      "platform": "Netflix",
+      "date": "December 5, 2026",
+      "title_count": 10,
+      "entries": [
+        {
+          "rank": 1,
+          "title": "The Grinch",
+          "tmdb": {
+            "id": 360920,
+            "media_type": "movie",
+            "release_date": "2018-11-08"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "Steps",
+          "tmdb": {
+            "id": 1595124,
+            "media_type": "movie",
+            "release_date": "2026-11-20"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "How the Grinch Stole Christmas",
+          "tmdb": {
+            "id": 8871,
+            "media_type": "movie",
+            "release_date": "2000-11-17"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Abominable",
+          "tmdb": {
+            "id": 431580,
+            "media_type": "movie",
+            "release_date": "2019-09-19"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "That Christmas",
+          "tmdb": {
+            "id": 645757,
+            "media_type": "movie",
+            "release_date": "2024-11-27"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Sonic the Hedgehog",
+          "tmdb": {
+            "id": 454626,
+            "media_type": "movie",
+            "release_date": "2020-02-12"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Shrek",
+          "tmdb": {
+            "id": 808,
+            "media_type": "movie",
+            "release_date": "2001-05-18"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "The Christmas Chronicles",
+          "tmdb": {
+            "id": 527435,
+            "media_type": "movie",
+            "release_date": "2018-11-22"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Sing 2",
+          "tmdb": {
+            "id": 438695,
+            "media_type": "movie",
+            "release_date": "2021-12-01"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Shrek 2",
+          "tmdb": {
+            "id": 809,
+            "media_type": "movie",
+            "release_date": "2004-05-19"
+          }
+        }
+      ]
+    },
+    {
+      "catalog_id": "netflix.kids-tv-shows",
+      "heading": "TOP Kids TV Shows on Netflix in the Czech Republic on December 5, 2026",
+      "category": "kids tv shows",
+      "platform": "Netflix",
+      "date": "December 5, 2026",
+      "title_count": 10,
+      "entries": [
+        {
+          "rank": 1,
+          "title": "Salish's 12 Games of Christmas",
+          "tmdb": {
+            "id": 341600,
+            "media_type": "tv",
+            "release_date": "2026-11-28"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "Doozie's Doghouse",
+          "tmdb": {
+            "id": 336478,
+            "media_type": "tv",
+            "release_date": "2026-11-09"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Sheriff Labrador",
+          "tmdb": {
+            "id": 219799,
+            "media_type": "tv",
+            "release_date": "2022-10-20"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Mark Rober's CrunchLabs",
+          "tmdb": {
+            "id": 306074,
+            "media_type": "tv",
+            "release_date": "2025-11-19"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "The Boss Baby: Christmas Bonus",
+          "tmdb": {
+            "id": 1045944,
+            "media_type": "movie",
+            "release_date": "2022-12-06"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Gabby's Dollhouse",
+          "tmdb": {
+            "id": 111474,
+            "media_type": "tv",
+            "release_date": "2021-01-05"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Salish & Jordan Matter",
+          "tmdb": {
+            "id": 318906,
+            "media_type": "tv",
+            "release_date": "2026-04-11"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "The Creature Cases",
+          "tmdb": {
+            "id": 195407,
+            "media_type": "tv",
+            "release_date": "2022-04-12"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Man Vs Baby",
+          "tmdb": {
+            "id": 279601,
+            "media_type": "tv",
+            "release_date": "2025-12-11"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "SpongeBob SquarePants",
+          "tmdb": {
+            "id": 387,
+            "media_type": "tv",
+            "release_date": "1999-05-01"
           }
         }
       ]
     },
     {
       "catalog_id": "hbo-max.movies",
-      "heading": "TOP Movies on HBO Max in the Czech Republic on December 4, 2026",
+      "heading": "TOP Movies on HBO Max in the Czech Republic on December 5, 2026",
       "category": "movies",
       "platform": "HBO Max",
-      "date": "December 4, 2026",
+      "date": "December 5, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -233,20 +433,20 @@
         },
         {
           "rank": 3,
-          "title": "The End of Oak Street",
-          "tmdb": {
-            "id": 1101383,
-            "media_type": "movie",
-            "release_date": "2026-08-12"
-          }
-        },
-        {
-          "rank": 4,
           "title": "The Great Gatsby",
           "tmdb": {
             "id": 64682,
             "media_type": "movie",
             "release_date": "2013-05-09"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "The End of Oak Street",
+          "tmdb": {
+            "id": 1101383,
+            "media_type": "movie",
+            "release_date": "2026-08-12"
           }
         },
         {
@@ -260,11 +460,11 @@
         },
         {
           "rank": 6,
-          "title": "Playdate",
+          "title": "Up Again",
           "tmdb": {
-            "id": 1248226,
+            "id": 1791638,
             "media_type": "movie",
-            "release_date": "2025-11-04"
+            "release_date": "2026-10-29"
           }
         },
         {
@@ -278,15 +478,6 @@
         },
         {
           "rank": 8,
-          "title": "Total Recall",
-          "tmdb": {
-            "id": 861,
-            "media_type": "movie",
-            "release_date": "1990-06-01"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Catch Me If You Can",
           "tmdb": {
             "id": 640,
@@ -295,26 +486,44 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Normal",
+          "rank": 9,
+          "title": "Playdate",
           "tmdb": {
-            "id": 1242332,
+            "id": 1248226,
             "media_type": "movie",
-            "release_date": "2026-04-16"
+            "release_date": "2025-11-04"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Total Recall",
+          "tmdb": {
+            "id": 861,
+            "media_type": "movie",
+            "release_date": "1990-06-01"
           }
         }
       ]
     },
     {
       "catalog_id": "hbo-max.series",
-      "heading": "TOP TV Shows on HBO Max in the Czech Republic on December 4, 2026",
+      "heading": "TOP TV Shows on HBO Max in the Czech Republic on December 5, 2026",
       "category": "tv shows",
       "platform": "HBO Max",
-      "date": "December 4, 2026",
+      "date": "December 5, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Silent Night",
+          "tmdb": {
+            "id": 305245,
+            "media_type": "tv",
+            "release_date": "2026-11-13"
+          }
+        },
+        {
+          "rank": 2,
           "title": "YAGA",
           "tmdb": {
             "id": 314360,
@@ -323,7 +532,7 @@
           }
         },
         {
-          "rank": 2,
+          "rank": 3,
           "title": "The Gilded Age",
           "tmdb": {
             "id": 81723,
@@ -332,21 +541,12 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 4,
           "title": "Harry Potter: Wizards of Baking",
           "tmdb": {
             "id": 254514,
             "media_type": "tv",
             "release_date": "2024-11-14"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Silent Night",
-          "tmdb": {
-            "id": 305245,
-            "media_type": "tv",
-            "release_date": "2026-11-13"
           }
         },
         {
@@ -360,20 +560,20 @@
         },
         {
           "rank": 6,
+          "title": "Melania Rea",
+          "tmdb": {
+            "id": 339697,
+            "media_type": "tv",
+            "release_date": "2026-11-06"
+          }
+        },
+        {
+          "rank": 7,
           "title": "The Good Daughter",
           "tmdb": {
             "id": 249565,
             "media_type": "tv",
             "release_date": "2026-11-12"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Andrew Tate: Toxic Empire",
-          "tmdb": {
-            "id": 343245,
-            "media_type": "tv",
-            "release_date": "2026-11-25"
           }
         },
         {
@@ -387,30 +587,30 @@
         },
         {
           "rank": 9,
-          "title": "Melania Rea",
+          "title": "The Wonderfully Weird World of Gumball",
           "tmdb": {
-            "id": 339697,
+            "id": 291904,
             "media_type": "tv",
-            "release_date": "2026-11-06"
+            "release_date": "2025-10-06"
           }
         },
         {
           "rank": 10,
-          "title": "This City Is Ours",
+          "title": "Andrew Tate: Toxic Empire",
           "tmdb": {
-            "id": 255570,
+            "id": 343245,
             "media_type": "tv",
-            "release_date": "2025-03-23"
+            "release_date": "2026-11-25"
           }
         }
       ]
     },
     {
       "catalog_id": "disney.overall",
-      "heading": "TOP Overall on Disney+ in the Czech Republic on December 4, 2026",
+      "heading": "TOP Overall on Disney+ in the Czech Republic on December 5, 2026",
       "category": "overall",
       "platform": "Disney+",
-      "date": "December 4, 2026",
+      "date": "December 5, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -424,6 +624,24 @@
         },
         {
           "rank": 2,
+          "title": "Diary of a Wimpy Kid Christmas: The Getaway",
+          "tmdb": {
+            "id": 1519780,
+            "media_type": "movie",
+            "release_date": "2026-12-04"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "The Dog Stars",
+          "tmdb": {
+            "id": 1384216,
+            "media_type": "movie",
+            "release_date": "2026-08-26"
+          }
+        },
+        {
+          "rank": 4,
           "title": "Dasher",
           "tmdb": {
             "id": 1817736,
@@ -432,16 +650,7 @@
           }
         },
         {
-          "rank": 3,
-          "title": "Mickey's Home Alone",
-          "tmdb": {
-            "id": 1715686,
-            "media_type": "movie",
-            "release_date": "2026-11-26"
-          }
-        },
-        {
-          "rank": 4,
+          "rank": 5,
           "title": "Home Alone 2: Lost in New York",
           "tmdb": {
             "id": 772,
@@ -450,16 +659,25 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Mickey Saves Christmas",
+          "rank": 6,
+          "title": "Mickey's Home Alone",
           "tmdb": {
-            "id": 1037929,
+            "id": 1715686,
             "media_type": "movie",
-            "release_date": "2022-11-27"
+            "release_date": "2026-11-26"
           }
         },
         {
-          "rank": 6,
+          "rank": 7,
+          "title": "Percy Jackson and the Olympians",
+          "tmdb": {
+            "id": 103540,
+            "media_type": "tv",
+            "release_date": "2023-12-19"
+          }
+        },
+        {
+          "rank": 8,
           "title": "Avengers: Endgame",
           "tmdb": {
             "id": 299534,
@@ -468,16 +686,7 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Olaf's Frozen Adventure",
-          "tmdb": {
-            "id": 460793,
-            "media_type": "movie",
-            "release_date": "2017-10-27"
-          }
-        },
-        {
-          "rank": 8,
+          "rank": 9,
           "title": "Minions",
           "tmdb": {
             "id": 211672,
@@ -486,35 +695,35 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Mickey's Once Upon a Christmas",
-          "tmdb": {
-            "id": 15400,
-            "media_type": "movie",
-            "release_date": "1999-10-31"
-          }
-        },
-        {
           "rank": 10,
-          "title": "Moana",
+          "title": "Thunderbolts*",
           "tmdb": {
-            "id": 1108427,
+            "id": 986056,
             "media_type": "movie",
-            "release_date": "2026-07-08"
+            "release_date": "2025-04-30"
           }
         }
       ]
     },
     {
       "catalog_id": "disney.movies",
-      "heading": "TOP Movies on Disney+ in the Czech Republic on December 4, 2026",
+      "heading": "TOP Movies on Disney+ in the Czech Republic on December 5, 2026",
       "category": "movies",
       "platform": "Disney+",
-      "date": "December 4, 2026",
+      "date": "December 5, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "The Dog Stars",
+          "tmdb": {
+            "id": 1384216,
+            "media_type": "movie",
+            "release_date": "2026-08-26"
+          }
+        },
+        {
+          "rank": 2,
           "title": "Home Alone",
           "tmdb": {
             "id": 771,
@@ -523,7 +732,7 @@
           }
         },
         {
-          "rank": 2,
+          "rank": 3,
           "title": "Home Alone 2: Lost in New York",
           "tmdb": {
             "id": 772,
@@ -532,21 +741,12 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 4,
           "title": "Dasher",
           "tmdb": {
             "id": 1817736,
             "media_type": "movie",
             "release_date": "2026-11-27"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Mickey's Home Alone",
-          "tmdb": {
-            "id": 1715686,
-            "media_type": "movie",
-            "release_date": "2026-11-26"
           }
         },
         {
@@ -560,6 +760,15 @@
         },
         {
           "rank": 6,
+          "title": "Mickey's Home Alone",
+          "tmdb": {
+            "id": 1715686,
+            "media_type": "movie",
+            "release_date": "2026-11-26"
+          }
+        },
+        {
+          "rank": 7,
           "title": "Avengers: Endgame",
           "tmdb": {
             "id": 299534,
@@ -568,7 +777,7 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 8,
           "title": "Frozen II",
           "tmdb": {
             "id": 330457,
@@ -577,7 +786,7 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 9,
           "title": "Minions",
           "tmdb": {
             "id": 211672,
@@ -586,89 +795,26 @@
           }
         },
         {
-          "rank": 9,
+          "rank": 10,
           "title": "Despicable Me",
           "tmdb": {
             "id": 20352,
             "media_type": "movie",
             "release_date": "2010-07-08"
           }
-        },
-        {
-          "rank": 10,
-          "title": "Mickey's Once Upon a Christmas",
-          "tmdb": {
-            "id": 15400,
-            "media_type": "movie",
-            "release_date": "1999-10-31"
-          }
         }
       ]
     },
     {
       "catalog_id": "disney.series",
-      "heading": "TOP TV Shows on Disney+ in the Czech Republic on December 4, 2026",
+      "heading": "TOP TV Shows on Disney+ in the Czech Republic on December 5, 2026",
       "category": "tv shows",
       "platform": "Disney+",
-      "date": "December 4, 2026",
+      "date": "December 5, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Rivals",
-          "tmdb": {
-            "id": 208921,
-            "media_type": "tv",
-            "release_date": "2024-10-18"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "All's Fair",
-          "tmdb": {
-            "id": 258742,
-            "media_type": "tv",
-            "release_date": "2025-11-04"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Percy Jackson and the Olympians",
-          "tmdb": {
-            "id": 103540,
-            "media_type": "tv",
-            "release_date": "2023-12-19"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Charmed",
-          "tmdb": {
-            "id": 1981,
-            "media_type": "tv",
-            "release_date": "1998-10-07"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "VisionQuest",
-          "tmdb": {
-            "id": 213375,
-            "media_type": "tv",
-            "release_date": "2026-10-13"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "The Simpsons",
-          "tmdb": {
-            "id": 456,
-            "media_type": "tv",
-            "release_date": "1989-12-17"
-          }
-        },
-        {
-          "rank": 7,
           "title": "The Kardashians",
           "tmdb": {
             "id": 154521,
@@ -677,40 +823,94 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Merry Berry Love",
+          "rank": 2,
+          "title": "Percy Jackson and the Olympians",
           "tmdb": {
-            "id": 305551,
+            "id": 103540,
             "media_type": "tv",
-            "release_date": "2026-10-07"
+            "release_date": "2023-12-19"
           }
         },
         {
-          "rank": 9,
-          "title": "Trackers",
-          "tmdb": {
-            "id": 94923,
-            "media_type": "tv",
-            "release_date": "2019-10-26"
-          }
-        },
-        {
-          "rank": 10,
+          "rank": 3,
           "title": "Grey's Anatomy",
           "tmdb": {
             "id": 1416,
             "media_type": "tv",
             "release_date": "2005-03-27"
           }
+        },
+        {
+          "rank": 4,
+          "title": "Rivals",
+          "tmdb": {
+            "id": 208921,
+            "media_type": "tv",
+            "release_date": "2024-10-18"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "All's Fair",
+          "tmdb": {
+            "id": 258742,
+            "media_type": "tv",
+            "release_date": "2025-11-04"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Charmed",
+          "tmdb": {
+            "id": 1981,
+            "media_type": "tv",
+            "release_date": "1998-10-07"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "VisionQuest",
+          "tmdb": {
+            "id": 213375,
+            "media_type": "tv",
+            "release_date": "2026-10-13"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "The Simpsons",
+          "tmdb": {
+            "id": 456,
+            "media_type": "tv",
+            "release_date": "1989-12-17"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Olaf Presents",
+          "tmdb": {
+            "id": 134297,
+            "media_type": "tv",
+            "release_date": "2021-11-12"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Coven Academy",
+          "tmdb": {
+            "id": 298505,
+            "media_type": "tv",
+            "release_date": "2026-10-01"
+          }
         }
       ]
     },
     {
       "catalog_id": "amazon-prime.overall",
-      "heading": "TOP Overall on Amazon Prime in the Czech Republic on December 4, 2026",
+      "heading": "TOP Overall on Amazon Prime in the Czech Republic on December 5, 2026",
       "category": "overall",
       "platform": "Amazon Prime",
-      "date": "December 4, 2026",
+      "date": "December 5, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -742,20 +942,20 @@
         },
         {
           "rank": 4,
-          "title": "Campus Drivers",
-          "tmdb": {
-            "id": 303044,
-            "media_type": "tv",
-            "release_date": "2026-11-06"
-          }
-        },
-        {
-          "rank": 5,
           "title": "Clashing Through the Snow",
           "tmdb": {
             "id": 1611767,
             "media_type": "movie",
             "release_date": "2026-11-11"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Campus Drivers",
+          "tmdb": {
+            "id": 303044,
+            "media_type": "tv",
+            "release_date": "2026-11-06"
           }
         },
         {
@@ -778,15 +978,6 @@
         },
         {
           "rank": 8,
-          "title": "Love Under the Lemon Tree",
-          "tmdb": {
-            "id": 950225,
-            "media_type": "movie",
-            "release_date": "2022-05-29"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Perfect Liars",
           "tmdb": {
             "id": 1568060,
@@ -795,22 +986,31 @@
           }
         },
         {
-          "rank": 10,
+          "rank": 9,
           "title": "The Summer I Turned Pretty",
           "tmdb": {
             "id": 194766,
             "media_type": "tv",
             "release_date": "2022-06-16"
           }
+        },
+        {
+          "rank": 10,
+          "title": "The Terminal List",
+          "tmdb": {
+            "id": 120911,
+            "media_type": "tv",
+            "release_date": "2022-06-30"
+          }
         }
       ]
     },
     {
       "catalog_id": "amazon-prime.movies",
-      "heading": "TOP Movies on Amazon Prime in the Czech Republic on December 4, 2026",
+      "heading": "TOP Movies on Amazon Prime in the Czech Republic on December 5, 2026",
       "category": "movies",
       "platform": "Amazon Prime",
-      "date": "December 4, 2026",
+      "date": "December 5, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -833,15 +1033,6 @@
         },
         {
           "rank": 3,
-          "title": "Love Under the Lemon Tree",
-          "tmdb": {
-            "id": 950225,
-            "media_type": "movie",
-            "release_date": "2022-05-29"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Perfect Liars",
           "tmdb": {
             "id": 1568060,
@@ -850,7 +1041,7 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 4,
           "title": "Drive - The Pretenders",
           "tmdb": {
             "id": 1596275,
@@ -859,7 +1050,7 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 5,
           "title": "The Lord of the Rings: The Fellowship of the Ring",
           "tmdb": {
             "id": 120,
@@ -868,12 +1059,21 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 6,
           "title": "The Love Hypothesis",
           "tmdb": {
             "id": 1032863,
             "media_type": "movie",
             "release_date": "2026-09-23"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Harry Potter and the Chamber of Secrets",
+          "tmdb": {
+            "id": 672,
+            "media_type": "movie",
+            "release_date": "2002-11-13"
           }
         },
         {
@@ -887,30 +1087,30 @@
         },
         {
           "rank": 9,
-          "title": "Harry Potter and the Chamber of Secrets",
+          "title": "Harry Potter and the Philosopher's Stone",
           "tmdb": {
-            "id": 672,
+            "id": 671,
             "media_type": "movie",
-            "release_date": "2002-11-13"
+            "release_date": "2001-11-16"
           }
         },
         {
           "rank": 10,
-          "title": "My Fault",
+          "title": "Project Hail Mary",
           "tmdb": {
-            "id": 1010581,
+            "id": 687163,
             "media_type": "movie",
-            "release_date": "2023-06-08"
+            "release_date": "2026-03-15"
           }
         }
       ]
     },
     {
       "catalog_id": "amazon-prime.series",
-      "heading": "TOP TV Shows on Amazon Prime in the Czech Republic on December 4, 2026",
+      "heading": "TOP TV Shows on Amazon Prime in the Czech Republic on December 5, 2026",
       "category": "tv shows",
       "platform": "Amazon Prime",
-      "date": "December 4, 2026",
+      "date": "December 5, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1007,10 +1207,10 @@
     },
     {
       "catalog_id": "apple-tv.movies",
-      "heading": "TOP Movies on Apple TV in the Czech Republic on December 4, 2026",
+      "heading": "TOP Movies on Apple TV in the Czech Republic on December 5, 2026",
       "category": "movies",
       "platform": "Apple TV",
-      "date": "December 4, 2026",
+      "date": "December 5, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1033,20 +1233,20 @@
         },
         {
           "rank": 3,
-          "title": "Mayday",
-          "tmdb": {
-            "id": 1137844,
-            "media_type": "movie",
-            "release_date": "2026-09-03"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Tenzing",
           "tmdb": {
             "id": 1288069,
             "media_type": "movie",
             "release_date": "2026-10-09"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Mayday",
+          "tmdb": {
+            "id": 1137844,
+            "media_type": "movie",
+            "release_date": "2026-09-03"
           }
         },
         {
@@ -1060,6 +1260,15 @@
         },
         {
           "rank": 6,
+          "title": "Matchbox the Movie",
+          "tmdb": {
+            "id": 1148365,
+            "media_type": "movie",
+            "release_date": "2026-10-05"
+          }
+        },
+        {
+          "rank": 7,
           "title": "Minority Report",
           "tmdb": {
             "id": 180,
@@ -1068,25 +1277,7 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Sunshine",
-          "tmdb": {
-            "id": 1272,
-            "media_type": "movie",
-            "release_date": "2007-04-05"
-          }
-        },
-        {
           "rank": 8,
-          "title": "Sherlock Holmes",
-          "tmdb": {
-            "id": 10528,
-            "media_type": "movie",
-            "release_date": "2009-12-23"
-          }
-        },
-        {
-          "rank": 9,
           "title": "The Gorge",
           "tmdb": {
             "id": 950396,
@@ -1095,49 +1286,58 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Matchbox the Movie",
+          "rank": 9,
+          "title": "Sunshine",
           "tmdb": {
-            "id": 1148365,
+            "id": 1272,
             "media_type": "movie",
-            "release_date": "2026-10-05"
+            "release_date": "2007-04-05"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Sherlock Holmes",
+          "tmdb": {
+            "id": 10528,
+            "media_type": "movie",
+            "release_date": "2009-12-23"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.series",
-      "heading": "TOP TV Shows on Apple TV in the Czech Republic on December 4, 2026",
+      "heading": "TOP TV Shows on Apple TV in the Czech Republic on December 5, 2026",
       "category": "tv shows",
       "platform": "Apple TV",
-      "date": "December 4, 2026",
+      "date": "December 5, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Nocturne",
+          "tmdb": {
+            "id": 292741,
+            "media_type": "tv",
+            "release_date": "2026-10-29"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "12 12 12",
+          "tmdb": {
+            "id": 254630,
+            "media_type": "tv",
+            "release_date": "2026-11-12"
+          }
+        },
+        {
+          "rank": 3,
           "title": "Ted Lasso",
           "tmdb": {
             "id": 97546,
             "media_type": "tv",
             "release_date": "2020-08-14"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Stick",
-          "tmdb": {
-            "id": 248830,
-            "media_type": "tv",
-            "release_date": "2025-06-03"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Bad Monkey",
-          "tmdb": {
-            "id": 130853,
-            "media_type": "tv",
-            "release_date": "2024-08-13"
           }
         },
         {
@@ -1151,15 +1351,24 @@
         },
         {
           "rank": 5,
-          "title": "Nocturne",
+          "title": "Bad Monkey",
           "tmdb": {
-            "id": 292741,
+            "id": 130853,
             "media_type": "tv",
-            "release_date": "2026-10-29"
+            "release_date": "2024-08-13"
           }
         },
         {
           "rank": 6,
+          "title": "Stick",
+          "tmdb": {
+            "id": 248830,
+            "media_type": "tv",
+            "release_date": "2025-06-03"
+          }
+        },
+        {
+          "rank": 7,
           "title": "Slow Horses",
           "tmdb": {
             "id": 95480,
@@ -1168,25 +1377,7 @@
           }
         },
         {
-          "rank": 7,
-          "title": "12 12 12",
-          "tmdb": {
-            "id": 254630,
-            "media_type": "tv",
-            "release_date": "2026-11-12"
-          }
-        },
-        {
           "rank": 8,
-          "title": "Dark Matter",
-          "tmdb": {
-            "id": 196322,
-            "media_type": "tv",
-            "release_date": "2024-05-07"
-          }
-        },
-        {
-          "rank": 9,
           "title": "For All Mankind",
           "tmdb": {
             "id": 87917,
@@ -1195,22 +1386,31 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Brothers",
+          "rank": 9,
+          "title": "Dark Matter",
           "tmdb": {
-            "id": 66515,
+            "id": 196322,
             "media_type": "tv",
-            "release_date": "2015-09-28"
+            "release_date": "2024-05-07"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Foundation",
+          "tmdb": {
+            "id": 93740,
+            "media_type": "tv",
+            "release_date": "2021-09-23"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv-store.movies",
-      "heading": "TOP Movies on Apple TV Store in the Czech Republic on December 4, 2026",
+      "heading": "TOP Movies on Apple TV Store in the Czech Republic on December 5, 2026",
       "category": "movies",
       "platform": "Apple TV Store",
-      "date": "December 4, 2026",
+      "date": "December 5, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1260,29 +1460,29 @@
         },
         {
           "rank": 6,
-          "title": "Disclosure Day",
+          "title": "Home Alone 2: Lost in New York",
           "tmdb": {
-            "id": 1275779,
+            "id": 772,
             "media_type": "movie",
-            "release_date": "2026-06-10"
+            "release_date": "1992-11-15"
           }
         },
         {
           "rank": 7,
-          "title": "Runner",
-          "tmdb": {
-            "id": 1377237,
-            "media_type": "movie",
-            "release_date": "2026-09-07"
-          }
-        },
-        {
-          "rank": 8,
           "title": "PAW Patrol: The Dino Movie",
           "tmdb": {
             "id": 1185806,
             "media_type": "movie",
             "release_date": "2026-07-23"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Project Hail Mary",
+          "tmdb": {
+            "id": 687163,
+            "media_type": "movie",
+            "release_date": "2026-03-15"
           }
         },
         {
@@ -1296,21 +1496,21 @@
         },
         {
           "rank": 10,
-          "title": "Project Hail Mary",
+          "title": "Minions & Monsters",
           "tmdb": {
-            "id": 687163,
+            "id": 1315772,
             "media_type": "movie",
-            "release_date": "2026-03-15"
+            "release_date": "2026-06-24"
           }
         }
       ]
     },
     {
       "catalog_id": "google.movies",
-      "heading": "TOP Movies on Google in the Czech Republic on December 4, 2026",
+      "heading": "TOP Movies on Google in the Czech Republic on December 5, 2026",
       "category": "movies",
       "platform": "Google",
-      "date": "December 4, 2026",
+      "date": "December 5, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1351,24 +1551,6 @@
         },
         {
           "rank": 5,
-          "title": "Give the Devil His Due",
-          "tmdb": {
-            "id": 54333,
-            "media_type": "movie",
-            "release_date": "1985-10-01"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Cars",
-          "tmdb": {
-            "id": 920,
-            "media_type": "movie",
-            "release_date": "2006-06-08"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Resident Evil",
           "tmdb": {
             "id": 1423191,
@@ -1377,16 +1559,25 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Frozen",
+          "rank": 6,
+          "title": "Give the Devil His Due",
           "tmdb": {
-            "id": 109445,
+            "id": 54333,
             "media_type": "movie",
-            "release_date": "2013-11-20"
+            "release_date": "1985-10-01"
           }
         },
         {
-          "rank": 9,
+          "rank": 7,
+          "title": "Home Alone",
+          "tmdb": {
+            "id": 771,
+            "media_type": "movie",
+            "release_date": "1990-11-16"
+          }
+        },
+        {
+          "rank": 8,
           "title": "Three Wishes for Cinderella",
           "tmdb": {
             "id": 8703,
@@ -1395,22 +1586,31 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Project Hail Mary",
+          "rank": 9,
+          "title": "Long Live Ghosts!",
           "tmdb": {
-            "id": 687163,
+            "id": 46632,
             "media_type": "movie",
-            "release_date": "2026-03-15"
+            "release_date": "1977-11-11"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "The Dog Stars",
+          "tmdb": {
+            "id": 1384216,
+            "media_type": "movie",
+            "release_date": "2026-08-26"
           }
         }
       ]
     },
     {
       "catalog_id": "rakuten-tv.movies",
-      "heading": "TOP Movies on Rakuten TV in the Czech Republic on December 4, 2026",
+      "heading": "TOP Movies on Rakuten TV in the Czech Republic on December 5, 2026",
       "category": "movies",
       "platform": "Rakuten TV",
-      "date": "December 4, 2026",
+      "date": "December 5, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1507,10 +1707,10 @@
     },
     {
       "catalog_id": "canal.movies",
-      "heading": "TOP Movies on Canal+ in the Czech Republic on December 4, 2026",
+      "heading": "TOP Movies on Canal+ in the Czech Republic on December 5, 2026",
       "category": "movies",
       "platform": "Canal+",
-      "date": "December 4, 2026",
+      "date": "December 5, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1542,11 +1742,11 @@
         },
         {
           "rank": 4,
-          "title": "The Drama",
+          "title": "Jurassic World: Fallen Kingdom",
           "tmdb": {
-            "id": 1325734,
+            "id": 351286,
             "media_type": "movie",
-            "release_date": "2026-04-01"
+            "release_date": "2018-06-06"
           }
         },
         {
@@ -1560,20 +1760,20 @@
         },
         {
           "rank": 6,
-          "title": "Jurassic World: Fallen Kingdom",
-          "tmdb": {
-            "id": 351286,
-            "media_type": "movie",
-            "release_date": "2018-06-06"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Bardotky",
           "tmdb": {
             "id": 1514111,
             "media_type": "movie",
             "release_date": "2026-07-23"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "The Drama",
+          "tmdb": {
+            "id": 1325734,
+            "media_type": "movie",
+            "release_date": "2026-04-01"
           }
         },
         {
@@ -1596,21 +1796,21 @@
         },
         {
           "rank": 10,
-          "title": "Dead of Winter",
+          "title": "Little Thief",
           "tmdb": {
-            "id": 1235746,
+            "id": 300348,
             "media_type": "movie",
-            "release_date": "2025-09-23"
+            "release_date": "2011-01-01"
           }
         }
       ]
     },
     {
       "catalog_id": "canal.series",
-      "heading": "TOP TV Shows on Canal+ in the Czech Republic on December 4, 2026",
+      "heading": "TOP TV Shows on Canal+ in the Czech Republic on December 5, 2026",
       "category": "tv shows",
       "platform": "Canal+",
-      "date": "December 4, 2026",
+      "date": "December 5, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1651,6 +1851,15 @@
         },
         {
           "rank": 5,
+          "title": "Memory of a Killer",
+          "tmdb": {
+            "id": 291339,
+            "media_type": "tv",
+            "release_date": "2026-01-25"
+          }
+        },
+        {
+          "rank": 6,
           "title": "FBI: Most Wanted",
           "tmdb": {
             "id": 94372,
@@ -1659,7 +1868,7 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 7,
           "title": "Mayfair Witches",
           "tmdb": {
             "id": 207863,
@@ -1668,7 +1877,7 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 8,
           "title": "FBI",
           "tmdb": {
             "id": 80748,
@@ -1677,40 +1886,31 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 9,
+          "title": "Steeltown Murders",
+          "tmdb": {
+            "id": 219378,
+            "media_type": "tv",
+            "release_date": "2023-05-15"
+          }
+        },
+        {
+          "rank": 10,
           "title": "S.W.A.T.",
           "tmdb": {
             "id": 71790,
             "media_type": "tv",
             "release_date": "2017-11-02"
           }
-        },
-        {
-          "rank": 9,
-          "title": "Talamasca: The Secret Order",
-          "tmdb": {
-            "id": 256624,
-            "media_type": "tv",
-            "release_date": "2025-10-19"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "Memory of a Killer",
-          "tmdb": {
-            "id": 291339,
-            "media_type": "tv",
-            "release_date": "2026-01-25"
-          }
         }
       ]
     },
     {
       "catalog_id": "oneplay.movies",
-      "heading": "TOP Movies on Oneplay in the Czech Republic on December 4, 2026",
+      "heading": "TOP Movies on Oneplay in the Czech Republic on December 5, 2026",
       "category": "movies",
       "platform": "Oneplay",
-      "date": "December 4, 2026",
+      "date": "December 5, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1733,60 +1933,6 @@
         },
         {
           "rank": 3,
-          "title": "Dovolená v Českém ráji",
-          "tmdb": {
-            "id": 1661097,
-            "media_type": "movie",
-            "release_date": "2026-07-30"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Dog",
-          "tmdb": {
-            "id": 626735,
-            "media_type": "movie",
-            "release_date": "2022-02-17"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Gladiator II",
-          "tmdb": {
-            "id": 558449,
-            "media_type": "movie",
-            "release_date": "2024-11-13"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Kiss the Girls",
-          "tmdb": {
-            "id": 9437,
-            "media_type": "movie",
-            "release_date": "1997-09-29"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Daddy's Home",
-          "tmdb": {
-            "id": 274167,
-            "media_type": "movie",
-            "release_date": "2015-12-25"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "A Royal Winter",
-          "tmdb": {
-            "id": 435107,
-            "media_type": "movie",
-            "release_date": "2017-01-14"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Land of Bad",
           "tmdb": {
             "id": 969492,
@@ -1795,31 +1941,85 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Probudím se včera",
+          "rank": 4,
+          "title": "Gladiator II",
           "tmdb": {
-            "id": 140713,
+            "id": 558449,
             "media_type": "movie",
-            "release_date": "2012-03-15"
+            "release_date": "2024-11-13"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Dog",
+          "tmdb": {
+            "id": 626735,
+            "media_type": "movie",
+            "release_date": "2022-02-17"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Give the Devil His Due",
+          "tmdb": {
+            "id": 54333,
+            "media_type": "movie",
+            "release_date": "1985-10-01"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "How the Grinch Stole Christmas",
+          "tmdb": {
+            "id": 8871,
+            "media_type": "movie",
+            "release_date": "2000-11-17"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Daddy's Home",
+          "tmdb": {
+            "id": 274167,
+            "media_type": "movie",
+            "release_date": "2015-12-25"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "A Royal Winter",
+          "tmdb": {
+            "id": 435107,
+            "media_type": "movie",
+            "release_date": "2017-01-14"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Dovolená v Českém ráji",
+          "tmdb": {
+            "id": 1661097,
+            "media_type": "movie",
+            "release_date": "2026-07-30"
           }
         }
       ]
     },
     {
       "catalog_id": "oneplay.series",
-      "heading": "TOP TV Shows on Oneplay in the Czech Republic on December 4, 2026",
+      "heading": "TOP TV Shows on Oneplay in the Czech Republic on December 5, 2026",
       "category": "tv shows",
       "platform": "Oneplay",
-      "date": "December 4, 2026",
+      "date": "December 5, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "The Lord of the Rings: The Rings of Power",
+          "title": "The Serpent Queen",
           "tmdb": {
-            "id": 84773,
+            "id": 118189,
             "media_type": "tv",
-            "release_date": "2022-09-01"
+            "release_date": "2022-09-11"
           }
         },
         {
@@ -1833,11 +2033,11 @@
         },
         {
           "rank": 3,
-          "title": "House",
+          "title": "The Lord of the Rings: The Rings of Power",
           "tmdb": {
-            "id": 1408,
+            "id": 84773,
             "media_type": "tv",
-            "release_date": "2004-11-16"
+            "release_date": "2022-09-01"
           }
         },
         {
@@ -1851,20 +2051,15 @@
         },
         {
           "rank": 5,
-          "title": "The Serpent Queen",
+          "title": "House",
           "tmdb": {
-            "id": 118189,
+            "id": 1408,
             "media_type": "tv",
-            "release_date": "2022-09-11"
+            "release_date": "2004-11-16"
           }
         },
         {
           "rank": 6,
-          "title": "Alarm for Cobra 11: The Motorway Police",
-          "tmdb": null
-        },
-        {
-          "rank": 7,
           "title": "The Middle",
           "tmdb": {
             "id": 1422,
@@ -1873,13 +2068,18 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 7,
           "title": "Yali Çapkini",
           "tmdb": {
             "id": 210865,
             "media_type": "tv",
             "release_date": "2022-09-23"
           }
+        },
+        {
+          "rank": 8,
+          "title": "Alarm for Cobra 11: The Motorway Police",
+          "tmdb": null
         },
         {
           "rank": 9,
@@ -1903,28 +2103,28 @@
     },
     {
       "catalog_id": "skyshowtime.movies",
-      "heading": "TOP Movies on SkyShowtime in the Czech Republic on December 4, 2026",
+      "heading": "TOP Movies on SkyShowtime in the Czech Republic on December 5, 2026",
       "category": "movies",
       "platform": "SkyShowtime",
-      "date": "December 4, 2026",
+      "date": "December 5, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Scary Movie",
+          "tmdb": {
+            "id": 1273221,
+            "media_type": "movie",
+            "release_date": "2026-06-03"
+          }
+        },
+        {
+          "rank": 2,
           "title": "Michael",
           "tmdb": {
             "id": 936075,
             "media_type": "movie",
             "release_date": "2026-04-22"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Passenger",
-          "tmdb": {
-            "id": 1368314,
-            "media_type": "movie",
-            "release_date": "2026-05-20"
           }
         },
         {
@@ -1938,20 +2138,20 @@
         },
         {
           "rank": 4,
+          "title": "Passenger",
+          "tmdb": {
+            "id": 1368314,
+            "media_type": "movie",
+            "release_date": "2026-05-20"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Despicable Me",
           "tmdb": {
             "id": 20352,
             "media_type": "movie",
             "release_date": "2010-07-08"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Minions",
-          "tmdb": {
-            "id": 211672,
-            "media_type": "movie",
-            "release_date": "2015-06-17"
           }
         },
         {
@@ -1965,11 +2165,11 @@
         },
         {
           "rank": 7,
-          "title": "King Ivory",
+          "title": "Minions",
           "tmdb": {
-            "id": 1155324,
+            "id": 211672,
             "media_type": "movie",
-            "release_date": "2025-05-08"
+            "release_date": "2015-06-17"
           }
         },
         {
@@ -1983,30 +2183,30 @@
         },
         {
           "rank": 9,
-          "title": "Battleship",
+          "title": "The Dictator",
           "tmdb": {
-            "id": 44833,
+            "id": 76493,
             "media_type": "movie",
-            "release_date": "2012-04-11"
+            "release_date": "2012-05-15"
           }
         },
         {
           "rank": 10,
-          "title": "Significant Other",
+          "title": "King Ivory",
           "tmdb": {
-            "id": 901385,
+            "id": 1155324,
             "media_type": "movie",
-            "release_date": "2022-10-06"
+            "release_date": "2025-05-08"
           }
         }
       ]
     },
     {
       "catalog_id": "skyshowtime.series",
-      "heading": "TOP TV Shows on SkyShowtime in the Czech Republic on December 4, 2026",
+      "heading": "TOP TV Shows on SkyShowtime in the Czech Republic on December 5, 2026",
       "category": "tv shows",
       "platform": "SkyShowtime",
-      "date": "December 4, 2026",
+      "date": "December 5, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -2020,6 +2220,15 @@
         },
         {
           "rank": 2,
+          "title": "Marshals",
+          "tmdb": {
+            "id": 290856,
+            "media_type": "tv",
+            "release_date": "2026-03-01"
+          }
+        },
+        {
+          "rank": 3,
           "title": "Dexter: Resurrection",
           "tmdb": {
             "id": 259909,
@@ -2028,21 +2237,12 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 4,
           "title": "MobLand",
           "tmdb": {
             "id": 247718,
             "media_type": "tv",
             "release_date": "2025-03-30"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Sweetpea",
-          "tmdb": {
-            "id": 218347,
-            "media_type": "tv",
-            "release_date": "2024-10-10"
           }
         },
         {
@@ -2056,11 +2256,11 @@
         },
         {
           "rank": 6,
-          "title": "Marshals",
+          "title": "Sweetpea",
           "tmdb": {
-            "id": 290856,
+            "id": 218347,
             "media_type": "tv",
-            "release_date": "2026-03-01"
+            "release_date": "2024-10-10"
           }
         },
         {
@@ -2083,30 +2283,30 @@
         },
         {
           "rank": 9,
+          "title": "The Paper",
+          "tmdb": {
+            "id": 253941,
+            "media_type": "tv",
+            "release_date": "2025-09-04"
+          }
+        },
+        {
+          "rank": 10,
           "title": "Transplant",
           "tmdb": {
             "id": 99530,
             "media_type": "tv",
             "release_date": "2020-02-26"
           }
-        },
-        {
-          "rank": 10,
-          "title": "Where the Sun Always Shines",
-          "tmdb": {
-            "id": 294405,
-            "media_type": "tv",
-            "release_date": "2025-11-10"
-          }
         }
       ]
     },
     {
       "catalog_id": "prima.movies",
-      "heading": "TOP Movies on prima+ in the Czech Republic on December 4, 2026",
+      "heading": "TOP Movies on prima+ in the Czech Republic on December 5, 2026",
       "category": "movies",
       "platform": "prima+",
-      "date": "December 4, 2026",
+      "date": "December 5, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -2203,10 +2403,10 @@
     },
     {
       "catalog_id": "prima.series",
-      "heading": "TOP TV Shows on prima+ in the Czech Republic on December 4, 2026",
+      "heading": "TOP TV Shows on prima+ in the Czech Republic on December 5, 2026",
       "category": "tv shows",
       "platform": "prima+",
-      "date": "December 4, 2026",
+      "date": "December 5, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -2299,10 +2499,10 @@
     },
     {
       "catalog_id": "ivysilani.overall",
-      "heading": "TOP Overall on iVysilani in the Czech Republic on December 4, 2026",
+      "heading": "TOP Overall on iVysilani in the Czech Republic on December 5, 2026",
       "category": "overall",
       "platform": "iVysilani",
-      "date": "December 4, 2026",
+      "date": "December 5, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -2316,20 +2516,20 @@
         },
         {
           "rank": 2,
+          "title": "Trapped",
+          "tmdb": {
+            "id": 6867,
+            "media_type": "tv",
+            "release_date": "2007-09-28"
+          }
+        },
+        {
+          "rank": 3,
           "title": "Hec",
           "tmdb": {
             "id": 339976,
             "media_type": "tv",
             "release_date": "2026-10-25"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Případy 1. oddělení",
-          "tmdb": {
-            "id": 64376,
-            "media_type": "tv",
-            "release_date": "2014-01-06"
           }
         },
         {
@@ -2343,29 +2543,25 @@
         },
         {
           "rank": 5,
-          "title": "Trapped",
+          "title": "Případy 1. oddělení",
           "tmdb": {
-            "id": 64852,
+            "id": 64376,
             "media_type": "tv",
-            "release_date": "2015-12-27"
+            "release_date": "2014-01-06"
           }
         },
         {
           "rank": 6,
+          "title": "Biathlon",
+          "tmdb": null
+        },
+        {
+          "rank": 7,
           "title": "Red Dwarf",
           "tmdb": {
             "id": 326,
             "media_type": "tv",
             "release_date": "1988-02-15"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Angels of Everyday",
-          "tmdb": {
-            "id": 329921,
-            "media_type": "movie",
-            "release_date": "2014-10-09"
           }
         },
         {
@@ -2379,8 +2575,12 @@
         },
         {
           "rank": 9,
-          "title": "Inspector Dupin: Brittany's Surf",
-          "tmdb": null
+          "title": "Všechnopárty",
+          "tmdb": {
+            "id": 54637,
+            "media_type": "tv",
+            "release_date": "2005-11-24"
+          }
         },
         {
           "rank": 10,
