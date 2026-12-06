@@ -1,20 +1,29 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/israel/",
-  "page_title": "TOP 10 on Streaming in Israel on December 5, 2026",
+  "page_title": "TOP 10 on Streaming in Israel on December 6, 2026",
   "region": "israel",
-  "date": "December 5, 2026",
-  "scraped_at_utc": "2026-12-05T22:33:05.139310+00:00",
+  "date": "December 6, 2026",
+  "scraped_at_utc": "2026-12-06T22:32:40.526448+00:00",
   "charts": [
     {
       "catalog_id": "netflix.movies",
-      "heading": "TOP Movies on Netflix in Israel on December 5, 2026",
+      "heading": "TOP Movies on Netflix in Israel on December 6, 2026",
       "category": "movies",
       "platform": "Netflix",
-      "date": "December 5, 2026",
+      "date": "December 6, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Checkout: The Movie",
+          "tmdb": {
+            "id": 1568027,
+            "media_type": "movie",
+            "release_date": "2026-06-17"
+          }
+        },
+        {
+          "rank": 2,
           "title": "In a Holidaze",
           "tmdb": {
             "id": 1588626,
@@ -23,21 +32,12 @@
           }
         },
         {
-          "rank": 2,
+          "rank": 3,
           "title": "Spider-Man: Brand New Day",
           "tmdb": {
             "id": 969681,
             "media_type": "movie",
             "release_date": "2026-07-29"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Checkout: The Movie",
-          "tmdb": {
-            "id": 1568027,
-            "media_type": "movie",
-            "release_date": "2026-06-17"
           }
         },
         {
@@ -60,20 +60,20 @@
         },
         {
           "rank": 6,
-          "title": "Steps",
-          "tmdb": {
-            "id": 1595124,
-            "media_type": "movie",
-            "release_date": "2026-11-20"
-          }
-        },
-        {
-          "rank": 7,
           "title": "The Thomas Crown Affair",
           "tmdb": {
             "id": 913,
             "media_type": "movie",
             "release_date": "1999-08-06"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Steps",
+          "tmdb": {
+            "id": 1595124,
+            "media_type": "movie",
+            "release_date": "2026-11-20"
           }
         },
         {
@@ -96,21 +96,21 @@
         },
         {
           "rank": 10,
-          "title": "Ace Ventura: When Nature Calls",
+          "title": "Nobody",
           "tmdb": {
-            "id": 9273,
+            "id": 615457,
             "media_type": "movie",
-            "release_date": "1995-11-10"
+            "release_date": "2021-03-18"
           }
         }
       ]
     },
     {
       "catalog_id": "netflix.series",
-      "heading": "TOP TV Shows on Netflix in Israel on December 5, 2026",
+      "heading": "TOP TV Shows on Netflix in Israel on December 6, 2026",
       "category": "tv shows",
       "platform": "Netflix",
-      "date": "December 5, 2026",
+      "date": "December 6, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -133,24 +133,6 @@
         },
         {
           "rank": 3,
-          "title": "Salish's 12 Games of Christmas",
-          "tmdb": {
-            "id": 341600,
-            "media_type": "tv",
-            "release_date": "2026-11-28"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "World War II: Behind Enemy Lines",
-          "tmdb": {
-            "id": 343798,
-            "media_type": "tv",
-            "release_date": "2026-12-02"
-          }
-        },
-        {
-          "rank": 5,
           "title": "The Hunting Wives",
           "tmdb": {
             "id": 244447,
@@ -159,7 +141,16 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 4,
+          "title": "Salish's 12 Games of Christmas",
+          "tmdb": {
+            "id": 341600,
+            "media_type": "tv",
+            "release_date": "2026-11-28"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Bros",
           "tmdb": {
             "id": 251842,
@@ -168,25 +159,7 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Toos: The Van der Valk Kidnapping",
-          "tmdb": {
-            "id": 302837,
-            "media_type": "tv",
-            "release_date": "2026-11-26"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "The Body",
-          "tmdb": {
-            "id": 291507,
-            "media_type": "tv",
-            "release_date": "2026-11-11"
-          }
-        },
-        {
-          "rank": 9,
+          "rank": 6,
           "title": "Selling Sunset",
           "tmdb": {
             "id": 87826,
@@ -195,22 +168,49 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Black Doves",
+          "rank": 7,
+          "title": "World War II: Behind Enemy Lines",
           "tmdb": {
-            "id": 225385,
+            "id": 343798,
             "media_type": "tv",
-            "release_date": "2024-12-05"
+            "release_date": "2026-12-02"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Toos: The Van der Valk Kidnapping",
+          "tmdb": {
+            "id": 302837,
+            "media_type": "tv",
+            "release_date": "2026-11-26"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "The December Breeze",
+          "tmdb": {
+            "id": 340516,
+            "media_type": "tv",
+            "release_date": "2026-12-04"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "The Body",
+          "tmdb": {
+            "id": 291507,
+            "media_type": "tv",
+            "release_date": "2026-11-11"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.movies",
-      "heading": "TOP Movies on Apple TV in Israel on December 5, 2026",
+      "heading": "TOP Movies on Apple TV in Israel on December 6, 2026",
       "category": "movies",
       "platform": "Apple TV",
-      "date": "December 5, 2026",
+      "date": "December 6, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -224,15 +224,6 @@
         },
         {
           "rank": 2,
-          "title": "Minority Report",
-          "tmdb": {
-            "id": 180,
-            "media_type": "movie",
-            "release_date": "2002-06-20"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Wolfs",
           "tmdb": {
             "id": 877817,
@@ -241,21 +232,30 @@
           }
         },
         {
-          "rank": 4,
-          "title": "Men in Black",
+          "rank": 3,
+          "title": "Minority Report",
           "tmdb": {
-            "id": 607,
+            "id": 180,
             "media_type": "movie",
-            "release_date": "1997-07-02"
+            "release_date": "2002-06-20"
           }
         },
         {
-          "rank": 5,
+          "rank": 4,
           "title": "Mayday",
           "tmdb": {
             "id": 1137844,
             "media_type": "movie",
             "release_date": "2026-09-03"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Men in Black",
+          "tmdb": {
+            "id": 607,
+            "media_type": "movie",
+            "release_date": "1997-07-02"
           }
         },
         {
@@ -269,15 +269,6 @@
         },
         {
           "rank": 7,
-          "title": "Ready Player One",
-          "tmdb": {
-            "id": 333339,
-            "media_type": "movie",
-            "release_date": "2018-03-28"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Spider-Man: Far from Home",
           "tmdb": {
             "id": 429617,
@@ -286,7 +277,7 @@
           }
         },
         {
-          "rank": 9,
+          "rank": 8,
           "title": "Tenzing",
           "tmdb": {
             "id": 1288069,
@@ -295,40 +286,49 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Mad Max: Fury Road",
+          "rank": 9,
+          "title": "Ready Player One",
           "tmdb": {
-            "id": 76341,
+            "id": 333339,
             "media_type": "movie",
-            "release_date": "2015-05-13"
+            "release_date": "2018-03-28"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Eat Pray Love",
+          "tmdb": {
+            "id": 38167,
+            "media_type": "movie",
+            "release_date": "2010-08-12"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.series",
-      "heading": "TOP TV Shows on Apple TV in Israel on December 5, 2026",
+      "heading": "TOP TV Shows on Apple TV in Israel on December 6, 2026",
       "category": "tv shows",
       "platform": "Apple TV",
-      "date": "December 5, 2026",
+      "date": "December 6, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Nocturne",
-          "tmdb": {
-            "id": 292741,
-            "media_type": "tv",
-            "release_date": "2026-10-29"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Bad Monkey",
           "tmdb": {
             "id": 130853,
             "media_type": "tv",
             "release_date": "2024-08-13"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "Nocturne",
+          "tmdb": {
+            "id": 292741,
+            "media_type": "tv",
+            "release_date": "2026-10-29"
           }
         },
         {
@@ -360,20 +360,20 @@
         },
         {
           "rank": 6,
-          "title": "Stick",
-          "tmdb": {
-            "id": 248830,
-            "media_type": "tv",
-            "release_date": "2025-06-03"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Silo",
           "tmdb": {
             "id": 125988,
             "media_type": "tv",
             "release_date": "2023-05-04"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Stick",
+          "tmdb": {
+            "id": 248830,
+            "media_type": "tv",
+            "release_date": "2025-06-03"
           }
         },
         {
@@ -407,10 +407,10 @@
     },
     {
       "catalog_id": "apple-tv-store.movies",
-      "heading": "TOP Movies on Apple TV Store in Israel on December 5, 2026",
+      "heading": "TOP Movies on Apple TV Store in Israel on December 6, 2026",
       "category": "movies",
       "platform": "Apple TV Store",
-      "date": "December 5, 2026",
+      "date": "December 6, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -442,51 +442,6 @@
         },
         {
           "rank": 4,
-          "title": "Harry Potter and the Philosopher's Stone",
-          "tmdb": {
-            "id": 671,
-            "media_type": "movie",
-            "release_date": "2001-11-16"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Home Alone",
-          "tmdb": {
-            "id": 771,
-            "media_type": "movie",
-            "release_date": "1990-11-16"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Harry Potter and the Chamber of Secrets",
-          "tmdb": {
-            "id": 672,
-            "media_type": "movie",
-            "release_date": "2002-11-13"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Harry Potter and the Goblet of Fire",
-          "tmdb": {
-            "id": 674,
-            "media_type": "movie",
-            "release_date": "2005-11-16"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Project Hail Mary",
-          "tmdb": {
-            "id": 687163,
-            "media_type": "movie",
-            "release_date": "2026-03-15"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Rocky",
           "tmdb": {
             "id": 1366,
@@ -495,22 +450,67 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Dune",
+          "rank": 5,
+          "title": "Harry Potter and the Philosopher's Stone",
           "tmdb": {
-            "id": 438631,
+            "id": 671,
             "media_type": "movie",
-            "release_date": "2021-09-15"
+            "release_date": "2001-11-16"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Home Alone",
+          "tmdb": {
+            "id": 771,
+            "media_type": "movie",
+            "release_date": "1990-11-16"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Harry Potter and the Chamber of Secrets",
+          "tmdb": {
+            "id": 672,
+            "media_type": "movie",
+            "release_date": "2002-11-13"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Harry Potter and the Prisoner of Azkaban",
+          "tmdb": {
+            "id": 673,
+            "media_type": "movie",
+            "release_date": "2004-05-31"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Dune: Part Two",
+          "tmdb": {
+            "id": 693134,
+            "media_type": "movie",
+            "release_date": "2024-02-27"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Resident Evil",
+          "tmdb": {
+            "id": 1423191,
+            "media_type": "movie",
+            "release_date": "2026-09-16"
           }
         }
       ]
     },
     {
       "catalog_id": "shahid.movies",
-      "heading": "TOP Movies on Shahid in Israel on December 5, 2026",
+      "heading": "TOP Movies on Shahid in Israel on December 6, 2026",
       "category": "movies",
       "platform": "Shahid",
-      "date": "December 5, 2026",
+      "date": "December 6, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -542,11 +542,11 @@
         },
         {
           "rank": 4,
-          "title": "A Break of Happy Moments",
+          "title": "Bogeyman",
           "tmdb": {
-            "id": 1224392,
+            "id": 1129298,
             "media_type": "movie",
-            "release_date": "2024-04-10"
+            "release_date": "2023-06-26"
           }
         },
         {
@@ -560,33 +560,6 @@
         },
         {
           "rank": 6,
-          "title": "Bahebek",
-          "tmdb": {
-            "id": 969880,
-            "media_type": "movie",
-            "release_date": "2022-07-07"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Playing with the Kids",
-          "tmdb": {
-            "id": 1261562,
-            "media_type": "movie",
-            "release_date": "2024-06-13"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Bogeyman",
-          "tmdb": {
-            "id": 1129298,
-            "media_type": "movie",
-            "release_date": "2023-06-26"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Fozi Mozi And Tutti",
           "tmdb": {
             "id": 1274492,
@@ -595,40 +568,67 @@
           }
         },
         {
-          "rank": 10,
+          "rank": 7,
+          "title": "Bahebek",
+          "tmdb": {
+            "id": 969880,
+            "media_type": "movie",
+            "release_date": "2022-07-07"
+          }
+        },
+        {
+          "rank": 8,
           "title": "My Wife's Ex",
           "tmdb": {
             "id": 1276086,
             "media_type": "movie",
             "release_date": "2024-07-24"
           }
+        },
+        {
+          "rank": 9,
+          "title": "Playing with the Kids",
+          "tmdb": {
+            "id": 1261562,
+            "media_type": "movie",
+            "release_date": "2024-06-13"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "A Break of Happy Moments",
+          "tmdb": {
+            "id": 1224392,
+            "media_type": "movie",
+            "release_date": "2024-04-10"
+          }
         }
       ]
     },
     {
       "catalog_id": "shahid.series",
-      "heading": "TOP TV Shows on Shahid in Israel on December 5, 2026",
+      "heading": "TOP TV Shows on Shahid in Israel on December 6, 2026",
       "category": "tv shows",
       "platform": "Shahid",
-      "date": "December 5, 2026",
+      "date": "December 6, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Far Away",
-          "tmdb": {
-            "id": 274556,
-            "media_type": "tv",
-            "release_date": "2024-11-11"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Underground",
           "tmdb": {
             "id": 309328,
             "media_type": "tv",
             "release_date": "2026-01-28"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "Far Away",
+          "tmdb": {
+            "id": 274556,
+            "media_type": "tv",
+            "release_date": "2024-11-11"
           }
         },
         {
@@ -669,6 +669,15 @@
         },
         {
           "rank": 7,
+          "title": "Possible Love",
+          "tmdb": {
+            "id": 322499,
+            "media_type": "tv",
+            "release_date": "2026-06-18"
+          }
+        },
+        {
+          "rank": 8,
           "title": "The Pit",
           "tmdb": {
             "id": 74823,
@@ -677,7 +686,7 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 9,
           "title": "Esref Ruya",
           "tmdb": {
             "id": 283123,
@@ -686,18 +695,9 @@
           }
         },
         {
-          "rank": 9,
-          "title": "The Best Match",
-          "tmdb": null
-        },
-        {
           "rank": 10,
-          "title": "Possible Love",
-          "tmdb": {
-            "id": 322499,
-            "media_type": "tv",
-            "release_date": "2026-06-18"
-          }
+          "title": "You are the One I Love",
+          "tmdb": null
         }
       ]
     }
