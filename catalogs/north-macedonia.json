@@ -1,16 +1,16 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/north-macedonia/",
-  "page_title": "TOP 10 on Streaming in North Macedonia on December 9, 2026",
+  "page_title": "TOP 10 on Streaming in North Macedonia on December 10, 2026",
   "region": "north-macedonia",
-  "date": "December 9, 2026",
-  "scraped_at_utc": "2026-12-10T06:02:41.286754+00:00",
+  "date": "December 10, 2026",
+  "scraped_at_utc": "2026-12-11T07:54:37.226032+00:00",
   "charts": [
     {
       "catalog_id": "hbo-max.movies",
-      "heading": "TOP Movies on HBO Max in North Macedonia on December 9, 2026",
+      "heading": "TOP Movies on HBO Max in North Macedonia on December 10, 2026",
       "category": "movies",
       "platform": "HBO Max",
-      "date": "December 9, 2026",
+      "date": "December 10, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -24,20 +24,20 @@
         },
         {
           "rank": 2,
+          "title": "Dune",
+          "tmdb": {
+            "id": 438631,
+            "media_type": "movie",
+            "release_date": "2021-09-15"
+          }
+        },
+        {
+          "rank": 3,
           "title": "Dragonkeeper",
           "tmdb": {
             "id": 588648,
             "media_type": "movie",
             "release_date": "2024-04-11"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "After the Hunt",
-          "tmdb": {
-            "id": 1265063,
-            "media_type": "movie",
-            "release_date": "2025-10-09"
           }
         },
         {
@@ -51,11 +51,11 @@
         },
         {
           "rank": 5,
-          "title": "Dune",
+          "title": "After the Hunt",
           "tmdb": {
-            "id": 438631,
+            "id": 1265063,
             "media_type": "movie",
-            "release_date": "2021-09-15"
+            "release_date": "2025-10-09"
           }
         },
         {
@@ -87,30 +87,30 @@
         },
         {
           "rank": 9,
+          "title": "Normal",
+          "tmdb": {
+            "id": 1242332,
+            "media_type": "movie",
+            "release_date": "2026-04-16"
+          }
+        },
+        {
+          "rank": 10,
           "title": "In the Heart of the Sea",
           "tmdb": {
             "id": 205775,
             "media_type": "movie",
             "release_date": "2015-12-03"
           }
-        },
-        {
-          "rank": 10,
-          "title": "Playdate",
-          "tmdb": {
-            "id": 1248226,
-            "media_type": "movie",
-            "release_date": "2025-11-04"
-          }
         }
       ]
     },
     {
       "catalog_id": "hbo-max.series",
-      "heading": "TOP TV Shows on HBO Max in North Macedonia on December 9, 2026",
+      "heading": "TOP TV Shows on HBO Max in North Macedonia on December 10, 2026",
       "category": "tv shows",
       "platform": "HBO Max",
-      "date": "December 9, 2026",
+      "date": "December 10, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -133,20 +133,20 @@
         },
         {
           "rank": 3,
-          "title": "The Good Daughter",
-          "tmdb": {
-            "id": 249565,
-            "media_type": "tv",
-            "release_date": "2026-11-12"
-          }
-        },
-        {
-          "rank": 4,
           "title": "YAGA",
           "tmdb": {
             "id": 314360,
             "media_type": "tv",
             "release_date": "2026-10-23"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "The Good Daughter",
+          "tmdb": {
+            "id": 249565,
+            "media_type": "tv",
+            "release_date": "2026-11-12"
           }
         },
         {
@@ -160,33 +160,6 @@
         },
         {
           "rank": 6,
-          "title": "Andrew Tate: Toxic Empire",
-          "tmdb": {
-            "id": 343245,
-            "media_type": "tv",
-            "release_date": "2026-11-25"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Melania Rea",
-          "tmdb": {
-            "id": 339697,
-            "media_type": "tv",
-            "release_date": "2026-11-06"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Silent Night",
-          "tmdb": {
-            "id": 305245,
-            "media_type": "tv",
-            "release_date": "2026-11-13"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Toxic",
           "tmdb": {
             "id": 289196,
@@ -195,22 +168,49 @@
           }
         },
         {
-          "rank": 10,
-          "title": "90 Day: Hunt For Love",
+          "rank": 7,
+          "title": "Andrew Tate: Toxic Empire",
           "tmdb": {
-            "id": 290564,
+            "id": 343245,
             "media_type": "tv",
-            "release_date": "2025-05-26"
+            "release_date": "2026-11-25"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Melania Rea",
+          "tmdb": {
+            "id": 339697,
+            "media_type": "tv",
+            "release_date": "2026-11-06"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Silent Night",
+          "tmdb": {
+            "id": 305245,
+            "media_type": "tv",
+            "release_date": "2026-11-13"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Outlander: Blood of My Blood",
+          "tmdb": {
+            "id": 207484,
+            "media_type": "tv",
+            "release_date": "2025-08-08"
           }
         }
       ]
     },
     {
       "catalog_id": "disney.overall",
-      "heading": "TOP Overall on Disney+ in North Macedonia on December 9, 2026",
+      "heading": "TOP Overall on Disney+ in North Macedonia on December 10, 2026",
       "category": "overall",
       "platform": "Disney+",
-      "date": "December 9, 2026",
+      "date": "December 10, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -307,10 +307,10 @@
     },
     {
       "catalog_id": "disney.movies",
-      "heading": "TOP Movies on Disney+ in North Macedonia on December 9, 2026",
+      "heading": "TOP Movies on Disney+ in North Macedonia on December 10, 2026",
       "category": "movies",
       "platform": "Disney+",
-      "date": "December 9, 2026",
+      "date": "December 10, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -342,15 +342,6 @@
         },
         {
           "rank": 4,
-          "title": "Home Alone 3",
-          "tmdb": {
-            "id": 9714,
-            "media_type": "movie",
-            "release_date": "1997-12-12"
-          }
-        },
-        {
-          "rank": 5,
           "title": "Avengers: Endgame",
           "tmdb": {
             "id": 299534,
@@ -359,34 +350,25 @@
           }
         },
         {
-          "rank": 6,
-          "title": "The Wedding",
+          "rank": 5,
+          "title": "Home Alone 4",
           "tmdb": {
-            "id": 288887,
+            "id": 12536,
             "media_type": "movie",
-            "release_date": "1998-02-22"
+            "release_date": "2002-11-03"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Home Alone 3",
+          "tmdb": {
+            "id": 9714,
+            "media_type": "movie",
+            "release_date": "1997-12-12"
           }
         },
         {
           "rank": 7,
-          "title": "Diary of a Wimpy Kid Christmas: The Getaway",
-          "tmdb": {
-            "id": 1519780,
-            "media_type": "movie",
-            "release_date": "2026-12-04"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Dasher",
-          "tmdb": {
-            "id": 1817736,
-            "media_type": "movie",
-            "release_date": "2026-11-27"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Frozen",
           "tmdb": {
             "id": 109445,
@@ -395,89 +377,44 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Minions",
+          "rank": 8,
+          "title": "Diary of a Wimpy Kid Christmas: The Getaway",
           "tmdb": {
-            "id": 211672,
+            "id": 1519780,
             "media_type": "movie",
-            "release_date": "2015-06-17"
+            "release_date": "2026-12-04"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "The Wedding",
+          "tmdb": {
+            "id": 288887,
+            "media_type": "movie",
+            "release_date": "1998-02-22"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Dasher",
+          "tmdb": {
+            "id": 1817736,
+            "media_type": "movie",
+            "release_date": "2026-11-27"
           }
         }
       ]
     },
     {
       "catalog_id": "disney.series",
-      "heading": "TOP TV Shows on Disney+ in North Macedonia on December 9, 2026",
+      "heading": "TOP TV Shows on Disney+ in North Macedonia on December 10, 2026",
       "category": "tv shows",
       "platform": "Disney+",
-      "date": "December 9, 2026",
+      "date": "December 10, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Only Murders in the Building",
-          "tmdb": {
-            "id": 107113,
-            "media_type": "tv",
-            "release_date": "2021-08-31"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Percy Jackson and the Olympians",
-          "tmdb": {
-            "id": 103540,
-            "media_type": "tv",
-            "release_date": "2023-12-19"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Charmed",
-          "tmdb": {
-            "id": 1981,
-            "media_type": "tv",
-            "release_date": "1998-10-07"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "The Kardashians",
-          "tmdb": {
-            "id": 154521,
-            "media_type": "tv",
-            "release_date": "2022-04-14"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Grey's Anatomy",
-          "tmdb": {
-            "id": 1416,
-            "media_type": "tv",
-            "release_date": "2005-03-27"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Loki",
-          "tmdb": {
-            "id": 84958,
-            "media_type": "tv",
-            "release_date": "2021-06-09"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "VisionQuest",
-          "tmdb": {
-            "id": 213375,
-            "media_type": "tv",
-            "release_date": "2026-10-13"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Tracker",
           "tmdb": {
             "id": 211288,
@@ -486,31 +423,94 @@
           }
         },
         {
+          "rank": 2,
+          "title": "Only Murders in the Building",
+          "tmdb": {
+            "id": 107113,
+            "media_type": "tv",
+            "release_date": "2021-08-31"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Percy Jackson and the Olympians",
+          "tmdb": {
+            "id": 103540,
+            "media_type": "tv",
+            "release_date": "2023-12-19"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Merry Berry Love",
+          "tmdb": {
+            "id": 305551,
+            "media_type": "tv",
+            "release_date": "2026-10-07"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Charmed",
+          "tmdb": {
+            "id": 1981,
+            "media_type": "tv",
+            "release_date": "1998-10-07"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Grey's Anatomy",
+          "tmdb": {
+            "id": 1416,
+            "media_type": "tv",
+            "release_date": "2005-03-27"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "The Kardashians",
+          "tmdb": {
+            "id": 154521,
+            "media_type": "tv",
+            "release_date": "2022-04-14"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Loki",
+          "tmdb": {
+            "id": 84958,
+            "media_type": "tv",
+            "release_date": "2021-06-09"
+          }
+        },
+        {
           "rank": 9,
+          "title": "VisionQuest",
+          "tmdb": {
+            "id": 213375,
+            "media_type": "tv",
+            "release_date": "2026-10-13"
+          }
+        },
+        {
+          "rank": 10,
           "title": "The Remarried Empress",
           "tmdb": {
             "id": 279246,
             "media_type": "tv",
             "release_date": "2026-11-03"
           }
-        },
-        {
-          "rank": 10,
-          "title": "All's Fair",
-          "tmdb": {
-            "id": 258742,
-            "media_type": "tv",
-            "release_date": "2025-11-04"
-          }
         }
       ]
     },
     {
       "catalog_id": "google.movies",
-      "heading": "TOP Movies on Google in North Macedonia on December 9, 2026",
+      "heading": "TOP Movies on Google in North Macedonia on December 10, 2026",
       "category": "movies",
       "platform": "Google",
-      "date": "December 9, 2026",
+      "date": "December 10, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -524,15 +524,6 @@
         },
         {
           "rank": 2,
-          "title": "Michael",
-          "tmdb": {
-            "id": 936075,
-            "media_type": "movie",
-            "release_date": "2026-04-22"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Home Alone",
           "tmdb": {
             "id": 771,
@@ -541,25 +532,16 @@
           }
         },
         {
+          "rank": 3,
+          "title": "Harry Potter and the Goblet of Fire",
+          "tmdb": {
+            "id": 674,
+            "media_type": "movie",
+            "release_date": "2005-11-16"
+          }
+        },
+        {
           "rank": 4,
-          "title": "Insidious: Out of the Further",
-          "tmdb": {
-            "id": 1291595,
-            "media_type": "movie",
-            "release_date": "2026-08-19"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "The Secret Life of Pets 2",
-          "tmdb": {
-            "id": 412117,
-            "media_type": "movie",
-            "release_date": "2019-05-24"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Home Alone 2: Lost in New York",
           "tmdb": {
             "id": 772,
@@ -568,49 +550,67 @@
           }
         },
         {
-          "rank": 7,
-          "title": "The Grinch",
+          "rank": 5,
+          "title": "Jurassic World",
           "tmdb": {
-            "id": 360920,
+            "id": 135397,
             "media_type": "movie",
-            "release_date": "2018-11-08"
+            "release_date": "2015-06-06"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Eyes Wide Shut",
+          "tmdb": {
+            "id": 345,
+            "media_type": "movie",
+            "release_date": "1999-07-16"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Rocky II",
+          "tmdb": {
+            "id": 1367,
+            "media_type": "movie",
+            "release_date": "1979-06-15"
           }
         },
         {
           "rank": 8,
-          "title": "Trading Places",
+          "title": "Michael",
           "tmdb": {
-            "id": 1621,
+            "id": 936075,
             "media_type": "movie",
-            "release_date": "1983-06-07"
+            "release_date": "2026-04-22"
           }
         },
         {
           "rank": 9,
-          "title": "Fatal Attraction",
+          "title": "Troy",
           "tmdb": {
-            "id": 10998,
+            "id": 652,
             "media_type": "movie",
-            "release_date": "1987-09-18"
+            "release_date": "2004-05-13"
           }
         },
         {
           "rank": 10,
-          "title": "Harry Potter and the Order of the Phoenix",
+          "title": "Snakes on a Plane",
           "tmdb": {
-            "id": 675,
+            "id": 326,
             "media_type": "movie",
-            "release_date": "2007-07-08"
+            "release_date": "2006-08-17"
           }
         }
       ]
     },
     {
       "catalog_id": "skyshowtime.movies",
-      "heading": "TOP Movies on SkyShowtime in North Macedonia on December 9, 2026",
+      "heading": "TOP Movies on SkyShowtime in North Macedonia on December 10, 2026",
       "category": "movies",
       "platform": "SkyShowtime",
-      "date": "December 9, 2026",
+      "date": "December 10, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -633,42 +633,6 @@
         },
         {
           "rank": 3,
-          "title": "Passenger",
-          "tmdb": {
-            "id": 1368314,
-            "media_type": "movie",
-            "release_date": "2026-05-20"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Must Love Christmas",
-          "tmdb": {
-            "id": 971511,
-            "media_type": "movie",
-            "release_date": "2022-12-11"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "The Bourne Supremacy",
-          "tmdb": {
-            "id": 2502,
-            "media_type": "movie",
-            "release_date": "2004-07-23"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "The Bourne Identity",
-          "tmdb": {
-            "id": 2501,
-            "media_type": "movie",
-            "release_date": "2002-06-14"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Fit for Christmas",
           "tmdb": {
             "id": 1033528,
@@ -677,40 +641,76 @@
           }
         },
         {
-          "rank": 8,
-          "title": "In Cold Light",
+          "rank": 4,
+          "title": "Despicable Me 3",
           "tmdb": {
-            "id": 1128377,
+            "id": 324852,
             "media_type": "movie",
-            "release_date": "2026-01-23"
+            "release_date": "2017-06-15"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Miami Vice",
+          "tmdb": {
+            "id": 82,
+            "media_type": "movie",
+            "release_date": "2006-07-27"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Meet the Fockers",
+          "tmdb": {
+            "id": 693,
+            "media_type": "movie",
+            "release_date": "2004-12-22"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Shakespeare in Love",
+          "tmdb": {
+            "id": 1934,
+            "media_type": "movie",
+            "release_date": "1998-12-11"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "The Haunting Hour: Don't Think About It",
+          "tmdb": {
+            "id": 21935,
+            "media_type": "movie",
+            "release_date": "2007-09-04"
           }
         },
         {
           "rank": 9,
-          "title": "Seventh Son",
+          "title": "Must Love Christmas",
           "tmdb": {
-            "id": 68737,
+            "id": 971511,
             "media_type": "movie",
-            "release_date": "2014-12-12"
+            "release_date": "2022-12-11"
           }
         },
         {
           "rank": 10,
-          "title": "The Dictator",
+          "title": "This Is Christmas",
           "tmdb": {
-            "id": 76493,
+            "id": 1029208,
             "media_type": "movie",
-            "release_date": "2012-05-15"
+            "release_date": "2022-12-04"
           }
         }
       ]
     },
     {
       "catalog_id": "skyshowtime.series",
-      "heading": "TOP TV Shows on SkyShowtime in North Macedonia on December 9, 2026",
+      "heading": "TOP TV Shows on SkyShowtime in North Macedonia on December 10, 2026",
       "category": "tv shows",
       "platform": "SkyShowtime",
-      "date": "December 9, 2026",
+      "date": "December 10, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -724,11 +724,11 @@
         },
         {
           "rank": 2,
-          "title": "Sweetpea",
+          "title": "MobLand",
           "tmdb": {
-            "id": 218347,
+            "id": 247718,
             "media_type": "tv",
-            "release_date": "2024-10-10"
+            "release_date": "2025-03-30"
           }
         },
         {
@@ -742,15 +742,6 @@
         },
         {
           "rank": 4,
-          "title": "MobLand",
-          "tmdb": {
-            "id": 247718,
-            "media_type": "tv",
-            "release_date": "2025-03-30"
-          }
-        },
-        {
-          "rank": 5,
           "title": "Dexter: Resurrection",
           "tmdb": {
             "id": 259909,
@@ -759,16 +750,16 @@
           }
         },
         {
-          "rank": 6,
-          "title": "The Irrational",
+          "rank": 5,
+          "title": "Sweetpea",
           "tmdb": {
-            "id": 217211,
+            "id": 218347,
             "media_type": "tv",
-            "release_date": "2023-09-25"
+            "release_date": "2024-10-10"
           }
         },
         {
-          "rank": 7,
+          "rank": 6,
           "title": "Marshals",
           "tmdb": {
             "id": 290856,
@@ -777,7 +768,7 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 7,
           "title": "The F Ward",
           "tmdb": {
             "id": 325549,
@@ -786,21 +777,30 @@
           }
         },
         {
-          "rank": 9,
-          "title": "The Paper",
+          "rank": 8,
+          "title": "The Irrational",
           "tmdb": {
-            "id": 253941,
+            "id": 217211,
             "media_type": "tv",
-            "release_date": "2025-09-04"
+            "release_date": "2023-09-25"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Shades of Blue",
+          "tmdb": {
+            "id": 64433,
+            "media_type": "tv",
+            "release_date": "2016-01-07"
           }
         },
         {
           "rank": 10,
-          "title": "Star Trek: Short Treks",
+          "title": "HAPPY!",
           "tmdb": {
-            "id": 82491,
+            "id": 72339,
             "media_type": "tv",
-            "release_date": "2018-10-03"
+            "release_date": "2017-12-06"
           }
         }
       ]
