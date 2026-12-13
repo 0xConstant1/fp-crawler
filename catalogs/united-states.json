@@ -1,20 +1,29 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/united-states/",
-  "page_title": "TOP 10 on Streaming in the United States on December 11, 2026",
+  "page_title": "TOP 10 on Streaming in the United States on December 12, 2026",
   "region": "united-states",
-  "date": "December 11, 2026",
-  "scraped_at_utc": "2026-12-12T08:02:06.128857+00:00",
+  "date": "December 12, 2026",
+  "scraped_at_utc": "2026-12-13T06:15:44.608717+00:00",
   "charts": [
     {
       "catalog_id": "netflix.movies",
-      "heading": "TOP Movies on Netflix in the United States on December 11, 2026",
+      "heading": "TOP Movies on Netflix in the United States on December 12, 2026",
       "category": "movies",
       "platform": "Netflix",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Bad Day",
+          "tmdb": {
+            "id": 1515392,
+            "media_type": "movie",
+            "release_date": "2026-12-11"
+          }
+        },
+        {
+          "rank": 2,
           "title": "The Grinch",
           "tmdb": {
             "id": 360920,
@@ -23,21 +32,12 @@
           }
         },
         {
-          "rank": 2,
+          "rank": 3,
           "title": "Gifted",
           "tmdb": {
             "id": 400928,
             "media_type": "movie",
             "release_date": "2017-04-07"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "In a Holidaze",
-          "tmdb": {
-            "id": 1588626,
-            "media_type": "movie",
-            "release_date": "2026-12-02"
           }
         },
         {
@@ -60,11 +60,11 @@
         },
         {
           "rank": 6,
-          "title": "The Kitchen",
+          "title": "In a Holidaze",
           "tmdb": {
-            "id": 487680,
+            "id": 1588626,
             "media_type": "movie",
-            "release_date": "2019-08-08"
+            "release_date": "2026-12-02"
           }
         },
         {
@@ -87,43 +87,52 @@
         },
         {
           "rank": 9,
-          "title": "Three Identical Strangers",
-          "tmdb": {
-            "id": 489988,
-            "media_type": "movie",
-            "release_date": "2018-06-29"
-          }
-        },
-        {
-          "rank": 10,
           "title": "Shrek 2",
           "tmdb": {
             "id": 809,
             "media_type": "movie",
             "release_date": "2004-05-19"
           }
+        },
+        {
+          "rank": 10,
+          "title": "The Kitchen",
+          "tmdb": {
+            "id": 487680,
+            "media_type": "movie",
+            "release_date": "2019-08-08"
+          }
         }
       ]
     },
     {
       "catalog_id": "netflix.series",
-      "heading": "TOP TV Shows on Netflix in the United States on December 11, 2026",
+      "heading": "TOP TV Shows on Netflix in the United States on December 12, 2026",
       "category": "tv shows",
       "platform": "Netflix",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Trinity",
+          "title": "Tyson Fury vs. Anthony Joshua",
           "tmdb": {
-            "id": 294607,
-            "media_type": "tv",
-            "release_date": "2026-12-01"
+            "id": 1778790,
+            "media_type": "movie",
+            "release_date": "2026-12-11"
           }
         },
         {
           "rank": 2,
+          "title": "The Murder of JonBenét Ramsey",
+          "tmdb": {
+            "id": 270596,
+            "media_type": "tv",
+            "release_date": "2026-12-10"
+          }
+        },
+        {
+          "rank": 3,
           "title": "The Hunting Wives",
           "tmdb": {
             "id": 244447,
@@ -132,30 +141,21 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 4,
+          "title": "Trinity",
+          "tmdb": {
+            "id": 294607,
+            "media_type": "tv",
+            "release_date": "2026-12-01"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Pride and Prejudice",
           "tmdb": {
             "id": 288672,
             "media_type": "tv",
             "release_date": "2026-12-03"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Selling Sunset",
-          "tmdb": {
-            "id": 87826,
-            "media_type": "tv",
-            "release_date": "2019-03-22"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Collect & Praise",
-          "tmdb": {
-            "id": 340862,
-            "media_type": "tv",
-            "release_date": "2026-12-01"
           }
         },
         {
@@ -169,6 +169,24 @@
         },
         {
           "rank": 7,
+          "title": "Selling Sunset",
+          "tmdb": {
+            "id": 87826,
+            "media_type": "tv",
+            "release_date": "2019-03-22"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Collect & Praise",
+          "tmdb": {
+            "id": 340862,
+            "media_type": "tv",
+            "release_date": "2026-12-01"
+          }
+        },
+        {
+          "rank": 9,
           "title": "2 Broke Girls",
           "tmdb": {
             "id": 39340,
@@ -177,40 +195,22 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 10,
           "title": "The Body",
           "tmdb": {
             "id": 291507,
             "media_type": "tv",
             "release_date": "2026-11-11"
           }
-        },
-        {
-          "rank": 9,
-          "title": "The Trials of Karen Read",
-          "tmdb": {
-            "id": 340615,
-            "media_type": "tv",
-            "release_date": "2026-11-23"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "World War II: Behind Enemy Lines",
-          "tmdb": {
-            "id": 343798,
-            "media_type": "tv",
-            "release_date": "2026-12-02"
-          }
         }
       ]
     },
     {
       "catalog_id": "netflix.kids-movies",
-      "heading": "TOP Kids Movies on Netflix in the United States on December 11, 2026",
+      "heading": "TOP Kids Movies on Netflix in the United States on December 12, 2026",
       "category": "kids movies",
       "platform": "Netflix",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -269,20 +269,20 @@
         },
         {
           "rank": 7,
-          "title": "Steps",
-          "tmdb": {
-            "id": 1595124,
-            "media_type": "movie",
-            "release_date": "2026-11-20"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Holes",
           "tmdb": {
             "id": 8326,
             "media_type": "movie",
             "release_date": "2003-04-18"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Steps",
+          "tmdb": {
+            "id": 1595124,
+            "media_type": "movie",
+            "release_date": "2026-11-20"
           }
         },
         {
@@ -307,10 +307,10 @@
     },
     {
       "catalog_id": "netflix.kids-tv-shows",
-      "heading": "TOP Kids TV Shows on Netflix in the United States on December 11, 2026",
+      "heading": "TOP Kids TV Shows on Netflix in the United States on December 12, 2026",
       "category": "kids tv shows",
       "platform": "Netflix",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -407,10 +407,10 @@
     },
     {
       "catalog_id": "hbo-max.movies",
-      "heading": "TOP Movies on HBO Max in the United States on December 11, 2026",
+      "heading": "TOP Movies on HBO Max in the United States on December 12, 2026",
       "category": "movies",
       "platform": "HBO Max",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -424,20 +424,20 @@
         },
         {
           "rank": 2,
-          "title": "The End of Oak Street",
-          "tmdb": {
-            "id": 1101383,
-            "media_type": "movie",
-            "release_date": "2026-08-12"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Dune",
           "tmdb": {
             "id": 438631,
             "media_type": "movie",
             "release_date": "2021-09-15"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "The End of Oak Street",
+          "tmdb": {
+            "id": 1101383,
+            "media_type": "movie",
+            "release_date": "2026-08-12"
           }
         },
         {
@@ -487,30 +487,30 @@
         },
         {
           "rank": 9,
-          "title": "My Brother's Killer",
-          "tmdb": {
-            "id": 1620040,
-            "media_type": "movie",
-            "release_date": "2026-03-12"
-          }
-        },
-        {
-          "rank": 10,
           "title": "The Polar Express",
           "tmdb": {
             "id": 5255,
             "media_type": "movie",
             "release_date": "2004-11-10"
           }
+        },
+        {
+          "rank": 10,
+          "title": "My Brother's Killer",
+          "tmdb": {
+            "id": 1620040,
+            "media_type": "movie",
+            "release_date": "2026-03-12"
+          }
         }
       ]
     },
     {
       "catalog_id": "hbo-max.series",
-      "heading": "TOP TV Shows on HBO Max in the United States on December 11, 2026",
+      "heading": "TOP TV Shows on HBO Max in the United States on December 12, 2026",
       "category": "tv shows",
       "platform": "HBO Max",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -533,60 +533,6 @@
         },
         {
           "rank": 3,
-          "title": "It's Florida, Man.",
-          "tmdb": {
-            "id": 273801,
-            "media_type": "tv",
-            "release_date": "2024-10-18"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Deadly Women 2.0",
-          "tmdb": {
-            "id": 341780,
-            "media_type": "tv",
-            "release_date": "2026-11-10"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Holiday Baking Championship",
-          "tmdb": {
-            "id": 68598,
-            "media_type": "tv",
-            "release_date": "2014-11-09"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "My Big Fat Fabulous Life",
-          "tmdb": {
-            "id": 69880,
-            "media_type": "tv",
-            "release_date": "2015-01-13"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Beat Bobby Flay",
-          "tmdb": {
-            "id": 62481,
-            "media_type": "tv",
-            "release_date": "2013-08-24"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "I Want To Kill My Boss",
-          "tmdb": {
-            "id": 343244,
-            "media_type": "tv",
-            "release_date": "2026-11-24"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Andrew Tate: Toxic Empire",
           "tmdb": {
             "id": 343245,
@@ -595,22 +541,76 @@
           }
         },
         {
-          "rank": 10,
-          "title": "7 Little Johnstons",
+          "rank": 4,
+          "title": "It's Florida, Man.",
           "tmdb": {
-            "id": 62543,
+            "id": 273801,
             "media_type": "tv",
-            "release_date": "2015-03-31"
+            "release_date": "2024-10-18"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Harry Potter: Wizards of Baking",
+          "tmdb": {
+            "id": 254514,
+            "media_type": "tv",
+            "release_date": "2024-11-14"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Holiday Baking Championship",
+          "tmdb": {
+            "id": 68598,
+            "media_type": "tv",
+            "release_date": "2014-11-09"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Strike",
+          "tmdb": {
+            "id": 72748,
+            "media_type": "tv",
+            "release_date": "2017-08-27"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Deadly Women 2.0",
+          "tmdb": {
+            "id": 341780,
+            "media_type": "tv",
+            "release_date": "2026-11-10"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "90 Day Fiancé: The Other Way",
+          "tmdb": {
+            "id": 90046,
+            "media_type": "tv",
+            "release_date": "2019-06-03"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "I Want To Kill My Boss",
+          "tmdb": {
+            "id": 343244,
+            "media_type": "tv",
+            "release_date": "2026-11-24"
           }
         }
       ]
     },
     {
       "catalog_id": "hbo-max.overall",
-      "heading": "TOP Overall (from Amazon Channels) on HBO Max in the United States on December 11, 2026",
+      "heading": "TOP Overall (from Amazon Channels) on HBO Max in the United States on December 12, 2026",
       "category": "overall",
       "platform": "HBO Max",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -707,10 +707,10 @@
     },
     {
       "catalog_id": "disney.overall",
-      "heading": "TOP Overall on Disney+ in the United States on December 11, 2026",
+      "heading": "TOP Overall on Disney+ in the United States on December 12, 2026",
       "category": "overall",
       "platform": "Disney+",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -807,10 +807,10 @@
     },
     {
       "catalog_id": "disney.movies",
-      "heading": "TOP Movies on Disney+ in the United States on December 11, 2026",
+      "heading": "TOP Movies on Disney+ in the United States on December 12, 2026",
       "category": "movies",
       "platform": "Disney+",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -869,11 +869,11 @@
         },
         {
           "rank": 7,
-          "title": "The Santa Clause 2",
+          "title": "The Santa Clause 3: The Escape Clause",
           "tmdb": {
-            "id": 9021,
+            "id": 13767,
             "media_type": "movie",
-            "release_date": "2002-09-29"
+            "release_date": "2006-11-02"
           }
         },
         {
@@ -887,11 +887,11 @@
         },
         {
           "rank": 9,
-          "title": "The Santa Clause 3: The Escape Clause",
+          "title": "The Santa Clause 2",
           "tmdb": {
-            "id": 13767,
+            "id": 9021,
             "media_type": "movie",
-            "release_date": "2006-11-02"
+            "release_date": "2002-09-29"
           }
         },
         {
@@ -907,19 +907,19 @@
     },
     {
       "catalog_id": "disney.series",
-      "heading": "TOP TV Shows on Disney+ in the United States on December 11, 2026",
+      "heading": "TOP TV Shows on Disney+ in the United States on December 12, 2026",
       "category": "tv shows",
       "platform": "Disney+",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Only Murders in the Building",
+          "title": "Abbott Elementary",
           "tmdb": {
-            "id": 107113,
+            "id": 125935,
             "media_type": "tv",
-            "release_date": "2021-08-31"
+            "release_date": "2021-12-07"
           }
         },
         {
@@ -933,6 +933,24 @@
         },
         {
           "rank": 3,
+          "title": "Only Murders in the Building",
+          "tmdb": {
+            "id": 107113,
+            "media_type": "tv",
+            "release_date": "2021-08-31"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "The Kardashians",
+          "tmdb": {
+            "id": 154521,
+            "media_type": "tv",
+            "release_date": "2022-04-14"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Family Guy The Peter Clause",
           "tmdb": {
             "id": 1827764,
@@ -941,16 +959,7 @@
           }
         },
         {
-          "rank": 4,
-          "title": "Best Medicine",
-          "tmdb": {
-            "id": 291084,
-            "media_type": "tv",
-            "release_date": "2026-01-04"
-          }
-        },
-        {
-          "rank": 5,
+          "rank": 6,
           "title": "Crime in Progress",
           "tmdb": {
             "id": 308762,
@@ -959,21 +968,12 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 7,
           "title": "Loki",
           "tmdb": {
             "id": 84958,
             "media_type": "tv",
             "release_date": "2021-06-09"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "VisionQuest",
-          "tmdb": {
-            "id": 213375,
-            "media_type": "tv",
-            "release_date": "2026-10-13"
           }
         },
         {
@@ -987,34 +987,43 @@
         },
         {
           "rank": 9,
-          "title": "Mickey's Christmas Tales",
+          "title": "VisionQuest",
           "tmdb": {
-            "id": 234560,
+            "id": 213375,
             "media_type": "tv",
-            "release_date": "2023-11-27"
+            "release_date": "2026-10-13"
           }
         },
         {
           "rank": 10,
-          "title": "Abbott Elementary",
+          "title": "Best Medicine",
           "tmdb": {
-            "id": 125935,
+            "id": 291084,
             "media_type": "tv",
-            "release_date": "2021-12-07"
+            "release_date": "2026-01-04"
           }
         }
       ]
     },
     {
       "catalog_id": "amazon-prime.overall",
-      "heading": "TOP Overall on Amazon Prime in the United States on December 11, 2026",
+      "heading": "TOP Overall on Amazon Prime in the United States on December 12, 2026",
       "category": "overall",
       "platform": "Amazon Prime",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Blade Runner 2099",
+          "tmdb": {
+            "id": 171802,
+            "media_type": "tv",
+            "release_date": "2026-11-24"
+          }
+        },
+        {
+          "rank": 2,
           "title": "Shelter",
           "tmdb": {
             "id": 1290821,
@@ -1023,21 +1032,12 @@
           }
         },
         {
-          "rank": 2,
+          "rank": 3,
           "title": "The Man with the Bag",
           "tmdb": {
             "id": 1137888,
             "media_type": "movie",
             "release_date": "2026-12-02"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Elf",
-          "tmdb": {
-            "id": 10719,
-            "media_type": "movie",
-            "release_date": "2003-11-07"
           }
         },
         {
@@ -1051,20 +1051,20 @@
         },
         {
           "rank": 5,
-          "title": "Blade Runner 2099",
+          "title": "Elf",
           "tmdb": {
-            "id": 171802,
-            "media_type": "tv",
-            "release_date": "2026-11-24"
+            "id": 10719,
+            "media_type": "movie",
+            "release_date": "2003-11-07"
           }
         },
         {
           "rank": 6,
-          "title": "Maxton Hall - The World Between Us",
+          "title": "The Chosen",
           "tmdb": {
-            "id": 250670,
+            "id": 85077,
             "media_type": "tv",
-            "release_date": "2024-05-09"
+            "release_date": "2019-04-21"
           }
         },
         {
@@ -1078,11 +1078,11 @@
         },
         {
           "rank": 8,
-          "title": "The Chosen",
+          "title": "Maxton Hall - The World Between Us",
           "tmdb": {
-            "id": 85077,
+            "id": 250670,
             "media_type": "tv",
-            "release_date": "2019-04-21"
+            "release_date": "2024-05-09"
           }
         },
         {
@@ -1107,10 +1107,10 @@
     },
     {
       "catalog_id": "amazon-prime.movies",
-      "heading": "TOP Movies on Amazon Prime in the United States on December 11, 2026",
+      "heading": "TOP Movies on Amazon Prime in the United States on December 12, 2026",
       "category": "movies",
       "platform": "Amazon Prime",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1160,20 +1160,20 @@
         },
         {
           "rank": 6,
+          "title": "An Unexpected Christmas Plan",
+          "tmdb": {
+            "id": 1786829,
+            "media_type": "movie",
+            "release_date": "2026-11-25"
+          }
+        },
+        {
+          "rank": 7,
           "title": "Boneyard",
           "tmdb": {
             "id": 1114738,
             "media_type": "movie",
             "release_date": "2024-07-05"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Candy Cane Lane",
-          "tmdb": {
-            "id": 1022964,
-            "media_type": "movie",
-            "release_date": "2023-11-29"
           }
         },
         {
@@ -1187,43 +1187,34 @@
         },
         {
           "rank": 9,
-          "title": "An Unexpected Christmas Plan",
+          "title": "Candy Cane Lane",
           "tmdb": {
-            "id": 1786829,
+            "id": 1022964,
             "media_type": "movie",
-            "release_date": "2026-11-25"
+            "release_date": "2023-11-29"
           }
         },
         {
           "rank": 10,
-          "title": "Gangland",
+          "title": "Lee Cronin's The Mummy",
           "tmdb": {
-            "id": 79467,
+            "id": 1304313,
             "media_type": "movie",
-            "release_date": "2001-01-01"
+            "release_date": "2026-04-15"
           }
         }
       ]
     },
     {
       "catalog_id": "amazon-prime.series",
-      "heading": "TOP TV Shows on Amazon Prime in the United States on December 11, 2026",
+      "heading": "TOP TV Shows on Amazon Prime in the United States on December 12, 2026",
       "category": "tv shows",
       "platform": "Amazon Prime",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "The Lord of the Rings: The Rings of Power",
-          "tmdb": {
-            "id": 84773,
-            "media_type": "tv",
-            "release_date": "2022-09-01"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Blade Runner 2099",
           "tmdb": {
             "id": 171802,
@@ -1232,21 +1223,30 @@
           }
         },
         {
-          "rank": 3,
-          "title": "Maxton Hall - The World Between Us",
+          "rank": 2,
+          "title": "The Lord of the Rings: The Rings of Power",
           "tmdb": {
-            "id": 250670,
+            "id": 84773,
             "media_type": "tv",
-            "release_date": "2024-05-09"
+            "release_date": "2022-09-01"
           }
         },
         {
-          "rank": 4,
+          "rank": 3,
           "title": "The Chosen",
           "tmdb": {
             "id": 85077,
             "media_type": "tv",
             "release_date": "2019-04-21"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Maxton Hall - The World Between Us",
+          "tmdb": {
+            "id": 250670,
+            "media_type": "tv",
+            "release_date": "2024-05-09"
           }
         },
         {
@@ -1287,30 +1287,30 @@
         },
         {
           "rank": 9,
-          "title": "The Boy Who Stole Billions?",
-          "tmdb": {
-            "id": 337600,
-            "media_type": "tv",
-            "release_date": "2026-11-30"
-          }
-        },
-        {
-          "rank": 10,
           "title": "Neagley",
           "tmdb": {
             "id": 273207,
             "media_type": "tv",
             "release_date": "2026-09-16"
           }
+        },
+        {
+          "rank": 10,
+          "title": "The Boy Who Stole Billions?",
+          "tmdb": {
+            "id": 337600,
+            "media_type": "tv",
+            "release_date": "2026-11-30"
+          }
         }
       ]
     },
     {
       "catalog_id": "paramount.movies",
-      "heading": "TOP Movies on Paramount+ in the United States on December 11, 2026",
+      "heading": "TOP Movies on Paramount+ in the United States on December 12, 2026",
       "category": "movies",
       "platform": "Paramount+",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1324,20 +1324,20 @@
         },
         {
           "rank": 2,
-          "title": "The Deputy",
-          "tmdb": {
-            "id": 1291366,
-            "media_type": "movie",
-            "release_date": "2026-09-25"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Frosty the Snowman",
           "tmdb": {
             "id": 13675,
             "media_type": "movie",
             "release_date": "1969-12-07"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "The Deputy",
+          "tmdb": {
+            "id": 1291366,
+            "media_type": "movie",
+            "release_date": "2026-09-25"
           }
         },
         {
@@ -1360,15 +1360,6 @@
         },
         {
           "rank": 6,
-          "title": "The Family",
-          "tmdb": {
-            "id": 112205,
-            "media_type": "movie",
-            "release_date": "2013-09-13"
-          }
-        },
-        {
-          "rank": 7,
           "title": "One Mile: Chapter One",
           "tmdb": {
             "id": 1327688,
@@ -1377,16 +1368,16 @@
           }
         },
         {
-          "rank": 8,
-          "title": "In Time",
+          "rank": 7,
+          "title": "The Family",
           "tmdb": {
-            "id": 49530,
+            "id": 112205,
             "media_type": "movie",
-            "release_date": "2011-10-27"
+            "release_date": "2013-09-13"
           }
         },
         {
-          "rank": 9,
+          "rank": 8,
           "title": "One Mile: Chapter Two",
           "tmdb": {
             "id": 1327690,
@@ -1395,26 +1386,44 @@
           }
         },
         {
-          "rank": 10,
+          "rank": 9,
           "title": "PAW Patrol: The Dino Movie",
           "tmdb": {
             "id": 1185806,
             "media_type": "movie",
             "release_date": "2026-07-23"
           }
+        },
+        {
+          "rank": 10,
+          "title": "Bad Santa 2",
+          "tmdb": {
+            "id": 338964,
+            "media_type": "movie",
+            "release_date": "2016-11-23"
+          }
         }
       ]
     },
     {
       "catalog_id": "paramount.series",
-      "heading": "TOP TV Shows on Paramount+ in the United States on December 11, 2026",
+      "heading": "TOP TV Shows on Paramount+ in the United States on December 12, 2026",
       "category": "tv shows",
       "platform": "Paramount+",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Tulsa King",
+          "tmdb": {
+            "id": 153312,
+            "media_type": "tv",
+            "release_date": "2022-11-13"
+          }
+        },
+        {
+          "rank": 2,
           "title": "South Park",
           "tmdb": {
             "id": 2190,
@@ -1423,7 +1432,25 @@
           }
         },
         {
-          "rank": 2,
+          "rank": 3,
+          "title": "Ghosts",
+          "tmdb": {
+            "id": 126027,
+            "media_type": "tv",
+            "release_date": "2021-10-07"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Dexter: Resurrection",
+          "tmdb": {
+            "id": 259909,
+            "media_type": "tv",
+            "release_date": "2025-07-13"
+          }
+        },
+        {
+          "rank": 5,
           "title": "NCIS",
           "tmdb": {
             "id": 4614,
@@ -1432,12 +1459,85 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 6,
+          "title": "Yellowjackets",
+          "tmdb": {
+            "id": 117488,
+            "media_type": "tv",
+            "release_date": "2021-11-14"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Marshals",
+          "tmdb": {
+            "id": 290856,
+            "media_type": "tv",
+            "release_date": "2026-03-01"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Everybody Loves Raymond",
+          "tmdb": {
+            "id": 2140,
+            "media_type": "tv",
+            "release_date": "1996-09-13"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "SpongeBob SquarePants",
+          "tmdb": {
+            "id": 387,
+            "media_type": "tv",
+            "release_date": "1999-05-01"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Tracker",
+          "tmdb": {
+            "id": 211288,
+            "media_type": "tv",
+            "release_date": "2024-02-11"
+          }
+        }
+      ]
+    },
+    {
+      "catalog_id": "paramount.overall",
+      "heading": "TOP Overall (from Amazon Channels) on Paramount+ in the United States on December 12, 2026",
+      "category": "overall",
+      "platform": "Paramount+",
+      "date": "December 12, 2026",
+      "title_count": 10,
+      "entries": [
+        {
+          "rank": 1,
           "title": "Tulsa King",
           "tmdb": {
             "id": 153312,
             "media_type": "tv",
             "release_date": "2022-11-13"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "Dexter: Resurrection",
+          "tmdb": {
+            "id": 259909,
+            "media_type": "tv",
+            "release_date": "2025-07-13"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Marshals",
+          "tmdb": {
+            "id": 290856,
+            "media_type": "tv",
+            "release_date": "2026-03-01"
           }
         },
         {
@@ -1451,111 +1551,11 @@
         },
         {
           "rank": 5,
-          "title": "Everybody Loves Raymond",
+          "title": "Yellowjackets",
           "tmdb": {
-            "id": 2140,
+            "id": 117488,
             "media_type": "tv",
-            "release_date": "1996-09-13"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Marshals",
-          "tmdb": {
-            "id": 290856,
-            "media_type": "tv",
-            "release_date": "2026-03-01"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "SpongeBob SquarePants",
-          "tmdb": {
-            "id": 387,
-            "media_type": "tv",
-            "release_date": "1999-05-01"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Tracker",
-          "tmdb": {
-            "id": 211288,
-            "media_type": "tv",
-            "release_date": "2024-02-11"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Criminal Minds",
-          "tmdb": {
-            "id": 4057,
-            "media_type": "tv",
-            "release_date": "2005-09-22"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "FBI",
-          "tmdb": {
-            "id": 80748,
-            "media_type": "tv",
-            "release_date": "2018-09-25"
-          }
-        }
-      ]
-    },
-    {
-      "catalog_id": "paramount.overall",
-      "heading": "TOP Overall (from Amazon Channels) on Paramount+ in the United States on December 11, 2026",
-      "category": "overall",
-      "platform": "Paramount+",
-      "date": "December 11, 2026",
-      "title_count": 10,
-      "entries": [
-        {
-          "rank": 1,
-          "title": "Marshals",
-          "tmdb": {
-            "id": 290856,
-            "media_type": "tv",
-            "release_date": "2026-03-01"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "NCIS: Origins",
-          "tmdb": {
-            "id": 243006,
-            "media_type": "tv",
-            "release_date": "2024-10-14"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Tulsa King",
-          "tmdb": {
-            "id": 153312,
-            "media_type": "tv",
-            "release_date": "2022-11-13"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "NCIS: New York",
-          "tmdb": {
-            "id": 319800,
-            "media_type": "tv",
-            "release_date": "2026-10-06"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "NCIS",
-          "tmdb": {
-            "id": 4614,
-            "media_type": "tv",
-            "release_date": "2003-09-23"
+            "release_date": "2021-11-14"
           }
         },
         {
@@ -1578,11 +1578,11 @@
         },
         {
           "rank": 8,
-          "title": "Dexter: Resurrection",
+          "title": "Georgie & Mandy's First Marriage",
           "tmdb": {
-            "id": 259909,
+            "id": 243875,
             "media_type": "tv",
-            "release_date": "2025-07-13"
+            "release_date": "2024-10-17"
           }
         },
         {
@@ -1596,21 +1596,21 @@
         },
         {
           "rank": 10,
-          "title": "FBI",
+          "title": "NCIS: New York",
           "tmdb": {
-            "id": 80748,
+            "id": 319800,
             "media_type": "tv",
-            "release_date": "2018-09-25"
+            "release_date": "2026-10-06"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.movies",
-      "heading": "TOP Movies on Apple TV in the United States on December 11, 2026",
+      "heading": "TOP Movies on Apple TV in the United States on December 12, 2026",
       "category": "movies",
       "platform": "Apple TV",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1669,20 +1669,20 @@
         },
         {
           "rank": 7,
-          "title": "The Nice Guys",
-          "tmdb": {
-            "id": 290250,
-            "media_type": "movie",
-            "release_date": "2016-05-15"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Mayday",
           "tmdb": {
             "id": 1137844,
             "media_type": "movie",
             "release_date": "2026-09-03"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "The Nice Guys",
+          "tmdb": {
+            "id": 290250,
+            "media_type": "movie",
+            "release_date": "2016-05-15"
           }
         },
         {
@@ -1707,32 +1707,14 @@
     },
     {
       "catalog_id": "apple-tv.series",
-      "heading": "TOP TV Shows on Apple TV in the United States on December 11, 2026",
+      "heading": "TOP TV Shows on Apple TV in the United States on December 12, 2026",
       "category": "tv shows",
       "platform": "Apple TV",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Bad Monkey",
-          "tmdb": {
-            "id": 130853,
-            "media_type": "tv",
-            "release_date": "2024-08-13"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Stick",
-          "tmdb": {
-            "id": 248830,
-            "media_type": "tv",
-            "release_date": "2025-06-03"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Nocturne",
           "tmdb": {
             "id": 292741,
@@ -1741,7 +1723,34 @@
           }
         },
         {
+          "rank": 2,
+          "title": "Bad Monkey",
+          "tmdb": {
+            "id": 130853,
+            "media_type": "tv",
+            "release_date": "2024-08-13"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Timberlake",
+          "tmdb": {
+            "id": 343253,
+            "media_type": "tv",
+            "release_date": "2026-12-10"
+          }
+        },
+        {
           "rank": 4,
+          "title": "Stick",
+          "tmdb": {
+            "id": 248830,
+            "media_type": "tv",
+            "release_date": "2025-06-03"
+          }
+        },
+        {
+          "rank": 5,
           "title": "12 12 12",
           "tmdb": {
             "id": 254630,
@@ -1750,7 +1759,7 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 6,
           "title": "Ted Lasso",
           "tmdb": {
             "id": 97546,
@@ -1759,21 +1768,12 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 7,
           "title": "Slow Horses",
           "tmdb": {
             "id": 95480,
             "media_type": "tv",
             "release_date": "2022-04-01"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Timberlake",
-          "tmdb": {
-            "id": 343253,
-            "media_type": "tv",
-            "release_date": "2026-12-10"
           }
         },
         {
@@ -1807,32 +1807,14 @@
     },
     {
       "catalog_id": "apple-tv.overall",
-      "heading": "TOP Overall (from Amazon Channels) on Apple TV in the United States on December 11, 2026",
+      "heading": "TOP Overall (from Amazon Channels) on Apple TV in the United States on December 12, 2026",
       "category": "overall",
       "platform": "Apple TV",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Stick",
-          "tmdb": {
-            "id": 248830,
-            "media_type": "tv",
-            "release_date": "2025-06-03"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Bad Monkey",
-          "tmdb": {
-            "id": 130853,
-            "media_type": "tv",
-            "release_date": "2024-08-13"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Nocturne",
           "tmdb": {
             "id": 292741,
@@ -1841,12 +1823,30 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 2,
+          "title": "Stick",
+          "tmdb": {
+            "id": 248830,
+            "media_type": "tv",
+            "release_date": "2025-06-03"
+          }
+        },
+        {
+          "rank": 3,
           "title": "12-12-12",
           "tmdb": {
             "id": 254630,
             "media_type": "tv",
             "release_date": "2026-11-12"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Bad Monkey",
+          "tmdb": {
+            "id": 130853,
+            "media_type": "tv",
+            "release_date": "2024-08-13"
           }
         },
         {
@@ -1869,20 +1869,20 @@
         },
         {
           "rank": 7,
+          "title": "Timberlake",
+          "tmdb": {
+            "id": 343253,
+            "media_type": "tv",
+            "release_date": "2026-12-10"
+          }
+        },
+        {
+          "rank": 8,
           "title": "Widow's Bay",
           "tmdb": {
             "id": 270476,
             "media_type": "tv",
             "release_date": "2026-04-28"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Austin Powers: International Man of Mystery",
-          "tmdb": {
-            "id": 816,
-            "media_type": "movie",
-            "release_date": "1997-05-02"
           }
         },
         {
@@ -1896,21 +1896,21 @@
         },
         {
           "rank": 10,
-          "title": "Silo",
+          "title": "Austin Powers: International Man of Mystery",
           "tmdb": {
-            "id": 125988,
-            "media_type": "tv",
-            "release_date": "2023-05-04"
+            "id": 816,
+            "media_type": "movie",
+            "release_date": "1997-05-02"
           }
         }
       ]
     },
     {
       "catalog_id": "amazon.movies",
-      "heading": "TOP Movies on Amazon in the United States on December 11, 2026",
+      "heading": "TOP Movies on Amazon in the United States on December 12, 2026",
       "category": "movies",
       "platform": "Amazon",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -2007,10 +2007,10 @@
     },
     {
       "catalog_id": "amazon.series",
-      "heading": "TOP TV Shows on Amazon in the United States on December 11, 2026",
+      "heading": "TOP TV Shows on Amazon in the United States on December 12, 2026",
       "category": "tv shows",
       "platform": "Amazon",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -2033,15 +2033,6 @@
         },
         {
           "rank": 3,
-          "title": "Pride and Prejudice",
-          "tmdb": {
-            "id": 288672,
-            "media_type": "tv",
-            "release_date": "2026-12-03"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Mistletoe Murders",
           "tmdb": {
             "id": 261317,
@@ -2050,16 +2041,43 @@
           }
         },
         {
-          "rank": 5,
-          "title": "The Rainmaker",
+          "rank": 4,
+          "title": "Pride and Prejudice",
           "tmdb": {
-            "id": 256711,
+            "id": 288672,
             "media_type": "tv",
-            "release_date": "2025-08-15"
+            "release_date": "2026-12-03"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Tyler Perry's Sistas",
+          "tmdb": {
+            "id": 94686,
+            "media_type": "tv",
+            "release_date": "2019-10-23"
           }
         },
         {
           "rank": 6,
+          "title": "Ghosts",
+          "tmdb": {
+            "id": 126027,
+            "media_type": "tv",
+            "release_date": "2021-10-07"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Tyler Perry's Sistas",
+          "tmdb": {
+            "id": 94686,
+            "media_type": "tv",
+            "release_date": "2019-10-23"
+          }
+        },
+        {
+          "rank": 8,
           "title": "THE WATCH: America’s Nuclear Mission",
           "tmdb": {
             "id": 337803,
@@ -2068,16 +2086,7 @@
           }
         },
         {
-          "rank": 7,
-          "title": "The Curse of Oak Island",
-          "tmdb": {
-            "id": 60603,
-            "media_type": "tv",
-            "release_date": "2014-01-05"
-          }
-        },
-        {
-          "rank": 8,
+          "rank": 9,
           "title": "The Rainmaker",
           "tmdb": {
             "id": 256711,
@@ -2086,31 +2095,22 @@
           }
         },
         {
-          "rank": 9,
-          "title": "The Curse of Oak Island",
-          "tmdb": {
-            "id": 60603,
-            "media_type": "tv",
-            "release_date": "2014-01-05"
-          }
-        },
-        {
           "rank": 10,
-          "title": "Tracker",
+          "title": "Chicago P.D.",
           "tmdb": {
-            "id": 211288,
+            "id": 58841,
             "media_type": "tv",
-            "release_date": "2024-02-11"
+            "release_date": "2014-01-08"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv-store.movies",
-      "heading": "TOP Movies on Apple TV Store in the United States on December 11, 2026",
+      "heading": "TOP Movies on Apple TV Store in the United States on December 12, 2026",
       "category": "movies",
       "platform": "Apple TV Store",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -2160,11 +2160,11 @@
         },
         {
           "rank": 6,
-          "title": "Resident Evil",
+          "title": "Dune: Part Two",
           "tmdb": {
-            "id": 1423191,
+            "id": 693134,
             "media_type": "movie",
-            "release_date": "2026-09-16"
+            "release_date": "2024-02-27"
           }
         },
         {
@@ -2178,211 +2178,11 @@
         },
         {
           "rank": 8,
-          "title": "The Lord of the Rings: The Fellowship of the Ring",
-          "tmdb": {
-            "id": 120,
-            "media_type": "movie",
-            "release_date": "2001-12-18"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "The Grinch",
-          "tmdb": {
-            "id": 360920,
-            "media_type": "movie",
-            "release_date": "2018-11-08"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "Street Fighter",
-          "tmdb": {
-            "id": 1153576,
-            "media_type": "movie",
-            "release_date": "2026-10-13"
-          }
-        }
-      ]
-    },
-    {
-      "catalog_id": "apple-tv-store.series",
-      "heading": "TOP TV Shows on Apple TV Store in the United States on December 11, 2026",
-      "category": "tv shows",
-      "platform": "Apple TV Store",
-      "date": "December 11, 2026",
-      "title_count": 10,
-      "entries": [
-        {
-          "rank": 1,
-          "title": "The Wire",
-          "tmdb": {
-            "id": 1438,
-            "media_type": "tv",
-            "release_date": "2002-06-02"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Buffy the Vampire Slayer",
-          "tmdb": {
-            "id": 95,
-            "media_type": "tv",
-            "release_date": "1997-03-10"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "The Chosen",
-          "tmdb": {
-            "id": 85077,
-            "media_type": "tv",
-            "release_date": "2019-04-21"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "NCIS: Los Angeles",
-          "tmdb": {
-            "id": 17610,
-            "media_type": "tv",
-            "release_date": "2009-09-22"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "From",
-          "tmdb": {
-            "id": 124364,
-            "media_type": "tv",
-            "release_date": "2022-02-20"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "The Sopranos",
-          "tmdb": {
-            "id": 1398,
-            "media_type": "tv",
-            "release_date": "1999-01-10"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Gossip Girl",
-          "tmdb": {
-            "id": 1395,
-            "media_type": "tv",
-            "release_date": "2007-09-19"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Star Trek: Strange New Worlds",
-          "tmdb": {
-            "id": 103516,
-            "media_type": "tv",
-            "release_date": "2022-05-05"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "The Rainmaker",
-          "tmdb": {
-            "id": 256711,
-            "media_type": "tv",
-            "release_date": "2025-08-15"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "House of David",
-          "tmdb": {
-            "id": 243881,
-            "media_type": "tv",
-            "release_date": "2025-02-27"
-          }
-        }
-      ]
-    },
-    {
-      "catalog_id": "google.movies",
-      "heading": "TOP Movies on Google in the United States on December 11, 2026",
-      "category": "movies",
-      "platform": "Google",
-      "date": "December 11, 2026",
-      "title_count": 10,
-      "entries": [
-        {
-          "rank": 1,
-          "title": "You Can See Everything",
-          "tmdb": {
-            "id": 1765072,
-            "media_type": "movie",
-            "release_date": "2026-10-16"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "The Odyssey",
-          "tmdb": {
-            "id": 1368337,
-            "media_type": "movie",
-            "release_date": "2026-07-15"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Spider-Man: Brand New Day",
-          "tmdb": {
-            "id": 969681,
-            "media_type": "movie",
-            "release_date": "2026-07-29"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Street Fighter",
-          "tmdb": {
-            "id": 1153576,
-            "media_type": "movie",
-            "release_date": "2026-10-13"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Heart of the Beast",
-          "tmdb": {
-            "id": 1263337,
-            "media_type": "movie",
-            "release_date": "2026-09-23"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Resident Evil",
           "tmdb": {
             "id": 1423191,
             "media_type": "movie",
             "release_date": "2026-09-16"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Home Alone",
-          "tmdb": {
-            "id": 771,
-            "media_type": "movie",
-            "release_date": "1990-11-16"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "How the Grinch Stole Christmas",
-          "tmdb": {
-            "id": 8871,
-            "media_type": "movie",
-            "release_date": "2000-11-17"
           }
         },
         {
@@ -2406,11 +2206,211 @@
       ]
     },
     {
+      "catalog_id": "apple-tv-store.series",
+      "heading": "TOP TV Shows on Apple TV Store in the United States on December 12, 2026",
+      "category": "tv shows",
+      "platform": "Apple TV Store",
+      "date": "December 12, 2026",
+      "title_count": 10,
+      "entries": [
+        {
+          "rank": 1,
+          "title": "The Wire",
+          "tmdb": {
+            "id": 1438,
+            "media_type": "tv",
+            "release_date": "2002-06-02"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "Buffy the Vampire Slayer",
+          "tmdb": {
+            "id": 95,
+            "media_type": "tv",
+            "release_date": "1997-03-10"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Ballers",
+          "tmdb": {
+            "id": 62704,
+            "media_type": "tv",
+            "release_date": "2015-06-21"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "The Chosen",
+          "tmdb": {
+            "id": 85077,
+            "media_type": "tv",
+            "release_date": "2019-04-21"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "China Beach",
+          "tmdb": {
+            "id": 2294,
+            "media_type": "tv",
+            "release_date": "1988-04-26"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Miami Vice",
+          "tmdb": {
+            "id": 1908,
+            "media_type": "tv",
+            "release_date": "1984-09-16"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "From",
+          "tmdb": {
+            "id": 124364,
+            "media_type": "tv",
+            "release_date": "2022-02-20"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "The Sopranos",
+          "tmdb": {
+            "id": 1398,
+            "media_type": "tv",
+            "release_date": "1999-01-10"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "The Rockford Files",
+          "tmdb": {
+            "id": 954,
+            "media_type": "tv",
+            "release_date": "1974-09-13"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "NCIS: Los Angeles",
+          "tmdb": {
+            "id": 17610,
+            "media_type": "tv",
+            "release_date": "2009-09-22"
+          }
+        }
+      ]
+    },
+    {
+      "catalog_id": "google.movies",
+      "heading": "TOP Movies on Google in the United States on December 12, 2026",
+      "category": "movies",
+      "platform": "Google",
+      "date": "December 12, 2026",
+      "title_count": 10,
+      "entries": [
+        {
+          "rank": 1,
+          "title": "You Can See Everything",
+          "tmdb": {
+            "id": 1765072,
+            "media_type": "movie",
+            "release_date": "2026-10-16"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "The Odyssey",
+          "tmdb": {
+            "id": 1368337,
+            "media_type": "movie",
+            "release_date": "2026-07-15"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Spider-Man: Brand New Day",
+          "tmdb": {
+            "id": 969681,
+            "media_type": "movie",
+            "release_date": "2026-07-29"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Street Fighter",
+          "tmdb": {
+            "id": 1153576,
+            "media_type": "movie",
+            "release_date": "2026-10-13"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Resident Evil",
+          "tmdb": {
+            "id": 1423191,
+            "media_type": "movie",
+            "release_date": "2026-09-16"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Heart of the Beast",
+          "tmdb": {
+            "id": 1263337,
+            "media_type": "movie",
+            "release_date": "2026-09-23"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Clayface",
+          "tmdb": {
+            "id": 1400940,
+            "media_type": "movie",
+            "release_date": "2026-10-19"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "How the Grinch Stole Christmas",
+          "tmdb": {
+            "id": 8871,
+            "media_type": "movie",
+            "release_date": "2000-11-17"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Home Alone",
+          "tmdb": {
+            "id": 771,
+            "media_type": "movie",
+            "release_date": "1990-11-16"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Rudolph the Red-Nosed Reindeer",
+          "tmdb": {
+            "id": 13382,
+            "media_type": "movie",
+            "release_date": "1964-12-06"
+          }
+        }
+      ]
+    },
+    {
       "catalog_id": "vudu.movies",
-      "heading": "TOP Movies on Vudu in the United States on December 11, 2026",
+      "heading": "TOP Movies on Vudu in the United States on December 12, 2026",
       "category": "movies",
       "platform": "Vudu",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -2433,15 +2433,6 @@
         },
         {
           "rank": 3,
-          "title": "Kingsman: The Secret Service",
-          "tmdb": {
-            "id": 207703,
-            "media_type": "movie",
-            "release_date": "2015-01-24"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Spider-Man: Brand New Day",
           "tmdb": {
             "id": 969681,
@@ -2450,7 +2441,7 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 4,
           "title": "The Super Mario Bros. Movie",
           "tmdb": {
             "id": 502356,
@@ -2459,12 +2450,21 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 5,
           "title": "Home Alone",
           "tmdb": {
             "id": 771,
             "media_type": "movie",
             "release_date": "1990-11-16"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "The Shack",
+          "tmdb": {
+            "id": 345938,
+            "media_type": "movie",
+            "release_date": "2017-03-02"
           }
         },
         {
@@ -2478,39 +2478,39 @@
         },
         {
           "rank": 8,
-          "title": "Street Fighter",
+          "title": "Kingsman: The Secret Service",
           "tmdb": {
-            "id": 1153576,
+            "id": 207703,
             "media_type": "movie",
-            "release_date": "2026-10-13"
+            "release_date": "2015-01-24"
           }
         },
         {
           "rank": 9,
-          "title": "Elf",
-          "tmdb": {
-            "id": 10719,
-            "media_type": "movie",
-            "release_date": "2003-11-07"
-          }
-        },
-        {
-          "rank": 10,
           "title": "Clayface",
           "tmdb": {
             "id": 1400940,
             "media_type": "movie",
             "release_date": "2026-10-19"
           }
+        },
+        {
+          "rank": 10,
+          "title": "Elf",
+          "tmdb": {
+            "id": 10719,
+            "media_type": "movie",
+            "release_date": "2003-11-07"
+          }
         }
       ]
     },
     {
       "catalog_id": "vudu.series",
-      "heading": "TOP TV Shows on Vudu in the United States on December 11, 2026",
+      "heading": "TOP TV Shows on Vudu in the United States on December 12, 2026",
       "category": "tv shows",
       "platform": "Vudu",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -2607,10 +2607,10 @@
     },
     {
       "catalog_id": "starz.movies",
-      "heading": "TOP Movies on Starz in the United States on December 11, 2026",
+      "heading": "TOP Movies on Starz in the United States on December 12, 2026",
       "category": "movies",
       "platform": "Starz",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -2624,15 +2624,6 @@
         },
         {
           "rank": 2,
-          "title": "Alarum",
-          "tmdb": {
-            "id": 1249289,
-            "media_type": "movie",
-            "release_date": "2025-01-16"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Unexpected Christmas",
           "tmdb": {
             "id": 1530523,
@@ -2641,7 +2632,7 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 3,
           "title": "In the Grey",
           "tmdb": {
             "id": 1122573,
@@ -2650,25 +2641,7 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Triple 9",
-          "tmdb": {
-            "id": 146198,
-            "media_type": "movie",
-            "release_date": "2016-02-19"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Michael",
-          "tmdb": {
-            "id": 936075,
-            "media_type": "movie",
-            "release_date": "2026-04-22"
-          }
-        },
-        {
-          "rank": 7,
+          "rank": 4,
           "title": "Splash City",
           "tmdb": {
             "id": 1248230,
@@ -2677,7 +2650,25 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 5,
+          "title": "Michael",
+          "tmdb": {
+            "id": 936075,
+            "media_type": "movie",
+            "release_date": "2026-04-22"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Both Eyes Open",
+          "tmdb": {
+            "id": 1384211,
+            "media_type": "movie",
+            "release_date": "2025-01-17"
+          }
+        },
+        {
+          "rank": 7,
           "title": "Oscar Shaw",
           "tmdb": {
             "id": 1601243,
@@ -2686,12 +2677,21 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Both Eyes Open",
+          "rank": 8,
+          "title": "Alarum",
           "tmdb": {
-            "id": 1384211,
+            "id": 1249289,
             "media_type": "movie",
-            "release_date": "2025-01-17"
+            "release_date": "2025-01-16"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "A Richer Christmas",
+          "tmdb": {
+            "id": 1800082,
+            "media_type": "movie",
+            "release_date": "2026-11-01"
           }
         },
         {
@@ -2707,10 +2707,10 @@
     },
     {
       "catalog_id": "starz.series",
-      "heading": "TOP TV Shows on Starz in the United States on December 11, 2026",
+      "heading": "TOP TV Shows on Starz in the United States on December 12, 2026",
       "category": "tv shows",
       "platform": "Starz",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -2751,20 +2751,20 @@
         },
         {
           "rank": 5,
-          "title": "S.W.A.T. Exiles",
-          "tmdb": {
-            "id": 292742,
-            "media_type": "tv",
-            "release_date": "2026-09-25"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Power Book II: Ghost",
           "tmdb": {
             "id": 97890,
             "media_type": "tv",
             "release_date": "2020-09-06"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "S.W.A.T. Exiles",
+          "tmdb": {
+            "id": 292742,
+            "media_type": "tv",
+            "release_date": "2026-09-25"
           }
         },
         {
@@ -2807,10 +2807,10 @@
     },
     {
       "catalog_id": "starz.overall",
-      "heading": "TOP Overall (from Amazon Channels) on Starz in the United States on December 11, 2026",
+      "heading": "TOP Overall (from Amazon Channels) on Starz in the United States on December 12, 2026",
       "category": "overall",
       "platform": "Starz",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -2842,15 +2842,6 @@
         },
         {
           "rank": 4,
-          "title": "Fast Five",
-          "tmdb": {
-            "id": 51497,
-            "media_type": "movie",
-            "release_date": "2011-04-20"
-          }
-        },
-        {
-          "rank": 5,
           "title": "Outlander: Blood of My Blood",
           "tmdb": {
             "id": 207484,
@@ -2859,12 +2850,21 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 5,
           "title": "Michael",
           "tmdb": {
             "id": 936075,
             "media_type": "movie",
             "release_date": "2026-04-22"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Fast Five",
+          "tmdb": {
+            "id": 51497,
+            "media_type": "movie",
+            "release_date": "2011-04-20"
           }
         },
         {
@@ -2878,6 +2878,15 @@
         },
         {
           "rank": 8,
+          "title": "A Richer Christmas",
+          "tmdb": {
+            "id": 1800082,
+            "media_type": "movie",
+            "release_date": "2026-11-01"
+          }
+        },
+        {
+          "rank": 9,
           "title": "Lucy",
           "tmdb": {
             "id": 240832,
@@ -2886,89 +2895,26 @@
           }
         },
         {
-          "rank": 9,
+          "rank": 10,
           "title": "Menace II Society",
           "tmdb": {
             "id": 9516,
             "media_type": "movie",
             "release_date": "1993-05-26"
           }
-        },
-        {
-          "rank": 10,
-          "title": "Training Day",
-          "tmdb": {
-            "id": 2034,
-            "media_type": "movie",
-            "release_date": "2001-10-05"
-          }
         }
       ]
     },
     {
       "catalog_id": "hulu.overall",
-      "heading": "TOP Overall on Hulu in the United States on December 11, 2026",
+      "heading": "TOP Overall on Hulu in the United States on December 12, 2026",
       "category": "overall",
       "platform": "Hulu",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Best Medicine",
-          "tmdb": {
-            "id": 291084,
-            "media_type": "tv",
-            "release_date": "2026-01-04"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Only Murders in the Building",
-          "tmdb": {
-            "id": 107113,
-            "media_type": "tv",
-            "release_date": "2021-08-31"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Crime in Progress",
-          "tmdb": {
-            "id": 308762,
-            "media_type": "tv",
-            "release_date": "2026-01-01"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Overkill: What Happened to Todd Stermer?",
-          "tmdb": {
-            "id": 345210,
-            "media_type": "tv",
-            "release_date": "2026-12-09"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "General Hospital",
-          "tmdb": {
-            "id": 987,
-            "media_type": "tv",
-            "release_date": "1963-04-01"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Home Alone 2: Lost in New York",
-          "tmdb": {
-            "id": 772,
-            "media_type": "movie",
-            "release_date": "1992-11-15"
-          }
-        },
-        {
-          "rank": 7,
           "title": "The Kardashians",
           "tmdb": {
             "id": 154521,
@@ -2977,40 +2923,94 @@
           }
         },
         {
+          "rank": 2,
+          "title": "Abbott Elementary",
+          "tmdb": {
+            "id": 125935,
+            "media_type": "tv",
+            "release_date": "2021-12-07"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Best Medicine",
+          "tmdb": {
+            "id": 291084,
+            "media_type": "tv",
+            "release_date": "2026-01-04"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Only Murders in the Building",
+          "tmdb": {
+            "id": 107113,
+            "media_type": "tv",
+            "release_date": "2021-08-31"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Love Island Australia",
+          "tmdb": {
+            "id": 79792,
+            "media_type": "tv",
+            "release_date": "2018-05-27"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "General Hospital",
+          "tmdb": {
+            "id": 987,
+            "media_type": "tv",
+            "release_date": "1963-04-01"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Crime in Progress",
+          "tmdb": {
+            "id": 308762,
+            "media_type": "tv",
+            "release_date": "2026-01-01"
+          }
+        },
+        {
           "rank": 8,
+          "title": "Home Alone 2: Lost in New York",
+          "tmdb": {
+            "id": 772,
+            "media_type": "movie",
+            "release_date": "1992-11-15"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "The Floor",
+          "tmdb": {
+            "id": 231730,
+            "media_type": "tv",
+            "release_date": "2024-01-02"
+          }
+        },
+        {
+          "rank": 10,
           "title": "The Circle",
           "tmdb": {
             "id": 97083,
             "media_type": "tv",
             "release_date": "2020-01-01"
           }
-        },
-        {
-          "rank": 9,
-          "title": "The Dog Stars",
-          "tmdb": {
-            "id": 1384216,
-            "media_type": "movie",
-            "release_date": "2026-08-26"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "The Holiday",
-          "tmdb": {
-            "id": 1581,
-            "media_type": "movie",
-            "release_date": "2006-12-05"
-          }
         }
       ]
     },
     {
       "catalog_id": "hulu.movies",
-      "heading": "TOP Movies on Hulu in the United States on December 11, 2026",
+      "heading": "TOP Movies on Hulu in the United States on December 12, 2026",
       "category": "movies",
       "platform": "Hulu",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -3042,20 +3042,20 @@
         },
         {
           "rank": 4,
-          "title": "Runner",
-          "tmdb": {
-            "id": 1377237,
-            "media_type": "movie",
-            "release_date": "2026-09-07"
-          }
-        },
-        {
-          "rank": 5,
           "title": "National Lampoon's Christmas Vacation",
           "tmdb": {
             "id": 5825,
             "media_type": "movie",
             "release_date": "1989-11-30"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Runner",
+          "tmdb": {
+            "id": 1377237,
+            "media_type": "movie",
+            "release_date": "2026-09-07"
           }
         },
         {
@@ -3069,15 +3069,6 @@
         },
         {
           "rank": 7,
-          "title": "The Hunger Games",
-          "tmdb": {
-            "id": 70160,
-            "media_type": "movie",
-            "release_date": "2012-03-12"
-          }
-        },
-        {
-          "rank": 8,
           "title": "The Polar Express",
           "tmdb": {
             "id": 5255,
@@ -3086,80 +3077,44 @@
           }
         },
         {
-          "rank": 9,
-          "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
+          "rank": 8,
+          "title": "The Hunger Games",
           "tmdb": {
-            "id": 695721,
+            "id": 70160,
             "media_type": "movie",
-            "release_date": "2023-11-15"
+            "release_date": "2012-03-12"
           }
         },
         {
-          "rank": 10,
+          "rank": 9,
           "title": "The Hunger Games: Mockingjay - Part 2",
           "tmdb": {
             "id": 131634,
             "media_type": "movie",
             "release_date": "2015-11-18"
           }
+        },
+        {
+          "rank": 10,
+          "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
+          "tmdb": {
+            "id": 695721,
+            "media_type": "movie",
+            "release_date": "2023-11-15"
+          }
         }
       ]
     },
     {
       "catalog_id": "hulu.series",
-      "heading": "TOP TV Shows on Hulu in the United States on December 11, 2026",
+      "heading": "TOP TV Shows on Hulu in the United States on December 12, 2026",
       "category": "tv shows",
       "platform": "Hulu",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Best Medicine",
-          "tmdb": {
-            "id": 291084,
-            "media_type": "tv",
-            "release_date": "2026-01-04"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Only Murders in the Building",
-          "tmdb": {
-            "id": 107113,
-            "media_type": "tv",
-            "release_date": "2021-08-31"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Crime in Progress",
-          "tmdb": {
-            "id": 308762,
-            "media_type": "tv",
-            "release_date": "2026-01-01"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Overkill: What Happened to Todd Stermer?",
-          "tmdb": {
-            "id": 345210,
-            "media_type": "tv",
-            "release_date": "2026-12-09"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "General Hospital",
-          "tmdb": {
-            "id": 987,
-            "media_type": "tv",
-            "release_date": "1963-04-01"
-          }
-        },
-        {
-          "rank": 6,
           "title": "The Kardashians",
           "tmdb": {
             "id": 154521,
@@ -3168,16 +3123,34 @@
           }
         },
         {
-          "rank": 7,
-          "title": "The Circle",
+          "rank": 2,
+          "title": "Abbott Elementary",
           "tmdb": {
-            "id": 97083,
+            "id": 125935,
             "media_type": "tv",
-            "release_date": "2020-01-01"
+            "release_date": "2021-12-07"
           }
         },
         {
-          "rank": 8,
+          "rank": 3,
+          "title": "Best Medicine",
+          "tmdb": {
+            "id": 291084,
+            "media_type": "tv",
+            "release_date": "2026-01-04"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Only Murders in the Building",
+          "tmdb": {
+            "id": 107113,
+            "media_type": "tv",
+            "release_date": "2021-08-31"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Love Island Australia",
           "tmdb": {
             "id": 79792,
@@ -3186,35 +3159,71 @@
           }
         },
         {
-          "rank": 9,
-          "title": "2026 Rock & Roll Hall of Fame Induction Ceremony",
+          "rank": 6,
+          "title": "General Hospital",
           "tmdb": {
-            "id": 1872685,
-            "media_type": "movie",
-            "release_date": "2026-12-08"
+            "id": 987,
+            "media_type": "tv",
+            "release_date": "1963-04-01"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Crime in Progress",
+          "tmdb": {
+            "id": 308762,
+            "media_type": "tv",
+            "release_date": "2026-01-01"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "The Floor",
+          "tmdb": {
+            "id": 231730,
+            "media_type": "tv",
+            "release_date": "2024-01-02"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "The Circle",
+          "tmdb": {
+            "id": 97083,
+            "media_type": "tv",
+            "release_date": "2020-01-01"
           }
         },
         {
           "rank": 10,
-          "title": "Abbott Elementary",
+          "title": "99 to Beat",
           "tmdb": {
-            "id": 125935,
+            "id": 298469,
             "media_type": "tv",
-            "release_date": "2021-12-07"
+            "release_date": "2025-09-21"
           }
         }
       ]
     },
     {
       "catalog_id": "peacock.movies",
-      "heading": "TOP Movies on Peacock in the United States on December 11, 2026",
+      "heading": "TOP Movies on Peacock in the United States on December 12, 2026",
       "category": "movies",
       "platform": "Peacock",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "the eternal sunshine diaries: the making of the tour",
+          "tmdb": {
+            "id": 1842604,
+            "media_type": "movie",
+            "release_date": "2026-12-11"
+          }
+        },
+        {
+          "rank": 2,
           "title": "One Night Only",
           "tmdb": {
             "id": 1433367,
@@ -3223,21 +3232,12 @@
           }
         },
         {
-          "rank": 2,
+          "rank": 3,
           "title": "Sense and Sensibility",
           "tmdb": {
             "id": 1503762,
             "media_type": "movie",
             "release_date": "2026-09-23"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Minions & Monsters",
-          "tmdb": {
-            "id": 1315772,
-            "media_type": "movie",
-            "release_date": "2026-06-24"
           }
         },
         {
@@ -3251,29 +3251,29 @@
         },
         {
           "rank": 5,
-          "title": "The Hunger Games: Catching Fire",
+          "title": "Minions & Monsters",
           "tmdb": {
-            "id": 101299,
+            "id": 1315772,
             "media_type": "movie",
-            "release_date": "2013-11-15"
+            "release_date": "2026-06-24"
           }
         },
         {
           "rank": 6,
-          "title": "Sing",
-          "tmdb": {
-            "id": 335797,
-            "media_type": "movie",
-            "release_date": "2016-11-23"
-          }
-        },
-        {
-          "rank": 7,
           "title": "The Hunger Games",
           "tmdb": {
             "id": 70160,
             "media_type": "movie",
             "release_date": "2012-03-12"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "The Hunger Games: Catching Fire",
+          "tmdb": {
+            "id": 101299,
+            "media_type": "movie",
+            "release_date": "2013-11-15"
           }
         },
         {
@@ -3287,39 +3287,39 @@
         },
         {
           "rank": 9,
-          "title": "The Hunger Games: Mockingjay - Part 1",
+          "title": "Sing",
           "tmdb": {
-            "id": 131631,
+            "id": 335797,
             "media_type": "movie",
-            "release_date": "2014-11-19"
+            "release_date": "2016-11-23"
           }
         },
         {
           "rank": 10,
-          "title": "The Hunger Games: Mockingjay - Part 2",
+          "title": "Arthur Christmas",
           "tmdb": {
-            "id": 131634,
+            "id": 51052,
             "media_type": "movie",
-            "release_date": "2015-11-18"
+            "release_date": "2011-11-10"
           }
         }
       ]
     },
     {
       "catalog_id": "peacock.series",
-      "heading": "TOP TV Shows on Peacock in the United States on December 11, 2026",
+      "heading": "TOP TV Shows on Peacock in the United States on December 12, 2026",
       "category": "tv shows",
       "platform": "Peacock",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "The Real Housewives of Salt Lake City",
+          "title": "Southern Charm",
           "tmdb": {
-            "id": 110381,
+            "id": 62185,
             "media_type": "tv",
-            "release_date": "2020-11-11"
+            "release_date": "2014-03-03"
           }
         },
         {
@@ -3333,11 +3333,11 @@
         },
         {
           "rank": 3,
-          "title": "Chicago Med",
+          "title": "The Real Housewives of Salt Lake City",
           "tmdb": {
-            "id": 62650,
+            "id": 110381,
             "media_type": "tv",
-            "release_date": "2015-11-17"
+            "release_date": "2020-11-11"
           }
         },
         {
@@ -3351,6 +3351,15 @@
         },
         {
           "rank": 5,
+          "title": "Chicago Med",
+          "tmdb": {
+            "id": 62650,
+            "media_type": "tv",
+            "release_date": "2015-11-17"
+          }
+        },
+        {
+          "rank": 6,
           "title": "Dig",
           "tmdb": {
             "id": 290826,
@@ -3359,21 +3368,12 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 7,
           "title": "Law & Order: Special Victims Unit",
           "tmdb": {
             "id": 2734,
             "media_type": "tv",
             "release_date": "1999-09-20"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Small Town Trouble: Texas",
-          "tmdb": {
-            "id": 332205,
-            "media_type": "tv",
-            "release_date": "2026-11-18"
           }
         },
         {
@@ -3387,11 +3387,11 @@
         },
         {
           "rank": 9,
-          "title": "Southern Charm",
+          "title": "Small Town Trouble: Texas",
           "tmdb": {
-            "id": 62185,
+            "id": 332205,
             "media_type": "tv",
-            "release_date": "2014-03-03"
+            "release_date": "2026-11-18"
           }
         },
         {
@@ -3407,23 +3407,14 @@
     },
     {
       "catalog_id": "pluto.movies",
-      "heading": "TOP Movies on Pluto in the United States on December 11, 2026",
+      "heading": "TOP Movies on Pluto in the United States on December 12, 2026",
       "category": "movies",
       "platform": "Pluto",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Just Go with It",
-          "tmdb": {
-            "id": 50546,
-            "media_type": "movie",
-            "release_date": "2011-02-10"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Django Unchained",
           "tmdb": {
             "id": 68718,
@@ -3432,16 +3423,7 @@
           }
         },
         {
-          "rank": 3,
-          "title": "Bad Santa",
-          "tmdb": {
-            "id": 10147,
-            "media_type": "movie",
-            "release_date": "2003-11-26"
-          }
-        },
-        {
-          "rank": 4,
+          "rank": 2,
           "title": "The Hangover",
           "tmdb": {
             "id": 18785,
@@ -3450,25 +3432,34 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Scrooged",
+          "rank": 3,
+          "title": "The Christmas Heartbeat",
           "tmdb": {
-            "id": 9647,
+            "id": 1485646,
             "media_type": "movie",
-            "release_date": "1988-11-22"
+            "release_date": "2026-09-29"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Just Go with It",
+          "tmdb": {
+            "id": 50546,
+            "media_type": "movie",
+            "release_date": "2011-02-10"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Bad Santa",
+          "tmdb": {
+            "id": 10147,
+            "media_type": "movie",
+            "release_date": "2003-11-26"
           }
         },
         {
           "rank": 6,
-          "title": "How to Lose a Guy in 10 Days",
-          "tmdb": {
-            "id": 9919,
-            "media_type": "movie",
-            "release_date": "2003-02-07"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Kill Bill: Vol. 1",
           "tmdb": {
             "id": 24,
@@ -3477,16 +3468,16 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Inglourious Basterds",
+          "rank": 7,
+          "title": "Scrooged",
           "tmdb": {
-            "id": 16869,
+            "id": 9647,
             "media_type": "movie",
-            "release_date": "2009-08-02"
+            "release_date": "1988-11-22"
           }
         },
         {
-          "rank": 9,
+          "rank": 8,
           "title": "Austin Powers: International Man of Mystery",
           "tmdb": {
             "id": 816,
@@ -3495,122 +3486,131 @@
           }
         },
         {
-          "rank": 10,
-          "title": "The Family Stone",
+          "rank": 9,
+          "title": "How to Lose a Guy in 10 Days",
           "tmdb": {
-            "id": 9043,
+            "id": 9919,
             "media_type": "movie",
-            "release_date": "2005-12-15"
+            "release_date": "2003-02-07"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Bad Santa 2",
+          "tmdb": {
+            "id": 338964,
+            "media_type": "movie",
+            "release_date": "2016-11-23"
           }
         }
       ]
     },
     {
       "catalog_id": "tubi.overall",
-      "heading": "TOP Overall on Tubi in the United States on December 11, 2026",
+      "heading": "TOP Overall on Tubi in the United States on December 12, 2026",
       "category": "overall",
       "platform": "Tubi",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Sidelined 3: End Game",
+          "title": "Cold Feet",
           "tmdb": {
-            "id": 1690098,
-            "media_type": "movie",
-            "release_date": "2026-11-26"
+            "id": 749,
+            "media_type": "tv",
+            "release_date": "1998-11-15"
           }
         },
         {
           "rank": 2,
-          "title": "Hangin' with the Homeboys",
+          "title": "The Shawshank Redemption",
           "tmdb": {
-            "id": 74395,
+            "id": 278,
             "media_type": "movie",
-            "release_date": "1991-04-05"
+            "release_date": "1994-09-23"
           }
         },
         {
           "rank": 3,
-          "title": "Sidelined: The QB and Me",
+          "title": "Men in Black: International",
           "tmdb": {
-            "id": 957119,
+            "id": 479455,
             "media_type": "movie",
-            "release_date": "2025-02-06"
+            "release_date": "2019-06-12"
           }
         },
         {
           "rank": 4,
-          "title": "True Romance",
+          "title": "Predator 2",
           "tmdb": {
-            "id": 319,
+            "id": 169,
             "media_type": "movie",
-            "release_date": "1993-09-09"
+            "release_date": "1990-11-21"
           }
         },
         {
           "rank": 5,
-          "title": "Saw X",
+          "title": "Predator",
           "tmdb": {
-            "id": 951491,
+            "id": 106,
             "media_type": "movie",
-            "release_date": "2023-09-27"
+            "release_date": "1987-06-12"
           }
         },
         {
           "rank": 6,
-          "title": "A Christmas Carol",
+          "title": "GoodFellas",
           "tmdb": {
-            "id": 17979,
+            "id": 769,
             "media_type": "movie",
-            "release_date": "2009-11-04"
+            "release_date": "1990-09-12"
           }
         },
         {
           "rank": 7,
-          "title": "The Preacher's Wife",
+          "title": "Titanic",
           "tmdb": {
-            "id": 21539,
+            "id": 597,
             "media_type": "movie",
-            "release_date": "1996-12-13"
+            "release_date": "1997-12-18"
           }
         },
         {
           "rank": 8,
-          "title": "Pinocchio",
+          "title": "The Hand That Rocks the Cradle",
           "tmdb": {
-            "id": 10895,
+            "id": 1362315,
             "media_type": "movie",
-            "release_date": "1940-02-23"
+            "release_date": "2025-10-16"
           }
         },
         {
           "rank": 9,
-          "title": "The House",
+          "title": "Men in Black",
           "tmdb": {
-            "id": 926899,
+            "id": 607,
             "media_type": "movie",
-            "release_date": "2022-01-14"
+            "release_date": "1997-07-02"
           }
         },
         {
           "rank": 10,
-          "title": "Mr. Deeds",
+          "title": "Malcolm X",
           "tmdb": {
-            "id": 2022,
+            "id": 1883,
             "media_type": "movie",
-            "release_date": "2002-06-28"
+            "release_date": "1992-11-18"
           }
         }
       ]
     },
     {
       "catalog_id": "viki-tv.overall",
-      "heading": "TOP Overall on Viki TV in the United States on December 11, 2026",
+      "heading": "TOP Overall on Viki TV in the United States on December 12, 2026",
       "category": "overall",
       "platform": "Viki TV",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -3633,20 +3633,20 @@
         },
         {
           "rank": 3,
-          "title": "The Story Untold",
-          "tmdb": {
-            "id": 292044,
-            "media_type": "tv",
-            "release_date": "2026-11-26"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Good Partner",
           "tmdb": {
             "id": 243761,
             "media_type": "tv",
             "release_date": "2024-07-12"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "The Story Untold",
+          "tmdb": {
+            "id": 292044,
+            "media_type": "tv",
+            "release_date": "2026-11-26"
           }
         },
         {
@@ -3660,20 +3660,20 @@
         },
         {
           "rank": 6,
+          "title": "Make Me Tingle",
+          "tmdb": {
+            "id": 311648,
+            "media_type": "tv",
+            "release_date": "2026-10-15"
+          }
+        },
+        {
+          "rank": 7,
           "title": "The Village Barber",
           "tmdb": {
             "id": 312826,
             "media_type": "tv",
             "release_date": "2026-01-30"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Crash",
-          "tmdb": {
-            "id": 226102,
-            "media_type": "tv",
-            "release_date": "2024-05-13"
           }
         },
         {
@@ -3687,11 +3687,11 @@
         },
         {
           "rank": 9,
-          "title": "Make Me Tingle",
+          "title": "Our First Love",
           "tmdb": {
-            "id": 311648,
+            "id": 340658,
             "media_type": "tv",
-            "release_date": "2026-10-15"
+            "release_date": "2026-12-05"
           }
         },
         {
@@ -3707,28 +3707,28 @@
     },
     {
       "catalog_id": "discovery-plus.overall",
-      "heading": "TOP Overall (from Amazon Channels) on Discovery Plus in the United States on December 11, 2026",
+      "heading": "TOP Overall (from Amazon Channels) on Discovery Plus in the United States on December 12, 2026",
       "category": "overall",
       "platform": "Discovery Plus",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "My Big Fat Fabulous Life",
+          "title": "90 Day Fiancé: The Other Way",
           "tmdb": {
-            "id": 69880,
+            "id": 90046,
             "media_type": "tv",
-            "release_date": "2015-01-13"
+            "release_date": "2019-06-03"
           }
         },
         {
           "rank": 2,
-          "title": "7 Little Johnstons",
+          "title": "Great White North Invasion",
           "tmdb": {
-            "id": 62543,
-            "media_type": "tv",
-            "release_date": "2015-03-31"
+            "id": 1519623,
+            "media_type": "movie",
+            "release_date": "2025-07-22"
           }
         },
         {
@@ -3742,42 +3742,6 @@
         },
         {
           "rank": 4,
-          "title": "90 Day Fiancé: The Other Way",
-          "tmdb": {
-            "id": 90046,
-            "media_type": "tv",
-            "release_date": "2019-06-03"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Moonshiners",
-          "tmdb": {
-            "id": 46268,
-            "media_type": "tv",
-            "release_date": "2011-12-06"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Beat Bobby Flay",
-          "tmdb": {
-            "id": 62481,
-            "media_type": "tv",
-            "release_date": "2013-08-24"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Holiday Baking Championship",
-          "tmdb": {
-            "id": 68598,
-            "media_type": "tv",
-            "release_date": "2014-11-09"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Deadly Women 2.0",
           "tmdb": {
             "id": 341780,
@@ -3786,7 +3750,25 @@
           }
         },
         {
-          "rank": 9,
+          "rank": 5,
+          "title": "Harry Potter: Wizards of Baking",
+          "tmdb": {
+            "id": 254514,
+            "media_type": "tv",
+            "release_date": "2024-11-14"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "My Big Fat Fabulous Life",
+          "tmdb": {
+            "id": 69880,
+            "media_type": "tv",
+            "release_date": "2015-01-13"
+          }
+        },
+        {
+          "rank": 7,
           "title": "Sister Wives",
           "tmdb": {
             "id": 34045,
@@ -3795,44 +3777,44 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Great White North Invasion",
+          "rank": 8,
+          "title": "7 Little Johnstons",
           "tmdb": {
-            "id": 1519623,
-            "media_type": "movie",
-            "release_date": "2025-07-22"
+            "id": 62543,
+            "media_type": "tv",
+            "release_date": "2015-03-31"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Beat Bobby Flay",
+          "tmdb": {
+            "id": 62481,
+            "media_type": "tv",
+            "release_date": "2013-08-24"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Tournament of Champions: All-Star Christmas",
+          "tmdb": {
+            "id": 305016,
+            "media_type": "tv",
+            "release_date": "2025-11-05"
           }
         }
       ]
     },
     {
       "catalog_id": "amc.overall",
-      "heading": "TOP Overall (from Amazon Channels) on AMC+ in the United States on December 11, 2026",
+      "heading": "TOP Overall (from Amazon Channels) on AMC+ in the United States on December 12, 2026",
       "category": "overall",
       "platform": "AMC+",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Idiots",
-          "tmdb": {
-            "id": 445466,
-            "media_type": "movie",
-            "release_date": "2026-08-20"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "YAGA",
-          "tmdb": {
-            "id": 314360,
-            "media_type": "tv",
-            "release_date": "2026-10-23"
-          }
-        },
-        {
-          "rank": 3,
           "title": "The Assassin",
           "tmdb": {
             "id": 262352,
@@ -3841,7 +3823,34 @@
           }
         },
         {
+          "rank": 2,
+          "title": "Idiots",
+          "tmdb": {
+            "id": 445466,
+            "media_type": "movie",
+            "release_date": "2026-08-20"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "YAGA",
+          "tmdb": {
+            "id": 314360,
+            "media_type": "tv",
+            "release_date": "2026-10-23"
+          }
+        },
+        {
           "rank": 4,
+          "title": "Mix Tape",
+          "tmdb": {
+            "id": 286056,
+            "media_type": "tv",
+            "release_date": "2025-06-12"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Motor City",
           "tmdb": {
             "id": 87513,
@@ -3850,7 +3859,7 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 6,
           "title": "Kill Jackie",
           "tmdb": {
             "id": 284558,
@@ -3859,7 +3868,7 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 7,
           "title": "Dazed and Confused",
           "tmdb": {
             "id": 9571,
@@ -3868,7 +3877,7 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 8,
           "title": "National Lampoon's Vacation",
           "tmdb": {
             "id": 11153,
@@ -3877,40 +3886,31 @@
           }
         },
         {
-          "rank": 8,
-          "title": "The Boulet Brothers' Dragula",
-          "tmdb": {
-            "id": 70940,
-            "media_type": "tv",
-            "release_date": "2016-10-31"
-          }
-        },
-        {
           "rank": 9,
-          "title": "Vegas Vacation",
-          "tmdb": {
-            "id": 11419,
-            "media_type": "movie",
-            "release_date": "1997-02-13"
-          }
-        },
-        {
-          "rank": 10,
           "title": "The Cycle",
           "tmdb": {
             "id": 1290418,
             "media_type": "movie",
             "release_date": "2026-09-24"
           }
+        },
+        {
+          "rank": 10,
+          "title": "Vegas Vacation",
+          "tmdb": {
+            "id": 11419,
+            "media_type": "movie",
+            "release_date": "1997-02-13"
+          }
         }
       ]
     },
     {
       "catalog_id": "mgm.overall",
-      "heading": "TOP Overall (from Amazon Channels) on MGM in the United States on December 11, 2026",
+      "heading": "TOP Overall (from Amazon Channels) on MGM in the United States on December 12, 2026",
       "category": "overall",
       "platform": "MGM",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -3969,24 +3969,6 @@
         },
         {
           "rank": 7,
-          "title": "American Hostage",
-          "tmdb": {
-            "id": 239618,
-            "media_type": "tv",
-            "release_date": "2026-09-20"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Daddy's Home 2",
-          "tmdb": {
-            "id": 419680,
-            "media_type": "movie",
-            "release_date": "2017-11-09"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Worldbreaker",
           "tmdb": {
             "id": 1196067,
@@ -3995,22 +3977,40 @@
           }
         },
         {
-          "rank": 10,
+          "rank": 8,
           "title": "Red Dawn",
           "tmdb": {
             "id": 60747,
             "media_type": "movie",
             "release_date": "2012-03-15"
           }
+        },
+        {
+          "rank": 9,
+          "title": "Daddy's Home 2",
+          "tmdb": {
+            "id": 419680,
+            "media_type": "movie",
+            "release_date": "2017-11-09"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "American Hostage",
+          "tmdb": {
+            "id": 239618,
+            "media_type": "tv",
+            "release_date": "2026-09-20"
+          }
         }
       ]
     },
     {
       "catalog_id": "amazon-channels.overall",
-      "heading": "TOP Overall (from Amazon Channels) on Amazon Channels in the United States on December 11, 2026",
+      "heading": "TOP Overall (from Amazon Channels) on Amazon Channels in the United States on December 12, 2026",
       "category": "overall",
       "platform": "Amazon Channels",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -4024,15 +4024,6 @@
         },
         {
           "rank": 2,
-          "title": "Stick",
-          "tmdb": {
-            "id": 248830,
-            "media_type": "tv",
-            "release_date": "2025-06-03"
-          }
-        },
-        {
-          "rank": 3,
           "title": "P-Valley",
           "tmdb": {
             "id": 87017,
@@ -4041,7 +4032,7 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 3,
           "title": "Dexter: Resurrection",
           "tmdb": {
             "id": 259909,
@@ -4050,43 +4041,7 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Bad Monkey",
-          "tmdb": {
-            "id": 130853,
-            "media_type": "tv",
-            "release_date": "2024-08-13"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Beyond the Gates",
-          "tmdb": {
-            "id": 248361,
-            "media_type": "tv",
-            "release_date": "2025-02-24"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "The Gilded Age",
-          "tmdb": {
-            "id": 81723,
-            "media_type": "tv",
-            "release_date": "2022-01-24"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "MobLand",
-          "tmdb": {
-            "id": 247718,
-            "media_type": "tv",
-            "release_date": "2025-03-30"
-          }
-        },
-        {
-          "rank": 9,
+          "rank": 4,
           "title": "Yellowjackets",
           "tmdb": {
             "id": 117488,
@@ -4095,22 +4050,67 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Death Valley",
+          "rank": 5,
+          "title": "Nocturne",
           "tmdb": {
-            "id": 254897,
+            "id": 292741,
             "media_type": "tv",
-            "release_date": "2025-05-25"
+            "release_date": "2026-10-29"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Heartland",
+          "tmdb": {
+            "id": 1543469,
+            "media_type": "movie",
+            "release_date": "2026-11-13"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Beyond the Gates",
+          "tmdb": {
+            "id": 248361,
+            "media_type": "tv",
+            "release_date": "2025-02-24"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Blue Lights",
+          "tmdb": {
+            "id": 218344,
+            "media_type": "tv",
+            "release_date": "2023-03-27"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "12 12 12",
+          "tmdb": {
+            "id": 254630,
+            "media_type": "tv",
+            "release_date": "2026-11-12"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Stick",
+          "tmdb": {
+            "id": 248830,
+            "media_type": "tv",
+            "release_date": "2025-06-03"
           }
         }
       ]
     },
     {
       "catalog_id": "vix.overall",
-      "heading": "TOP Overall on VIX in the United States on December 11, 2026",
+      "heading": "TOP Overall on VIX in the United States on December 12, 2026",
       "category": "overall",
       "platform": "VIX",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -4207,19 +4207,19 @@
     },
     {
       "catalog_id": "crunchyroll.overall",
-      "heading": "TOP Overall (from Amazon Channels) on Crunchyroll in the United States on December 11, 2026",
+      "heading": "TOP Overall (from Amazon Channels) on Crunchyroll in the United States on December 12, 2026",
       "category": "overall",
       "platform": "Crunchyroll",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "A Returner's Magic Should Be Special",
+          "title": "The Exiled Heavy Knight Knows How to Game the System",
           "tmdb": {
-            "id": 230050,
+            "id": 270603,
             "media_type": "tv",
-            "release_date": "2023-10-08"
+            "release_date": "2026-07-03"
           }
         },
         {
@@ -4233,24 +4233,6 @@
         },
         {
           "rank": 3,
-          "title": "The World's Strongest Witch",
-          "tmdb": {
-            "id": 321518,
-            "media_type": "tv",
-            "release_date": "2026-10-07"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
-          "tmdb": {
-            "id": 313346,
-            "media_type": "tv",
-            "release_date": "2026-10-07"
-          }
-        },
-        {
-          "rank": 5,
           "title": "Black Clover",
           "tmdb": {
             "id": 73223,
@@ -4259,7 +4241,7 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 4,
           "title": "The Apothecary Diaries",
           "tmdb": {
             "id": 220542,
@@ -4268,12 +4250,30 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Firefly Wedding",
+          "rank": 5,
+          "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
           "tmdb": {
-            "id": 320909,
+            "id": 313346,
             "media_type": "tv",
-            "release_date": "2026-10-09"
+            "release_date": "2026-10-07"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "A Returner's Magic Should Be Special",
+          "tmdb": {
+            "id": 230050,
+            "media_type": "tv",
+            "release_date": "2023-10-08"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "The Iceblade Sorcerer Shall Rule the World",
+          "tmdb": {
+            "id": 200777,
+            "media_type": "tv",
+            "release_date": "2023-01-06"
           }
         },
         {
@@ -4287,30 +4287,30 @@
         },
         {
           "rank": 9,
-          "title": "Scooped Up by an S-Rank Adventurer!",
+          "title": "The World's Strongest Witch",
           "tmdb": {
-            "id": 284771,
+            "id": 321518,
             "media_type": "tv",
-            "release_date": "2025-07-11"
+            "release_date": "2026-10-07"
           }
         },
         {
           "rank": 10,
-          "title": "The Exiled Heavy Knight Knows How to Game the System",
+          "title": "Firefly Wedding",
           "tmdb": {
-            "id": 270603,
+            "id": 320909,
             "media_type": "tv",
-            "release_date": "2026-07-03"
+            "release_date": "2026-10-09"
           }
         }
       ]
     },
     {
       "catalog_id": "shudder.overall",
-      "heading": "TOP Overall (from Amazon Channels) on Shudder in the United States on December 11, 2026",
+      "heading": "TOP Overall (from Amazon Channels) on Shudder in the United States on December 12, 2026",
       "category": "overall",
       "platform": "Shudder",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -4333,11 +4333,11 @@
         },
         {
           "rank": 3,
-          "title": "The Boulet Brothers' Dragula",
+          "title": "The Cycle",
           "tmdb": {
-            "id": 70940,
-            "media_type": "tv",
-            "release_date": "2016-10-31"
+            "id": 1290418,
+            "media_type": "movie",
+            "release_date": "2026-09-24"
           }
         },
         {
@@ -4351,11 +4351,11 @@
         },
         {
           "rank": 5,
-          "title": "The Cycle",
+          "title": "The Boulet Brothers' Dragula",
           "tmdb": {
-            "id": 1290418,
-            "media_type": "movie",
-            "release_date": "2026-09-24"
+            "id": 70940,
+            "media_type": "tv",
+            "release_date": "2016-10-31"
           }
         },
         {
@@ -4374,20 +4374,20 @@
         },
         {
           "rank": 8,
-          "title": "The Shining",
-          "tmdb": {
-            "id": 694,
-            "media_type": "movie",
-            "release_date": "1980-05-23"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Joe Bob Conquers Christmas",
           "tmdb": {
             "id": 344712,
             "media_type": "tv",
             "release_date": "2026-12-04"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "The Shining",
+          "tmdb": {
+            "id": 694,
+            "media_type": "movie",
+            "release_date": "1980-05-23"
           }
         },
         {
@@ -4403,10 +4403,10 @@
     },
     {
       "catalog_id": "sony-pictures-core.overall",
-      "heading": "TOP Overall (from Amazon Channels) on Sony Pictures Core in the United States on December 11, 2026",
+      "heading": "TOP Overall (from Amazon Channels) on Sony Pictures Core in the United States on December 12, 2026",
       "category": "overall",
       "platform": "Sony Pictures Core",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -4456,20 +4456,20 @@
         },
         {
           "rank": 6,
-          "title": "30 Days of Night",
-          "tmdb": {
-            "id": 4513,
-            "media_type": "movie",
-            "release_date": "2007-10-17"
-          }
-        },
-        {
-          "rank": 7,
           "title": "You Dont Mess With the Zohan",
           "tmdb": {
             "id": 10661,
             "media_type": "movie",
             "release_date": "2008-06-05"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "30 Days of Night",
+          "tmdb": {
+            "id": 4513,
+            "media_type": "movie",
+            "release_date": "2007-10-17"
           }
         },
         {
@@ -4492,11 +4492,11 @@
         },
         {
           "rank": 10,
-          "title": "Fun with Dick and Jane",
+          "title": "Takers",
           "tmdb": {
-            "id": 7552,
+            "id": 22907,
             "media_type": "movie",
-            "release_date": "2005-12-21"
+            "release_date": "2010-08-26"
           }
         }
       ]

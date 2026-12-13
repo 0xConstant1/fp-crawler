@@ -1,20 +1,38 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/jordan/",
-  "page_title": "TOP 10 on Streaming in Jordan on December 11, 2026",
+  "page_title": "TOP 10 on Streaming in Jordan on December 12, 2026",
   "region": "jordan",
-  "date": "December 11, 2026",
-  "scraped_at_utc": "2026-12-12T07:55:36.948090+00:00",
+  "date": "December 12, 2026",
+  "scraped_at_utc": "2026-12-13T06:09:33.354954+00:00",
   "charts": [
     {
       "catalog_id": "netflix.movies",
-      "heading": "TOP Movies on Netflix in Jordan on December 11, 2026",
+      "heading": "TOP Movies on Netflix in Jordan on December 12, 2026",
       "category": "movies",
       "platform": "Netflix",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Bad Day",
+          "tmdb": {
+            "id": 1515392,
+            "media_type": "movie",
+            "release_date": "2026-12-11"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "Proxies",
+          "tmdb": {
+            "id": 1623160,
+            "media_type": "movie",
+            "release_date": "2026-12-11"
+          }
+        },
+        {
+          "rank": 3,
           "title": "7 Dogs",
           "tmdb": {
             "id": 1316427,
@@ -23,7 +41,7 @@
           }
         },
         {
-          "rank": 2,
+          "rank": 4,
           "title": "Nobody",
           "tmdb": {
             "id": 615457,
@@ -32,7 +50,16 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 5,
+          "title": "The Lost City",
+          "tmdb": {
+            "id": 752623,
+            "media_type": "movie",
+            "release_date": "2022-03-23"
+          }
+        },
+        {
+          "rank": 6,
           "title": "Tarot",
           "tmdb": {
             "id": 719221,
@@ -41,7 +68,7 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 7,
           "title": "In a Holidaze",
           "tmdb": {
             "id": 1588626,
@@ -50,16 +77,7 @@
           }
         },
         {
-          "rank": 5,
-          "title": "The Garfield Movie",
-          "tmdb": {
-            "id": 748783,
-            "media_type": "movie",
-            "release_date": "2024-04-30"
-          }
-        },
-        {
-          "rank": 6,
+          "rank": 8,
           "title": "Steps",
           "tmdb": {
             "id": 1595124,
@@ -68,7 +86,7 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 9,
           "title": "The Grinch",
           "tmdb": {
             "id": 360920,
@@ -77,40 +95,22 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Guarding Stars",
-          "tmdb": {
-            "id": 1551025,
-            "media_type": "movie",
-            "release_date": "2026-11-18"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Trust",
-          "tmdb": {
-            "id": 44945,
-            "media_type": "movie",
-            "release_date": "2010-09-10"
-          }
-        },
-        {
           "rank": 10,
-          "title": "The Suicide Squad",
+          "title": "The Garfield Movie",
           "tmdb": {
-            "id": 436969,
+            "id": 748783,
             "media_type": "movie",
-            "release_date": "2021-07-28"
+            "release_date": "2024-04-30"
           }
         }
       ]
     },
     {
       "catalog_id": "netflix.series",
-      "heading": "TOP TV Shows on Netflix in Jordan on December 11, 2026",
+      "heading": "TOP TV Shows on Netflix in Jordan on December 12, 2026",
       "category": "tv shows",
       "platform": "Netflix",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -124,24 +124,15 @@
         },
         {
           "rank": 2,
-          "title": "Pride and Prejudice",
+          "title": "Tyson Fury vs. Anthony Joshua",
           "tmdb": {
-            "id": 288672,
-            "media_type": "tv",
-            "release_date": "2026-12-03"
+            "id": 1778790,
+            "media_type": "movie",
+            "release_date": "2026-12-11"
           }
         },
         {
           "rank": 3,
-          "title": "Trinity",
-          "tmdb": {
-            "id": 294607,
-            "media_type": "tv",
-            "release_date": "2026-12-01"
-          }
-        },
-        {
-          "rank": 4,
           "title": "The Murder of JonBenét Ramsey",
           "tmdb": {
             "id": 270596,
@@ -150,7 +141,30 @@
           }
         },
         {
+          "rank": 4,
+          "title": "Pride and Prejudice",
+          "tmdb": {
+            "id": 288672,
+            "media_type": "tv",
+            "release_date": "2026-12-03"
+          }
+        },
+        {
           "rank": 5,
+          "title": "Trinity",
+          "tmdb": {
+            "id": 294607,
+            "media_type": "tv",
+            "release_date": "2026-12-01"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "WWE SmackDown",
+          "tmdb": null
+        },
+        {
+          "rank": 7,
           "title": "The Hunting Wives",
           "tmdb": {
             "id": 244447,
@@ -159,16 +173,7 @@
           }
         },
         {
-          "rank": 6,
-          "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
-          "tmdb": {
-            "id": 336605,
-            "media_type": "tv",
-            "release_date": "2026-12-09"
-          }
-        },
-        {
-          "rank": 7,
+          "rank": 8,
           "title": "Love Is Blind, Habibi",
           "tmdb": {
             "id": 247634,
@@ -177,36 +182,27 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Salish's 12 Games of Christmas",
-          "tmdb": {
-            "id": 341600,
-            "media_type": "tv",
-            "release_date": "2026-11-28"
-          }
+          "rank": 9,
+          "title": "Blue Road",
+          "tmdb": null
         },
         {
-          "rank": 9,
+          "rank": 10,
           "title": "From",
           "tmdb": {
             "id": 124364,
             "media_type": "tv",
             "release_date": "2022-02-20"
           }
-        },
-        {
-          "rank": 10,
-          "title": "Blue Road",
-          "tmdb": null
         }
       ]
     },
     {
       "catalog_id": "apple-tv.movies",
-      "heading": "TOP Movies on Apple TV in Jordan on December 11, 2026",
+      "heading": "TOP Movies on Apple TV in Jordan on December 12, 2026",
       "category": "movies",
       "platform": "Apple TV",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -229,24 +225,6 @@
         },
         {
           "rank": 3,
-          "title": "F1",
-          "tmdb": {
-            "id": 911430,
-            "media_type": "movie",
-            "release_date": "2025-06-25"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Men in Black",
-          "tmdb": {
-            "id": 607,
-            "media_type": "movie",
-            "release_date": "1997-07-02"
-          }
-        },
-        {
-          "rank": 5,
           "title": "Matchbox the Movie",
           "tmdb": {
             "id": 1148365,
@@ -255,7 +233,16 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 4,
+          "title": "F1",
+          "tmdb": {
+            "id": 911430,
+            "media_type": "movie",
+            "release_date": "2025-06-25"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Mayday",
           "tmdb": {
             "id": 1137844,
@@ -264,16 +251,7 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Mad Max: Fury Road",
-          "tmdb": {
-            "id": 76341,
-            "media_type": "movie",
-            "release_date": "2015-05-13"
-          }
-        },
-        {
-          "rank": 8,
+          "rank": 6,
           "title": "Mamma Mia!",
           "tmdb": {
             "id": 11631,
@@ -282,12 +260,30 @@
           }
         },
         {
-          "rank": 9,
+          "rank": 7,
           "title": "Greyhound",
           "tmdb": {
             "id": 516486,
             "media_type": "movie",
             "release_date": "2020-07-09"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Mad Max: Fury Road",
+          "tmdb": {
+            "id": 76341,
+            "media_type": "movie",
+            "release_date": "2015-05-13"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Men in Black",
+          "tmdb": {
+            "id": 607,
+            "media_type": "movie",
+            "release_date": "1997-07-02"
           }
         },
         {
@@ -303,10 +299,10 @@
     },
     {
       "catalog_id": "apple-tv.series",
-      "heading": "TOP TV Shows on Apple TV in Jordan on December 11, 2026",
+      "heading": "TOP TV Shows on Apple TV in Jordan on December 12, 2026",
       "category": "tv shows",
       "platform": "Apple TV",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -320,11 +316,11 @@
         },
         {
           "rank": 2,
-          "title": "Slow Horses",
+          "title": "Nocturne",
           "tmdb": {
-            "id": 95480,
+            "id": 292741,
             "media_type": "tv",
-            "release_date": "2022-04-01"
+            "release_date": "2026-10-29"
           }
         },
         {
@@ -338,20 +334,20 @@
         },
         {
           "rank": 4,
+          "title": "Slow Horses",
+          "tmdb": {
+            "id": 95480,
+            "media_type": "tv",
+            "release_date": "2022-04-01"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Bad Monkey",
           "tmdb": {
             "id": 130853,
             "media_type": "tv",
             "release_date": "2024-08-13"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Nocturne",
-          "tmdb": {
-            "id": 292741,
-            "media_type": "tv",
-            "release_date": "2026-10-29"
           }
         },
         {
@@ -383,11 +379,11 @@
         },
         {
           "rank": 9,
-          "title": "Presumed Innocent",
+          "title": "Hijack",
           "tmdb": {
-            "id": 156933,
+            "id": 198102,
             "media_type": "tv",
-            "release_date": "2024-06-11"
+            "release_date": "2023-06-28"
           }
         },
         {
@@ -403,59 +399,14 @@
     },
     {
       "catalog_id": "apple-tv-store.movies",
-      "heading": "TOP Movies on Apple TV Store in Jordan on December 11, 2026",
+      "heading": "TOP Movies on Apple TV Store in Jordan on December 12, 2026",
       "category": "movies",
       "platform": "Apple TV Store",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "The Odyssey",
-          "tmdb": {
-            "id": 1368337,
-            "media_type": "movie",
-            "release_date": "2026-07-15"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Spider-Man: Brand New Day",
-          "tmdb": {
-            "id": 969681,
-            "media_type": "movie",
-            "release_date": "2026-07-29"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Home Alone 2: Lost in New York",
-          "tmdb": {
-            "id": 772,
-            "media_type": "movie",
-            "release_date": "1992-11-15"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Harry Potter and the Philosopher's Stone",
-          "tmdb": {
-            "id": 671,
-            "media_type": "movie",
-            "release_date": "2001-11-16"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Pride & Prejudice",
-          "tmdb": {
-            "id": 4348,
-            "media_type": "movie",
-            "release_date": "2005-09-16"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Home Alone",
           "tmdb": {
             "id": 771,
@@ -464,12 +415,57 @@
           }
         },
         {
-          "rank": 7,
-          "title": "The Northman",
+          "rank": 2,
+          "title": "The Odyssey",
           "tmdb": {
-            "id": 639933,
+            "id": 1368337,
             "media_type": "movie",
-            "release_date": "2022-04-07"
+            "release_date": "2026-07-15"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Spider-Man: Brand New Day",
+          "tmdb": {
+            "id": 969681,
+            "media_type": "movie",
+            "release_date": "2026-07-29"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "GoodFellas",
+          "tmdb": {
+            "id": 769,
+            "media_type": "movie",
+            "release_date": "1990-09-12"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Obsession",
+          "tmdb": {
+            "id": 1339713,
+            "media_type": "movie",
+            "release_date": "2026-05-13"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Home Alone 2: Lost in New York",
+          "tmdb": {
+            "id": 772,
+            "media_type": "movie",
+            "release_date": "1992-11-15"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "The Hunger Games",
+          "tmdb": {
+            "id": 70160,
+            "media_type": "movie",
+            "release_date": "2012-03-12"
           }
         },
         {
@@ -483,30 +479,30 @@
         },
         {
           "rank": 9,
-          "title": "Toy Story 5",
+          "title": "Inception",
           "tmdb": {
-            "id": 1084244,
+            "id": 27205,
             "media_type": "movie",
-            "release_date": "2026-06-17"
+            "release_date": "2010-07-15"
           }
         },
         {
           "rank": 10,
-          "title": "This Is It",
+          "title": "The Hunger Games: Mockingjay - Part 2",
           "tmdb": {
-            "id": 147990,
+            "id": 131634,
             "media_type": "movie",
-            "release_date": "1971-11-25"
+            "release_date": "2015-11-18"
           }
         }
       ]
     },
     {
       "catalog_id": "osn.movies",
-      "heading": "TOP Movies on OSN in Jordan on December 11, 2026",
+      "heading": "TOP Movies on OSN in Jordan on December 12, 2026",
       "category": "movies",
       "platform": "OSN",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -529,11 +525,11 @@
         },
         {
           "rank": 3,
-          "title": "Harry Potter and the Philosopher's Stone",
+          "title": "John Wick",
           "tmdb": {
-            "id": 671,
+            "id": 245891,
             "media_type": "movie",
-            "release_date": "2001-11-16"
+            "release_date": "2014-10-16"
           }
         },
         {
@@ -547,20 +543,20 @@
         },
         {
           "rank": 5,
-          "title": "John Wick",
+          "title": "Harry Potter and the Philosopher's Stone",
           "tmdb": {
-            "id": 245891,
+            "id": 671,
             "media_type": "movie",
-            "release_date": "2014-10-16"
+            "release_date": "2001-11-16"
           }
         },
         {
           "rank": 6,
-          "title": "Harry Potter and the Goblet of Fire",
+          "title": "Harry Potter and the Order of the Phoenix",
           "tmdb": {
-            "id": 674,
+            "id": 675,
             "media_type": "movie",
-            "release_date": "2005-11-16"
+            "release_date": "2007-07-08"
           }
         },
         {
@@ -574,6 +570,15 @@
         },
         {
           "rank": 8,
+          "title": "Harry Potter and the Goblet of Fire",
+          "tmdb": {
+            "id": 674,
+            "media_type": "movie",
+            "release_date": "2005-11-16"
+          }
+        },
+        {
+          "rank": 9,
           "title": "Harry Potter and the Prisoner of Azkaban",
           "tmdb": {
             "id": 673,
@@ -582,31 +587,22 @@
           }
         },
         {
-          "rank": 9,
-          "title": "The Lord of the Rings: The Fellowship of the Ring",
-          "tmdb": {
-            "id": 120,
-            "media_type": "movie",
-            "release_date": "2001-12-18"
-          }
-        },
-        {
           "rank": 10,
-          "title": "John Wick: Chapter 3 – Parabellum",
+          "title": "Wuthering Heights",
           "tmdb": {
-            "id": 458156,
+            "id": 1316092,
             "media_type": "movie",
-            "release_date": "2019-05-15"
+            "release_date": "2026-02-11"
           }
         }
       ]
     },
     {
       "catalog_id": "osn.series",
-      "heading": "TOP TV Shows on OSN in Jordan on December 11, 2026",
+      "heading": "TOP TV Shows on OSN in Jordan on December 12, 2026",
       "category": "tv shows",
       "platform": "OSN",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -665,25 +661,25 @@
         },
         {
           "rank": 7,
-          "title": "The Gilded Age",
-          "tmdb": {
-            "id": 81723,
-            "media_type": "tv",
-            "release_date": "2022-01-24"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Cranberry Sorbet",
           "tmdb": null
         },
         {
-          "rank": 9,
+          "rank": 8,
           "title": "This Sea Will Overflow",
           "tmdb": {
             "id": 302063,
             "media_type": "tv",
             "release_date": "2025-10-10"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "The Gilded Age",
+          "tmdb": {
+            "id": 81723,
+            "media_type": "tv",
+            "release_date": "2022-01-24"
           }
         },
         {
@@ -695,10 +691,10 @@
     },
     {
       "catalog_id": "shahid.movies",
-      "heading": "TOP Movies on Shahid in Jordan on December 11, 2026",
+      "heading": "TOP Movies on Shahid in Jordan on December 12, 2026",
       "category": "movies",
       "platform": "Shahid",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -730,15 +726,6 @@
         },
         {
           "rank": 4,
-          "title": "Diablo",
-          "tmdb": {
-            "id": 1127110,
-            "media_type": "movie",
-            "release_date": "2025-06-13"
-          }
-        },
-        {
-          "rank": 5,
           "title": "What's the Big Deal?!",
           "tmdb": {
             "id": 1324315,
@@ -747,7 +734,7 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 5,
           "title": "Shelter",
           "tmdb": {
             "id": 1290821,
@@ -756,16 +743,16 @@
           }
         },
         {
-          "rank": 7,
-          "title": "AlGaid",
+          "rank": 6,
+          "title": "Diablo",
           "tmdb": {
-            "id": 1231929,
+            "id": 1127110,
             "media_type": "movie",
-            "release_date": "2025-09-04"
+            "release_date": "2025-06-13"
           }
         },
         {
-          "rank": 8,
+          "rank": 7,
           "title": "32B",
           "tmdb": {
             "id": 1599608,
@@ -774,12 +761,21 @@
           }
         },
         {
-          "rank": 9,
+          "rank": 8,
           "title": "A Break of Happy Moments",
           "tmdb": {
             "id": 1224392,
             "media_type": "movie",
             "release_date": "2024-04-10"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "AlGaid",
+          "tmdb": {
+            "id": 1231929,
+            "media_type": "movie",
+            "release_date": "2025-09-04"
           }
         },
         {
@@ -795,10 +791,10 @@
     },
     {
       "catalog_id": "shahid.series",
-      "heading": "TOP TV Shows on Shahid in Jordan on December 11, 2026",
+      "heading": "TOP TV Shows on Shahid in Jordan on December 12, 2026",
       "category": "tv shows",
       "platform": "Shahid",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -817,42 +813,6 @@
         },
         {
           "rank": 3,
-          "title": "Torn Apart",
-          "tmdb": {
-            "id": 317883,
-            "media_type": "tv",
-            "release_date": "2026-05-31"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Hob Aswad",
-          "tmdb": {
-            "id": 338385,
-            "media_type": "tv",
-            "release_date": "2026-10-18"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Master Omur",
-          "tmdb": {
-            "id": 322280,
-            "media_type": "tv",
-            "release_date": "2026-09-27"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Sins and Roses",
-          "tmdb": {
-            "id": 300388,
-            "media_type": "tv",
-            "release_date": "2025-10-11"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Death Ward",
           "tmdb": {
             "id": 307825,
@@ -861,7 +821,7 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 4,
           "title": "Underground",
           "tmdb": {
             "id": 309328,
@@ -870,36 +830,72 @@
           }
         },
         {
-          "rank": 9,
-          "title": "You are the One I Love",
-          "tmdb": null
+          "rank": 5,
+          "title": "Torn Apart",
+          "tmdb": {
+            "id": 317883,
+            "media_type": "tv",
+            "release_date": "2026-05-31"
+          }
         },
         {
-          "rank": 10,
+          "rank": 6,
+          "title": "Hob Aswad",
+          "tmdb": {
+            "id": 338385,
+            "media_type": "tv",
+            "release_date": "2026-10-18"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Master Omur",
+          "tmdb": {
+            "id": 322280,
+            "media_type": "tv",
+            "release_date": "2026-09-27"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Sins and Roses",
+          "tmdb": {
+            "id": 300388,
+            "media_type": "tv",
+            "release_date": "2025-10-11"
+          }
+        },
+        {
+          "rank": 9,
           "title": "The Pit",
           "tmdb": {
             "id": 74823,
             "media_type": "tv",
             "release_date": "2017-10-23"
           }
+        },
+        {
+          "rank": 10,
+          "title": "You are the One I Love",
+          "tmdb": null
         }
       ]
     },
     {
       "catalog_id": "starz.movies",
-      "heading": "TOP Movies on Starz in Jordan on December 11, 2026",
+      "heading": "TOP Movies on Starz in Jordan on December 12, 2026",
       "category": "movies",
       "platform": "Starz",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "1000 Mabrouk",
+          "title": "5 Mohi El Din Abu El Ezz",
           "tmdb": {
-            "id": 44090,
+            "id": 1242186,
             "media_type": "movie",
-            "release_date": "2009-06-26"
+            "release_date": "2023-11-09"
           }
         },
         {
@@ -913,6 +909,15 @@
         },
         {
           "rank": 3,
+          "title": "1000 Mabrouk",
+          "tmdb": {
+            "id": 44090,
+            "media_type": "movie",
+            "release_date": "2009-06-26"
+          }
+        },
+        {
+          "rank": 4,
           "title": "El Ruby House",
           "tmdb": {
             "id": 1084660,
@@ -921,25 +926,25 @@
           }
         },
         {
-          "rank": 4,
-          "title": "Tarek's Situation",
-          "tmdb": {
-            "id": 42322,
-            "media_type": "movie",
-            "release_date": "2006-01-03"
-          }
-        },
-        {
           "rank": 5,
-          "title": "Crank: High Voltage",
+          "title": "Wicker Park",
           "tmdb": {
-            "id": 15092,
+            "id": 11208,
             "media_type": "movie",
-            "release_date": "2009-04-16"
+            "release_date": "2004-09-03"
           }
         },
         {
           "rank": 6,
+          "title": "Good and Prosperous",
+          "tmdb": {
+            "id": 543248,
+            "media_type": "movie",
+            "release_date": "2017-08-30"
+          }
+        },
+        {
+          "rank": 7,
           "title": "Harley",
           "tmdb": {
             "id": 1095178,
@@ -948,49 +953,40 @@
           }
         },
         {
-          "rank": 7,
-          "title": "The Cell",
-          "tmdb": {
-            "id": 8843,
-            "media_type": "movie",
-            "release_date": "2000-08-18"
-          }
-        },
-        {
           "rank": 8,
-          "title": "Can’t Complain",
+          "title": "Twilight of the Warriors: Walled In",
           "tmdb": {
-            "id": 43405,
+            "id": 923667,
             "media_type": "movie",
-            "release_date": "2007-07-31"
+            "release_date": "2024-05-01"
           }
         },
         {
           "rank": 9,
-          "title": "Zaki Chan",
+          "title": "Two for Rent",
           "tmdb": {
-            "id": 191159,
+            "id": 1069989,
             "media_type": "movie",
-            "release_date": "2005-05-04"
+            "release_date": "2023-01-25"
           }
         },
         {
           "rank": 10,
-          "title": "The Lincoln Lawyer",
+          "title": "The Avengers",
           "tmdb": {
-            "id": 50348,
+            "id": 24428,
             "media_type": "movie",
-            "release_date": "2011-03-17"
+            "release_date": "2012-04-25"
           }
         }
       ]
     },
     {
       "catalog_id": "starz.series",
-      "heading": "TOP TV Shows on Starz in Jordan on December 11, 2026",
+      "heading": "TOP TV Shows on Starz in Jordan on December 12, 2026",
       "category": "tv shows",
       "platform": "Starz",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1004,17 +1000,17 @@
         },
         {
           "rank": 2,
-          "title": "Miracle Doctor",
-          "tmdb": null
-        },
-        {
-          "rank": 3,
           "title": "Resurrection: Ertugrul",
           "tmdb": {
             "id": 66017,
             "media_type": "tv",
             "release_date": "2014-12-11"
           }
+        },
+        {
+          "rank": 3,
+          "title": "Miracle Doctor",
+          "tmdb": null
         },
         {
           "rank": 4,
@@ -1027,11 +1023,11 @@
         },
         {
           "rank": 5,
-          "title": "The Shadow Team",
+          "title": "Fog Island",
           "tmdb": {
-            "id": 119806,
+            "id": 314098,
             "media_type": "tv",
-            "release_date": "2021-03-07"
+            "release_date": "2026-02-18"
           }
         },
         {
@@ -1050,20 +1046,20 @@
         },
         {
           "rank": 8,
+          "title": "The Shadow Team",
+          "tmdb": {
+            "id": 119806,
+            "media_type": "tv",
+            "release_date": "2021-03-07"
+          }
+        },
+        {
+          "rank": 9,
           "title": "Mehmed: Sultan of Conquests",
           "tmdb": {
             "id": 246621,
             "media_type": "tv",
             "release_date": "2024-02-27"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Saladın: The Conqueror of Jerusalem",
-          "tmdb": {
-            "id": 232132,
-            "media_type": "tv",
-            "release_date": "2023-11-13"
           }
         },
         {
