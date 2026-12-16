@@ -3,7 +3,7 @@
   "page_title": "TOP 10 on Streaming in Ireland on December 15, 2026",
   "region": "ireland",
   "date": "December 15, 2026",
-  "scraped_at_utc": "2026-12-15T12:15:51.800221+00:00",
+  "scraped_at_utc": "2026-12-16T07:33:00.769121+00:00",
   "charts": [
     {
       "catalog_id": "netflix.movies",
@@ -24,6 +24,15 @@
         },
         {
           "rank": 2,
+          "title": "The Polar Express",
+          "tmdb": {
+            "id": 5255,
+            "media_type": "movie",
+            "release_date": "2004-11-10"
+          }
+        },
+        {
+          "rank": 3,
           "title": "The Grinch",
           "tmdb": {
             "id": 360920,
@@ -32,21 +41,12 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 4,
           "title": "Dog Man",
           "tmdb": {
             "id": 774370,
             "media_type": "movie",
             "release_date": "2025-01-24"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "In a Holidaze",
-          "tmdb": {
-            "id": 1588626,
-            "media_type": "movie",
-            "release_date": "2026-12-02"
           }
         },
         {
@@ -60,33 +60,15 @@
         },
         {
           "rank": 6,
-          "title": "Love Actually",
+          "title": "In a Holidaze",
           "tmdb": {
-            "id": 508,
+            "id": 1588626,
             "media_type": "movie",
-            "release_date": "2003-09-07"
+            "release_date": "2026-12-02"
           }
         },
         {
           "rank": 7,
-          "title": "The Holiday",
-          "tmdb": {
-            "id": 1581,
-            "media_type": "movie",
-            "release_date": "2006-12-05"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "How the Grinch Stole Christmas",
-          "tmdb": {
-            "id": 8871,
-            "media_type": "movie",
-            "release_date": "2000-11-17"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Proxies",
           "tmdb": {
             "id": 1623160,
@@ -95,12 +77,30 @@
           }
         },
         {
-          "rank": 10,
-          "title": "The Christmas Chronicles",
+          "rank": 8,
+          "title": "The Holiday",
           "tmdb": {
-            "id": 527435,
+            "id": 1581,
             "media_type": "movie",
-            "release_date": "2018-11-22"
+            "release_date": "2006-12-05"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Love Actually",
+          "tmdb": {
+            "id": 508,
+            "media_type": "movie",
+            "release_date": "2003-09-07"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "How the Grinch Stole Christmas",
+          "tmdb": {
+            "id": 8871,
+            "media_type": "movie",
+            "release_date": "2000-11-17"
           }
         }
       ]
@@ -124,20 +124,20 @@
         },
         {
           "rank": 2,
-          "title": "Pride and Prejudice",
-          "tmdb": {
-            "id": 288672,
-            "media_type": "tv",
-            "release_date": "2026-12-03"
-          }
-        },
-        {
-          "rank": 3,
           "title": "The Hunting Wives",
           "tmdb": {
             "id": 244447,
             "media_type": "tv",
             "release_date": "2025-07-21"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Pride and Prejudice",
+          "tmdb": {
+            "id": 1457,
+            "media_type": "tv",
+            "release_date": "1995-09-24"
           }
         },
         {
@@ -160,24 +160,15 @@
         },
         {
           "rank": 6,
-          "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+          "title": "Raw",
           "tmdb": {
-            "id": 336605,
+            "id": 4656,
             "media_type": "tv",
-            "release_date": "2026-12-09"
+            "release_date": "1993-01-11"
           }
         },
         {
           "rank": 7,
-          "title": "The Trials of Karen Read",
-          "tmdb": {
-            "id": 340615,
-            "media_type": "tv",
-            "release_date": "2026-11-23"
-          }
-        },
-        {
-          "rank": 8,
           "title": "McMafia",
           "tmdb": {
             "id": 75666,
@@ -186,21 +177,230 @@
           }
         },
         {
+          "rank": 8,
+          "title": "The Trials of Karen Read",
+          "tmdb": {
+            "id": 340615,
+            "media_type": "tv",
+            "release_date": "2026-11-23"
+          }
+        },
+        {
           "rank": 9,
+          "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+          "tmdb": {
+            "id": 336605,
+            "media_type": "tv",
+            "release_date": "2026-12-09"
+          }
+        },
+        {
+          "rank": 10,
           "title": "The Body",
           "tmdb": {
             "id": 291507,
             "media_type": "tv",
             "release_date": "2026-11-11"
           }
+        }
+      ]
+    },
+    {
+      "catalog_id": "netflix.kids-movies",
+      "heading": "TOP Kids Movies on Netflix in Ireland on December 15, 2026",
+      "category": "kids movies",
+      "platform": "Netflix",
+      "date": "December 15, 2026",
+      "title_count": 10,
+      "entries": [
+        {
+          "rank": 1,
+          "title": "The Polar Express",
+          "tmdb": {
+            "id": 5255,
+            "media_type": "movie",
+            "release_date": "2004-11-10"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "The Grinch",
+          "tmdb": {
+            "id": 360920,
+            "media_type": "movie",
+            "release_date": "2018-11-08"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Dog Man",
+          "tmdb": {
+            "id": 774370,
+            "media_type": "movie",
+            "release_date": "2025-01-24"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "How the Grinch Stole Christmas",
+          "tmdb": {
+            "id": 8871,
+            "media_type": "movie",
+            "release_date": "2000-11-17"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "The Christmas Chronicles",
+          "tmdb": {
+            "id": 527435,
+            "media_type": "movie",
+            "release_date": "2018-11-22"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "That Christmas",
+          "tmdb": {
+            "id": 645757,
+            "media_type": "movie",
+            "release_date": "2024-11-27"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Deck the Halls",
+          "tmdb": {
+            "id": 9969,
+            "media_type": "movie",
+            "release_date": "2006-11-22"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Nativity!",
+          "tmdb": {
+            "id": 49522,
+            "media_type": "movie",
+            "release_date": "2009-11-27"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Fred Claus",
+          "tmdb": {
+            "id": 5375,
+            "media_type": "movie",
+            "release_date": "2007-11-09"
+          }
         },
         {
           "rank": 10,
-          "title": "The Riot",
+          "title": "Willy Wonka & the Chocolate Factory",
           "tmdb": {
-            "id": 338215,
+            "id": 252,
+            "media_type": "movie",
+            "release_date": "1971-06-29"
+          }
+        }
+      ]
+    },
+    {
+      "catalog_id": "netflix.kids-tv-shows",
+      "heading": "TOP Kids TV Shows on Netflix in Ireland on December 15, 2026",
+      "category": "kids tv shows",
+      "platform": "Netflix",
+      "date": "December 15, 2026",
+      "title_count": 10,
+      "entries": [
+        {
+          "rank": 1,
+          "title": "Danny Go!",
+          "tmdb": {
+            "id": 258124,
+            "media_type": "tv",
+            "release_date": "2019-08-21"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "Ms. Rachel",
+          "tmdb": {
+            "id": 282238,
+            "media_type": "tv",
+            "release_date": "2025-01-27"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+          "tmdb": {
+            "id": 336605,
             "media_type": "tv",
             "release_date": "2026-12-09"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Salish's 12 Games of Christmas",
+          "tmdb": {
+            "id": 341600,
+            "media_type": "tv",
+            "release_date": "2026-11-28"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "CoComelon Lane",
+          "tmdb": {
+            "id": 209710,
+            "media_type": "tv",
+            "release_date": "2023-11-17"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Peppa Pig",
+          "tmdb": {
+            "id": 12225,
+            "media_type": "tv",
+            "release_date": "2004-05-31"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Steve & Maggie",
+          "tmdb": {
+            "id": 217869,
+            "media_type": "tv",
+            "release_date": null
+          }
+        },
+        {
+          "rank": 8,
+          "title": "The Boss Baby: Christmas Bonus",
+          "tmdb": {
+            "id": 1045944,
+            "media_type": "movie",
+            "release_date": "2022-12-06"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Waffle the Wonder Dog",
+          "tmdb": {
+            "id": 78940,
+            "media_type": "tv",
+            "release_date": "2018-02-26"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Doozie's Doghouse",
+          "tmdb": {
+            "id": 336478,
+            "media_type": "tv",
+            "release_date": "2026-11-09"
           }
         }
       ]
