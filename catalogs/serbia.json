@@ -1,16 +1,16 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/serbia/",
-  "page_title": "TOP 10 on Streaming in Serbia on December 19, 2026",
+  "page_title": "TOP 10 on Streaming in Serbia on December 20, 2026",
   "region": "serbia",
-  "date": "December 19, 2026",
-  "scraped_at_utc": "2026-12-19T19:24:49.248071+00:00",
+  "date": "December 20, 2026",
+  "scraped_at_utc": "2026-12-20T19:39:08.422952+00:00",
   "charts": [
     {
       "catalog_id": "netflix.movies",
-      "heading": "TOP Movies on Netflix in Serbia on December 19, 2026",
+      "heading": "TOP Movies on Netflix in Serbia on December 20, 2026",
       "category": "movies",
       "platform": "Netflix",
-      "date": "December 19, 2026",
+      "date": "December 20, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -24,20 +24,20 @@
         },
         {
           "rank": 2,
-          "title": "Mission: Impossible - The Final Reckoning",
-          "tmdb": {
-            "id": 575265,
-            "media_type": "movie",
-            "release_date": "2025-05-17"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Bad Day",
           "tmdb": {
             "id": 1515392,
             "media_type": "movie",
             "release_date": "2026-12-11"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Mission: Impossible - The Final Reckoning",
+          "tmdb": {
+            "id": 575265,
+            "media_type": "movie",
+            "release_date": "2025-05-17"
           }
         },
         {
@@ -60,15 +60,6 @@
         },
         {
           "rank": 6,
-          "title": "A Deadly Affair: The Pamela Smart Story",
-          "tmdb": {
-            "id": 1831555,
-            "media_type": "movie",
-            "release_date": "2026-12-16"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Dune",
           "tmdb": {
             "id": 438631,
@@ -77,12 +68,21 @@
           }
         },
         {
-          "rank": 8,
-          "title": "The Lost City",
+          "rank": 7,
+          "title": "Ray Gunn",
           "tmdb": {
-            "id": 752623,
+            "id": 940009,
             "media_type": "movie",
-            "release_date": "2022-03-23"
+            "release_date": "2026-12-02"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "A Deadly Affair: The Pamela Smart Story",
+          "tmdb": {
+            "id": 1831555,
+            "media_type": "movie",
+            "release_date": "2026-12-16"
           }
         },
         {
@@ -96,21 +96,21 @@
         },
         {
           "rank": 10,
-          "title": "Krampus",
+          "title": "The Chosen: The Three Kings",
           "tmdb": {
-            "id": 287903,
+            "id": 1822888,
             "media_type": "movie",
-            "release_date": "2015-11-26"
+            "release_date": "2026-12-14"
           }
         }
       ]
     },
     {
       "catalog_id": "netflix.series",
-      "heading": "TOP TV Shows on Netflix in Serbia on December 19, 2026",
+      "heading": "TOP TV Shows on Netflix in Serbia on December 20, 2026",
       "category": "tv shows",
       "platform": "Netflix",
-      "date": "December 19, 2026",
+      "date": "December 20, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -133,6 +133,15 @@
         },
         {
           "rank": 3,
+          "title": "Maestro in Blue",
+          "tmdb": {
+            "id": 209504,
+            "media_type": "tv",
+            "release_date": "2022-10-13"
+          }
+        },
+        {
+          "rank": 4,
           "title": "Grifters",
           "tmdb": {
             "id": 336108,
@@ -141,21 +150,12 @@
           }
         },
         {
-          "rank": 4,
-          "title": "Pride and Prejudice",
-          "tmdb": {
-            "id": 288672,
-            "media_type": "tv",
-            "release_date": "2026-12-03"
-          }
-        },
-        {
           "rank": 5,
-          "title": "The Body",
+          "title": "Unaccustomed Earth",
           "tmdb": {
-            "id": 291507,
+            "id": 289729,
             "media_type": "tv",
-            "release_date": "2026-11-11"
+            "release_date": "2026-12-17"
           }
         },
         {
@@ -169,57 +169,57 @@
         },
         {
           "rank": 7,
-          "title": "The Cage",
+          "title": "Pride and Prejudice",
           "tmdb": {
-            "id": 230003,
+            "id": 288672,
             "media_type": "tv",
-            "release_date": "2024-11-08"
+            "release_date": "2026-12-03"
           }
         },
         {
           "rank": 8,
-          "title": "Maestro in Blue",
+          "title": "The Body",
           "tmdb": {
-            "id": 209504,
+            "id": 291507,
             "media_type": "tv",
-            "release_date": "2022-10-13"
+            "release_date": "2026-11-11"
           }
         },
         {
           "rank": 9,
-          "title": "Unaccustomed Earth",
-          "tmdb": {
-            "id": 289729,
-            "media_type": "tv",
-            "release_date": "2026-12-17"
-          }
-        },
-        {
-          "rank": 10,
           "title": "Lawmen: Bass Reeves",
           "tmdb": {
             "id": 157732,
             "media_type": "tv",
             "release_date": "2023-11-05"
           }
+        },
+        {
+          "rank": 10,
+          "title": "The Cage",
+          "tmdb": {
+            "id": 230003,
+            "media_type": "tv",
+            "release_date": "2024-11-08"
+          }
         }
       ]
     },
     {
       "catalog_id": "hbo-max.movies",
-      "heading": "TOP Movies on HBO Max in Serbia on December 19, 2026",
+      "heading": "TOP Movies on HBO Max in Serbia on December 20, 2026",
       "category": "movies",
       "platform": "HBO Max",
-      "date": "December 19, 2026",
+      "date": "December 20, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Dune: Part Two",
+          "title": "Tuner",
           "tmdb": {
-            "id": 693134,
+            "id": 1340206,
             "media_type": "movie",
-            "release_date": "2024-02-27"
+            "release_date": "2026-05-21"
           }
         },
         {
@@ -233,33 +233,15 @@
         },
         {
           "rank": 3,
-          "title": "The End of Oak Street",
+          "title": "Dune: Part Two",
           "tmdb": {
-            "id": 1101383,
+            "id": 693134,
             "media_type": "movie",
-            "release_date": "2026-08-12"
+            "release_date": "2024-02-27"
           }
         },
         {
           "rank": 4,
-          "title": "Kashpirovsky. Under the Spell",
-          "tmdb": {
-            "id": 1772673,
-            "media_type": "movie",
-            "release_date": "2026-10-16"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Eyes Wide Shut",
-          "tmdb": {
-            "id": 345,
-            "media_type": "movie",
-            "release_date": "1999-07-16"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Dune",
           "tmdb": {
             "id": 438631,
@@ -268,49 +250,67 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Finding Harry: The Craft Behind the Magic",
+          "rank": 5,
+          "title": "Constantine",
           "tmdb": {
-            "id": 1662432,
+            "id": 561,
             "media_type": "movie",
-            "release_date": "2026-04-05"
+            "release_date": "2005-02-08"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Edge of Tomorrow",
+          "tmdb": {
+            "id": 137113,
+            "media_type": "movie",
+            "release_date": "2014-05-27"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Practical Magic",
+          "tmdb": {
+            "id": 6435,
+            "media_type": "movie",
+            "release_date": "1998-10-16"
           }
         },
         {
           "rank": 8,
-          "title": "Normal",
+          "title": "After the Hunt",
           "tmdb": {
-            "id": 1242332,
+            "id": 1265063,
             "media_type": "movie",
-            "release_date": "2026-04-16"
+            "release_date": "2025-10-09"
           }
         },
         {
           "rank": 9,
-          "title": "Tuner",
+          "title": "Dragonkeeper",
           "tmdb": {
-            "id": 1340206,
+            "id": 588648,
             "media_type": "movie",
-            "release_date": "2026-05-21"
+            "release_date": "2024-04-11"
           }
         },
         {
           "rank": 10,
-          "title": "The Family McMullen",
+          "title": "13 Hours: The Secret Soldiers of Benghazi",
           "tmdb": {
-            "id": 1548017,
+            "id": 300671,
             "media_type": "movie",
-            "release_date": "2025-10-15"
+            "release_date": "2016-01-14"
           }
         }
       ]
     },
     {
       "catalog_id": "hbo-max.series",
-      "heading": "TOP TV Shows on HBO Max in Serbia on December 19, 2026",
+      "heading": "TOP TV Shows on HBO Max in Serbia on December 20, 2026",
       "category": "tv shows",
       "platform": "HBO Max",
-      "date": "December 19, 2026",
+      "date": "December 20, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -324,20 +324,20 @@
         },
         {
           "rank": 2,
-          "title": "Georgie & Mandy's First Marriage",
-          "tmdb": {
-            "id": 243875,
-            "media_type": "tv",
-            "release_date": "2024-10-17"
-          }
-        },
-        {
-          "rank": 3,
           "title": "The Gilded Age",
           "tmdb": {
             "id": 81723,
             "media_type": "tv",
             "release_date": "2022-01-24"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Georgie & Mandy's First Marriage",
+          "tmdb": {
+            "id": 243875,
+            "media_type": "tv",
+            "release_date": "2024-10-17"
           }
         },
         {
@@ -360,20 +360,20 @@
         },
         {
           "rank": 6,
-          "title": "Harry Potter: Wizards of Baking",
-          "tmdb": {
-            "id": 254514,
-            "media_type": "tv",
-            "release_date": "2024-11-14"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Dune: Prophecy",
           "tmdb": {
             "id": 90228,
             "media_type": "tv",
             "release_date": "2024-11-17"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "It's Florida, Man.",
+          "tmdb": {
+            "id": 273801,
+            "media_type": "tv",
+            "release_date": "2024-10-18"
           }
         },
         {
@@ -387,30 +387,30 @@
         },
         {
           "rank": 9,
-          "title": "Toxic",
+          "title": "Harry Potter: Wizards of Baking",
           "tmdb": {
-            "id": 289196,
+            "id": 254514,
             "media_type": "tv",
-            "release_date": "2025-05-05"
+            "release_date": "2024-11-14"
           }
         },
         {
           "rank": 10,
-          "title": "YAGA",
+          "title": "90 Day Fiancé: The Other Way",
           "tmdb": {
-            "id": 314360,
+            "id": 90046,
             "media_type": "tv",
-            "release_date": "2026-10-23"
+            "release_date": "2019-06-03"
           }
         }
       ]
     },
     {
       "catalog_id": "disney.movies",
-      "heading": "TOP Movies on Disney+ in Serbia on December 19, 2026",
+      "heading": "TOP Movies on Disney+ in Serbia on December 20, 2026",
       "category": "movies",
       "platform": "Disney+",
-      "date": "December 19, 2026",
+      "date": "December 20, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -442,33 +442,6 @@
         },
         {
           "rank": 4,
-          "title": "The Fantastic 4: First Steps",
-          "tmdb": {
-            "id": 617126,
-            "media_type": "movie",
-            "release_date": "2025-07-23"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Thunderbolts*",
-          "tmdb": {
-            "id": 986056,
-            "media_type": "movie",
-            "release_date": "2025-04-30"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Frozen",
-          "tmdb": {
-            "id": 109445,
-            "media_type": "movie",
-            "release_date": "2013-11-20"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Home Alone 3",
           "tmdb": {
             "id": 9714,
@@ -477,7 +450,16 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 5,
+          "title": "Dasher",
+          "tmdb": {
+            "id": 1817736,
+            "media_type": "movie",
+            "release_date": "2026-11-27"
+          }
+        },
+        {
+          "rank": 6,
           "title": "Home Alone 4",
           "tmdb": {
             "id": 12536,
@@ -486,31 +468,49 @@
           }
         },
         {
+          "rank": 7,
+          "title": "Frozen",
+          "tmdb": {
+            "id": 109445,
+            "media_type": "movie",
+            "release_date": "2013-11-20"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "The Fantastic 4: First Steps",
+          "tmdb": {
+            "id": 617126,
+            "media_type": "movie",
+            "release_date": "2025-07-23"
+          }
+        },
+        {
           "rank": 9,
+          "title": "Thunderbolts*",
+          "tmdb": {
+            "id": 986056,
+            "media_type": "movie",
+            "release_date": "2025-04-30"
+          }
+        },
+        {
+          "rank": 10,
           "title": "Avengers: Infinity War",
           "tmdb": {
             "id": 299536,
             "media_type": "movie",
             "release_date": "2018-04-25"
           }
-        },
-        {
-          "rank": 10,
-          "title": "The Grinch",
-          "tmdb": {
-            "id": 360920,
-            "media_type": "movie",
-            "release_date": "2018-11-08"
-          }
         }
       ]
     },
     {
       "catalog_id": "disney.series",
-      "heading": "TOP TV Shows on Disney+ in Serbia on December 19, 2026",
+      "heading": "TOP TV Shows on Disney+ in Serbia on December 20, 2026",
       "category": "tv shows",
       "platform": "Disney+",
-      "date": "December 19, 2026",
+      "date": "December 20, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -524,15 +524,6 @@
         },
         {
           "rank": 2,
-          "title": "Tracker",
-          "tmdb": {
-            "id": 211288,
-            "media_type": "tv",
-            "release_date": "2024-02-11"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Percy Jackson and the Olympians",
           "tmdb": {
             "id": 103540,
@@ -541,7 +532,7 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 3,
           "title": "Loki",
           "tmdb": {
             "id": 84958,
@@ -550,16 +541,16 @@
           }
         },
         {
-          "rank": 5,
-          "title": "VisionQuest",
+          "rank": 4,
+          "title": "Tracker",
           "tmdb": {
-            "id": 213375,
+            "id": 211288,
             "media_type": "tv",
-            "release_date": "2026-10-13"
+            "release_date": "2024-02-11"
           }
         },
         {
-          "rank": 6,
+          "rank": 5,
           "title": "Bluey Compilations",
           "tmdb": {
             "id": 328337,
@@ -568,12 +559,21 @@
           }
         },
         {
-          "rank": 7,
-          "title": "The Kardashians",
+          "rank": 6,
+          "title": "VisionQuest",
           "tmdb": {
-            "id": 154521,
+            "id": 213375,
             "media_type": "tv",
-            "release_date": "2022-04-14"
+            "release_date": "2026-10-13"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Grey's Anatomy",
+          "tmdb": {
+            "id": 1416,
+            "media_type": "tv",
+            "release_date": "2005-03-27"
           }
         },
         {
@@ -587,30 +587,30 @@
         },
         {
           "rank": 9,
-          "title": "Grey's Anatomy",
-          "tmdb": {
-            "id": 1416,
-            "media_type": "tv",
-            "release_date": "2005-03-27"
-          }
-        },
-        {
-          "rank": 10,
           "title": "The Remarried Empress",
           "tmdb": {
             "id": 279246,
             "media_type": "tv",
             "release_date": "2026-11-03"
           }
+        },
+        {
+          "rank": 10,
+          "title": "Tokyo Revengers",
+          "tmdb": {
+            "id": 105009,
+            "media_type": "tv",
+            "release_date": "2021-04-11"
+          }
         }
       ]
     },
     {
       "catalog_id": "skyshowtime.movies",
-      "heading": "TOP Movies on SkyShowtime in Serbia on December 19, 2026",
+      "heading": "TOP Movies on SkyShowtime in Serbia on December 20, 2026",
       "category": "movies",
       "platform": "SkyShowtime",
-      "date": "December 19, 2026",
+      "date": "December 20, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -624,15 +624,6 @@
         },
         {
           "rank": 2,
-          "title": "You, Me & Tuscany",
-          "tmdb": {
-            "id": 1455079,
-            "media_type": "movie",
-            "release_date": "2026-04-09"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Michael",
           "tmdb": {
             "id": 936075,
@@ -641,34 +632,16 @@
           }
         },
         {
+          "rank": 3,
+          "title": "You, Me & Tuscany",
+          "tmdb": {
+            "id": 1455079,
+            "media_type": "movie",
+            "release_date": "2026-04-09"
+          }
+        },
+        {
           "rank": 4,
-          "title": "Despicable Me",
-          "tmdb": {
-            "id": 20352,
-            "media_type": "movie",
-            "release_date": "2010-07-08"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Significant Other",
-          "tmdb": {
-            "id": 901385,
-            "media_type": "movie",
-            "release_date": "2022-10-06"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Despicable Me 3",
-          "tmdb": {
-            "id": 324852,
-            "media_type": "movie",
-            "release_date": "2017-06-15"
-          }
-        },
-        {
-          "rank": 7,
           "title": "The Infernal Machine",
           "tmdb": {
             "id": 916605,
@@ -677,7 +650,16 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 5,
+          "title": "Despicable Me",
+          "tmdb": {
+            "id": 20352,
+            "media_type": "movie",
+            "release_date": "2010-07-08"
+          }
+        },
+        {
+          "rank": 6,
           "title": "No Country for Old Men",
           "tmdb": {
             "id": 6977,
@@ -686,7 +668,7 @@
           }
         },
         {
-          "rank": 9,
+          "rank": 7,
           "title": "Savage House",
           "tmdb": {
             "id": 1245859,
@@ -695,53 +677,44 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Passenger",
+          "rank": 8,
+          "title": "Despicable Me 3",
           "tmdb": {
-            "id": 1368314,
+            "id": 324852,
             "media_type": "movie",
-            "release_date": "2026-05-20"
+            "release_date": "2017-06-15"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Significant Other",
+          "tmdb": {
+            "id": 901385,
+            "media_type": "movie",
+            "release_date": "2022-10-06"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "The Super Mario Galaxy Movie",
+          "tmdb": {
+            "id": 1226863,
+            "media_type": "movie",
+            "release_date": "2026-04-01"
           }
         }
       ]
     },
     {
       "catalog_id": "skyshowtime.series",
-      "heading": "TOP TV Shows on SkyShowtime in Serbia on December 19, 2026",
+      "heading": "TOP TV Shows on SkyShowtime in Serbia on December 20, 2026",
       "category": "tv shows",
       "platform": "SkyShowtime",
-      "date": "December 19, 2026",
+      "date": "December 20, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Tulsa King",
-          "tmdb": {
-            "id": 153312,
-            "media_type": "tv",
-            "release_date": "2022-11-13"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Sweetpea",
-          "tmdb": {
-            "id": 218347,
-            "media_type": "tv",
-            "release_date": "2024-10-10"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Yellowjackets",
-          "tmdb": {
-            "id": 117488,
-            "media_type": "tv",
-            "release_date": "2021-11-14"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Dexter: Resurrection",
           "tmdb": {
             "id": 259909,
@@ -750,12 +723,39 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 2,
+          "title": "Tulsa King",
+          "tmdb": {
+            "id": 153312,
+            "media_type": "tv",
+            "release_date": "2022-11-13"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Sweetpea",
+          "tmdb": {
+            "id": 218347,
+            "media_type": "tv",
+            "release_date": "2024-10-10"
+          }
+        },
+        {
+          "rank": 4,
           "title": "MobLand",
           "tmdb": {
             "id": 247718,
             "media_type": "tv",
             "release_date": "2025-03-30"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Yellowjackets",
+          "tmdb": {
+            "id": 117488,
+            "media_type": "tv",
+            "release_date": "2021-11-14"
           }
         },
         {
@@ -769,15 +769,6 @@
         },
         {
           "rank": 7,
-          "title": "Miami Vice",
-          "tmdb": {
-            "id": 1908,
-            "media_type": "tv",
-            "release_date": "1984-09-16"
-          }
-        },
-        {
-          "rank": 8,
           "title": "The Paper",
           "tmdb": {
             "id": 253941,
@@ -786,21 +777,30 @@
           }
         },
         {
+          "rank": 8,
+          "title": "Miami Vice",
+          "tmdb": {
+            "id": 1908,
+            "media_type": "tv",
+            "release_date": "1984-09-16"
+          }
+        },
+        {
           "rank": 9,
+          "title": "Couples Therapy",
+          "tmdb": {
+            "id": 91820,
+            "media_type": "tv",
+            "release_date": "2019-09-06"
+          }
+        },
+        {
+          "rank": 10,
           "title": "Star Trek: Short Treks",
           "tmdb": {
             "id": 82491,
             "media_type": "tv",
             "release_date": "2018-10-03"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "The Five Star Weekend",
-          "tmdb": {
-            "id": 283151,
-            "media_type": "tv",
-            "release_date": "2026-07-09"
           }
         }
       ]
