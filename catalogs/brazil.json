@@ -1,16 +1,16 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/brazil/",
-  "page_title": "TOP 10 on Streaming in Brazil on December 20, 2026",
+  "page_title": "TOP 10 on Streaming in Brazil on December 21, 2026",
   "region": "brazil",
-  "date": "December 20, 2026",
-  "scraped_at_utc": "2026-12-20T19:31:08.416362+00:00",
+  "date": "December 21, 2026",
+  "scraped_at_utc": "2026-12-21T22:45:34.692688+00:00",
   "charts": [
     {
       "catalog_id": "netflix.movies",
-      "heading": "TOP Movies on Netflix in Brazil on December 20, 2026",
+      "heading": "TOP Movies on Netflix in Brazil on December 21, 2026",
       "category": "movies",
       "platform": "Netflix",
-      "date": "December 20, 2026",
+      "date": "December 21, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -33,6 +33,15 @@
         },
         {
           "rank": 3,
+          "title": "Another Disaster Holiday",
+          "tmdb": {
+            "id": 1780021,
+            "media_type": "movie",
+            "release_date": "2026-12-11"
+          }
+        },
+        {
+          "rank": 4,
           "title": "Bad Day",
           "tmdb": {
             "id": 1515392,
@@ -41,21 +50,12 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 5,
           "title": "The Chosen: The Three Kings",
           "tmdb": {
             "id": 1822888,
             "media_type": "movie",
             "release_date": "2026-12-14"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Another Disaster Holiday",
-          "tmdb": {
-            "id": 1780021,
-            "media_type": "movie",
-            "release_date": "2026-12-11"
           }
         },
         {
@@ -96,21 +96,21 @@
         },
         {
           "rank": 10,
-          "title": "KungFu (International Cut)",
+          "title": "Permafrost",
           "tmdb": {
-            "id": 1272405,
+            "id": 1625106,
             "media_type": "movie",
-            "release_date": "2026-02-06"
+            "release_date": "2026-12-10"
           }
         }
       ]
     },
     {
       "catalog_id": "netflix.series",
-      "heading": "TOP TV Shows on Netflix in Brazil on December 20, 2026",
+      "heading": "TOP TV Shows on Netflix in Brazil on December 21, 2026",
       "category": "tv shows",
       "platform": "Netflix",
-      "date": "December 20, 2026",
+      "date": "December 21, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -151,15 +151,6 @@
         },
         {
           "rank": 5,
-          "title": "The Chosen",
-          "tmdb": {
-            "id": 85077,
-            "media_type": "tv",
-            "release_date": "2019-04-21"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Trinity",
           "tmdb": {
             "id": 294607,
@@ -168,7 +159,25 @@
           }
         },
         {
+          "rank": 6,
+          "title": "The Chosen",
+          "tmdb": {
+            "id": 85077,
+            "media_type": "tv",
+            "release_date": "2019-04-21"
+          }
+        },
+        {
           "rank": 7,
+          "title": "The Cage",
+          "tmdb": {
+            "id": 230003,
+            "media_type": "tv",
+            "release_date": "2024-11-08"
+          }
+        },
+        {
+          "rank": 8,
           "title": "Pride and Prejudice",
           "tmdb": {
             "id": 288672,
@@ -177,21 +186,12 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 9,
           "title": "Istanbullu Gelin",
           "tmdb": {
             "id": 70798,
             "media_type": "tv",
             "release_date": "2017-03-03"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Sunshine Girls",
-          "tmdb": {
-            "id": 331822,
-            "media_type": "tv",
-            "release_date": "2026-12-15"
           }
         },
         {
@@ -207,10 +207,10 @@
     },
     {
       "catalog_id": "netflix.kids-movies",
-      "heading": "TOP Kids Movies on Netflix in Brazil on December 20, 2026",
+      "heading": "TOP Kids Movies on Netflix in Brazil on December 21, 2026",
       "category": "kids movies",
       "platform": "Netflix",
-      "date": "December 20, 2026",
+      "date": "December 21, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -260,15 +260,6 @@
         },
         {
           "rank": 6,
-          "title": "Surf's Up",
-          "tmdb": {
-            "id": 9408,
-            "media_type": "movie",
-            "release_date": "2007-06-08"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Steps",
           "tmdb": {
             "id": 1595124,
@@ -277,16 +268,7 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Ferdinand",
-          "tmdb": {
-            "id": 364689,
-            "media_type": "movie",
-            "release_date": "2017-12-09"
-          }
-        },
-        {
-          "rank": 9,
+          "rank": 7,
           "title": "How the Grinch Stole Christmas",
           "tmdb": {
             "id": 8871,
@@ -295,22 +277,40 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Sonic the Hedgehog",
+          "rank": 8,
+          "title": "Surf's Up",
           "tmdb": {
-            "id": 454626,
+            "id": 9408,
             "media_type": "movie",
-            "release_date": "2020-02-12"
+            "release_date": "2007-06-08"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Ferdinand",
+          "tmdb": {
+            "id": 364689,
+            "media_type": "movie",
+            "release_date": "2017-12-09"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Spies in Disguise",
+          "tmdb": {
+            "id": 431693,
+            "media_type": "movie",
+            "release_date": "2019-12-04"
           }
         }
       ]
     },
     {
       "catalog_id": "netflix.kids-tv-shows",
-      "heading": "TOP Kids TV Shows on Netflix in Brazil on December 20, 2026",
+      "heading": "TOP Kids TV Shows on Netflix in Brazil on December 21, 2026",
       "category": "kids tv shows",
       "platform": "Netflix",
-      "date": "December 20, 2026",
+      "date": "December 21, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -333,20 +333,20 @@
         },
         {
           "rank": 3,
-          "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
-          "tmdb": {
-            "id": 336605,
-            "media_type": "tv",
-            "release_date": "2026-12-09"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Bento e Totó",
           "tmdb": {
             "id": 125791,
             "media_type": "tv",
             "release_date": "2018-01-01"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+          "tmdb": {
+            "id": 336605,
+            "media_type": "tv",
+            "release_date": "2026-12-09"
           }
         },
         {
@@ -369,15 +369,24 @@
         },
         {
           "rank": 7,
-          "title": "Patrulha Salvadora",
+          "title": "The Boss Baby: Christmas Bonus",
           "tmdb": {
-            "id": 95509,
-            "media_type": "tv",
-            "release_date": "2014-01-11"
+            "id": 1045944,
+            "media_type": "movie",
+            "release_date": "2022-12-06"
           }
         },
         {
           "rank": 8,
+          "title": "Hot Wheels Let's Race: Attack of the T-Rex",
+          "tmdb": {
+            "id": 1802674,
+            "media_type": "movie",
+            "release_date": "2026-10-20"
+          }
+        },
+        {
+          "rank": 9,
           "title": "Peppa Pig",
           "tmdb": {
             "id": 12225,
@@ -386,31 +395,22 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Doozie's Doghouse",
-          "tmdb": {
-            "id": 336478,
-            "media_type": "tv",
-            "release_date": "2026-11-09"
-          }
-        },
-        {
           "rank": 10,
-          "title": "Salish's 12 Games of Christmas",
+          "title": "Sheriff Labrador",
           "tmdb": {
-            "id": 341600,
+            "id": 219799,
             "media_type": "tv",
-            "release_date": "2026-11-28"
+            "release_date": "2022-10-20"
           }
         }
       ]
     },
     {
       "catalog_id": "hbo-max.movies",
-      "heading": "TOP Movies on HBO Max in Brazil on December 20, 2026",
+      "heading": "TOP Movies on HBO Max in Brazil on December 21, 2026",
       "category": "movies",
       "platform": "HBO Max",
-      "date": "December 20, 2026",
+      "date": "December 21, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -507,10 +507,10 @@
     },
     {
       "catalog_id": "hbo-max.series",
-      "heading": "TOP TV Shows on HBO Max in Brazil on December 20, 2026",
+      "heading": "TOP TV Shows on HBO Max in Brazil on December 21, 2026",
       "category": "tv shows",
       "platform": "HBO Max",
-      "date": "December 20, 2026",
+      "date": "December 21, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -533,20 +533,20 @@
         },
         {
           "rank": 3,
-          "title": "Georgie & Mandy's First Marriage",
-          "tmdb": {
-            "id": 243875,
-            "media_type": "tv",
-            "release_date": "2024-10-17"
-          }
-        },
-        {
-          "rank": 4,
           "title": "City of God: The Fight Rages On",
           "tmdb": {
             "id": 223397,
             "media_type": "tv",
             "release_date": "2024-08-25"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Georgie & Mandy's First Marriage",
+          "tmdb": {
+            "id": 243875,
+            "media_type": "tv",
+            "release_date": "2024-10-17"
           }
         },
         {
@@ -569,20 +569,20 @@
         },
         {
           "rank": 7,
-          "title": "Dragon Ball Super: Beerus",
-          "tmdb": {
-            "id": 312359,
-            "media_type": "tv",
-            "release_date": "2026-10-11"
-          }
-        },
-        {
-          "rank": 8,
           "title": "The Wonderfully Weird World of Gumball",
           "tmdb": {
             "id": 291904,
             "media_type": "tv",
             "release_date": "2025-10-06"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Dragon Ball Super: Beerus",
+          "tmdb": {
+            "id": 312359,
+            "media_type": "tv",
+            "release_date": "2026-10-11"
           }
         },
         {
@@ -607,10 +607,10 @@
     },
     {
       "catalog_id": "disney.movies",
-      "heading": "TOP Movies on Disney+ in Brazil on December 20, 2026",
+      "heading": "TOP Movies on Disney+ in Brazil on December 21, 2026",
       "category": "movies",
       "platform": "Disney+",
-      "date": "December 20, 2026",
+      "date": "December 21, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -633,11 +633,11 @@
         },
         {
           "rank": 3,
-          "title": "Thunderbolts*",
+          "title": "Home Alone",
           "tmdb": {
-            "id": 986056,
+            "id": 771,
             "media_type": "movie",
-            "release_date": "2025-04-30"
+            "release_date": "1990-11-16"
           }
         },
         {
@@ -651,11 +651,11 @@
         },
         {
           "rank": 5,
-          "title": "Home Alone",
+          "title": "Thunderbolts*",
           "tmdb": {
-            "id": 771,
+            "id": 986056,
             "media_type": "movie",
-            "release_date": "1990-11-16"
+            "release_date": "2025-04-30"
           }
         },
         {
@@ -707,23 +707,14 @@
     },
     {
       "catalog_id": "disney.series",
-      "heading": "TOP TV Shows on Disney+ in Brazil on December 20, 2026",
+      "heading": "TOP TV Shows on Disney+ in Brazil on December 21, 2026",
       "category": "tv shows",
       "platform": "Disney+",
-      "date": "December 20, 2026",
+      "date": "December 21, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Tokyo Revengers",
-          "tmdb": {
-            "id": 105009,
-            "media_type": "tv",
-            "release_date": "2021-04-11"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Percy Jackson and the Olympians",
           "tmdb": {
             "id": 103540,
@@ -732,12 +723,21 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 2,
           "title": "Loki",
           "tmdb": {
             "id": 84958,
             "media_type": "tv",
             "release_date": "2021-06-09"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Tokyo Revengers",
+          "tmdb": {
+            "id": 105009,
+            "media_type": "tv",
+            "release_date": "2021-04-11"
           }
         },
         {
@@ -760,20 +760,20 @@
         },
         {
           "rank": 6,
-          "title": "Only Murders in the Building",
-          "tmdb": {
-            "id": 107113,
-            "media_type": "tv",
-            "release_date": "2021-08-31"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Bluey Compilations",
           "tmdb": {
             "id": 328337,
             "media_type": "tv",
             "release_date": "2026-07-02"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Only Murders in the Building",
+          "tmdb": {
+            "id": 107113,
+            "media_type": "tv",
+            "release_date": "2021-08-31"
           }
         },
         {
@@ -807,10 +807,10 @@
     },
     {
       "catalog_id": "amazon-prime.overall",
-      "heading": "TOP Overall on Amazon Prime in Brazil on December 20, 2026",
+      "heading": "TOP Overall on Amazon Prime in Brazil on December 21, 2026",
       "category": "overall",
       "platform": "Amazon Prime",
-      "date": "December 20, 2026",
+      "date": "December 21, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -824,11 +824,11 @@
         },
         {
           "rank": 2,
-          "title": "Maxton Hall - The World Between Us",
+          "title": "The Man with the Bag",
           "tmdb": {
-            "id": 250670,
-            "media_type": "tv",
-            "release_date": "2024-05-09"
+            "id": 1137888,
+            "media_type": "movie",
+            "release_date": "2026-12-02"
           }
         },
         {
@@ -842,29 +842,29 @@
         },
         {
           "rank": 4,
-          "title": "The Man with the Bag",
+          "title": "Maxton Hall - The World Between Us",
           "tmdb": {
-            "id": 1137888,
-            "media_type": "movie",
-            "release_date": "2026-12-02"
+            "id": 250670,
+            "media_type": "tv",
+            "release_date": "2024-05-09"
           }
         },
         {
           "rank": 5,
-          "title": "Clashing Through the Snow",
-          "tmdb": {
-            "id": 1611767,
-            "media_type": "movie",
-            "release_date": "2026-11-11"
-          }
-        },
-        {
-          "rank": 6,
           "title": "The Invite",
           "tmdb": {
             "id": 950028,
             "media_type": "movie",
             "release_date": "2026-06-25"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Clashing Through the Snow",
+          "tmdb": {
+            "id": 1611767,
+            "media_type": "movie",
+            "release_date": "2026-11-11"
           }
         },
         {
@@ -878,11 +878,11 @@
         },
         {
           "rank": 8,
-          "title": "Beast Games",
+          "title": "Red One",
           "tmdb": {
-            "id": 249522,
-            "media_type": "tv",
-            "release_date": "2024-12-19"
+            "id": 845781,
+            "media_type": "movie",
+            "release_date": "2024-10-31"
           }
         },
         {
@@ -896,21 +896,21 @@
         },
         {
           "rank": 10,
-          "title": "Nine to Six",
+          "title": "Beast Games",
           "tmdb": {
-            "id": 310209,
+            "id": 249522,
             "media_type": "tv",
-            "release_date": "2026-11-25"
+            "release_date": "2024-12-19"
           }
         }
       ]
     },
     {
       "catalog_id": "amazon-prime.movies",
-      "heading": "TOP Movies on Amazon Prime in Brazil on December 20, 2026",
+      "heading": "TOP Movies on Amazon Prime in Brazil on December 21, 2026",
       "category": "movies",
       "platform": "Amazon Prime",
-      "date": "December 20, 2026",
+      "date": "December 21, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -924,15 +924,6 @@
         },
         {
           "rank": 2,
-          "title": "Disclosure Day",
-          "tmdb": {
-            "id": 1275779,
-            "media_type": "movie",
-            "release_date": "2026-06-10"
-          }
-        },
-        {
-          "rank": 3,
           "title": "The Man with the Bag",
           "tmdb": {
             "id": 1137888,
@@ -941,21 +932,30 @@
           }
         },
         {
-          "rank": 4,
-          "title": "Clashing Through the Snow",
+          "rank": 3,
+          "title": "Disclosure Day",
           "tmdb": {
-            "id": 1611767,
+            "id": 1275779,
             "media_type": "movie",
-            "release_date": "2026-11-11"
+            "release_date": "2026-06-10"
           }
         },
         {
-          "rank": 5,
+          "rank": 4,
           "title": "The Invite",
           "tmdb": {
             "id": 950028,
             "media_type": "movie",
             "release_date": "2026-06-25"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Clashing Through the Snow",
+          "tmdb": {
+            "id": 1611767,
+            "media_type": "movie",
+            "release_date": "2026-11-11"
           }
         },
         {
@@ -969,15 +969,6 @@
         },
         {
           "rank": 7,
-          "title": "You, Me & Tuscany",
-          "tmdb": {
-            "id": 1455079,
-            "media_type": "movie",
-            "release_date": "2026-04-09"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Alarum",
           "tmdb": {
             "id": 1249289,
@@ -986,12 +977,21 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Kalakal",
+          "rank": 8,
+          "title": "You, Me & Tuscany",
           "tmdb": {
-            "id": 1476292,
+            "id": 1455079,
             "media_type": "movie",
-            "release_date": "2025-06-13"
+            "release_date": "2026-04-09"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "The Magic Faraway Tree",
+          "tmdb": {
+            "id": 1140521,
+            "media_type": "movie",
+            "release_date": "2026-03-26"
           }
         },
         {
@@ -1007,10 +1007,10 @@
     },
     {
       "catalog_id": "amazon-prime.series",
-      "heading": "TOP TV Shows on Amazon Prime in Brazil on December 20, 2026",
+      "heading": "TOP TV Shows on Amazon Prime in Brazil on December 21, 2026",
       "category": "tv shows",
       "platform": "Amazon Prime",
-      "date": "December 20, 2026",
+      "date": "December 21, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1033,15 +1033,6 @@
         },
         {
           "rank": 3,
-          "title": "Beast Games",
-          "tmdb": {
-            "id": 249522,
-            "media_type": "tv",
-            "release_date": "2024-12-19"
-          }
-        },
-        {
-          "rank": 4,
           "title": "The Chosen",
           "tmdb": {
             "id": 85077,
@@ -1050,16 +1041,16 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Nine to Six",
+          "rank": 4,
+          "title": "Beast Games",
           "tmdb": {
-            "id": 310209,
+            "id": 249522,
             "media_type": "tv",
-            "release_date": "2026-11-25"
+            "release_date": "2024-12-19"
           }
         },
         {
-          "rank": 6,
+          "rank": 5,
           "title": "Blade Runner 2099",
           "tmdb": {
             "id": 171802,
@@ -1068,7 +1059,25 @@
           }
         },
         {
+          "rank": 6,
+          "title": "Nine to Six",
+          "tmdb": {
+            "id": 310209,
+            "media_type": "tv",
+            "release_date": "2026-11-25"
+          }
+        },
+        {
           "rank": 7,
+          "title": "Countdown",
+          "tmdb": {
+            "id": 3863,
+            "media_type": "tv",
+            "release_date": "1982-11-02"
+          }
+        },
+        {
+          "rank": 8,
           "title": "Off Campus",
           "tmdb": {
             "id": 273240,
@@ -1077,7 +1086,7 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 9,
           "title": "Campus Drivers",
           "tmdb": {
             "id": 303044,
@@ -1086,31 +1095,22 @@
           }
         },
         {
-          "rank": 9,
-          "title": "The Walking Dead: Dead City",
-          "tmdb": {
-            "id": 194583,
-            "media_type": "tv",
-            "release_date": "2023-06-18"
-          }
-        },
-        {
           "rank": 10,
-          "title": "Reacher",
+          "title": "Sacred Jewel",
           "tmdb": {
-            "id": 108978,
+            "id": 258862,
             "media_type": "tv",
-            "release_date": "2022-02-03"
+            "release_date": "2026-12-05"
           }
         }
       ]
     },
     {
       "catalog_id": "paramount.movies",
-      "heading": "TOP Movies on Paramount+ in Brazil on December 20, 2026",
+      "heading": "TOP Movies on Paramount+ in Brazil on December 21, 2026",
       "category": "movies",
       "platform": "Paramount+",
-      "date": "December 20, 2026",
+      "date": "December 21, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1133,6 +1133,15 @@
         },
         {
           "rank": 3,
+          "title": "Thieves Highway",
+          "tmdb": {
+            "id": 1293162,
+            "media_type": "movie",
+            "release_date": "2025-11-07"
+          }
+        },
+        {
+          "rank": 4,
           "title": "Oscar Shaw",
           "tmdb": {
             "id": 1601243,
@@ -1141,21 +1150,12 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 5,
           "title": "Scary Movie",
           "tmdb": {
             "id": 1273221,
             "media_type": "movie",
             "release_date": "2026-06-03"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Thieves Highway",
-          "tmdb": {
-            "id": 1293162,
-            "media_type": "movie",
-            "release_date": "2025-11-07"
           }
         },
         {
@@ -1187,30 +1187,30 @@
         },
         {
           "rank": 9,
-          "title": "The Courier",
-          "tmdb": {
-            "id": 522241,
-            "media_type": "movie",
-            "release_date": "2020-01-24"
-          }
-        },
-        {
-          "rank": 10,
           "title": "The Bayou",
           "tmdb": {
             "id": 1407861,
             "media_type": "movie",
             "release_date": "2025-01-31"
           }
+        },
+        {
+          "rank": 10,
+          "title": "The Courier",
+          "tmdb": {
+            "id": 522241,
+            "media_type": "movie",
+            "release_date": "2020-01-24"
+          }
         }
       ]
     },
     {
       "catalog_id": "paramount.series",
-      "heading": "TOP TV Shows on Paramount+ in Brazil on December 20, 2026",
+      "heading": "TOP TV Shows on Paramount+ in Brazil on December 21, 2026",
       "category": "tv shows",
       "platform": "Paramount+",
-      "date": "December 20, 2026",
+      "date": "December 21, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1224,24 +1224,6 @@
         },
         {
           "rank": 2,
-          "title": "Dexter: Resurrection",
-          "tmdb": {
-            "id": 259909,
-            "media_type": "tv",
-            "release_date": "2025-07-13"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Frisco King",
-          "tmdb": {
-            "id": 296244,
-            "media_type": "tv",
-            "release_date": "2026-12-18"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Dexter",
           "tmdb": {
             "id": 1405,
@@ -1250,21 +1232,39 @@
           }
         },
         {
-          "rank": 5,
-          "title": "MobLand",
+          "rank": 3,
+          "title": "Dexter: Resurrection",
           "tmdb": {
-            "id": 247718,
+            "id": 259909,
             "media_type": "tv",
-            "release_date": "2025-03-30"
+            "release_date": "2025-07-13"
           }
         },
         {
-          "rank": 6,
+          "rank": 4,
           "title": "South Park",
           "tmdb": {
             "id": 2190,
             "media_type": "tv",
             "release_date": "1997-08-13"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Frisco King",
+          "tmdb": {
+            "id": 296244,
+            "media_type": "tv",
+            "release_date": "2026-12-18"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "MobLand",
+          "tmdb": {
+            "id": 247718,
+            "media_type": "tv",
+            "release_date": "2025-03-30"
           }
         },
         {
@@ -1278,20 +1278,20 @@
         },
         {
           "rank": 8,
+          "title": "SpongeBob SquarePants",
+          "tmdb": {
+            "id": 387,
+            "media_type": "tv",
+            "release_date": "1999-05-01"
+          }
+        },
+        {
+          "rank": 9,
           "title": "Sheriff Country",
           "tmdb": {
             "id": 253391,
             "media_type": "tv",
             "release_date": "2025-10-17"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Marshals",
-          "tmdb": {
-            "id": 290856,
-            "media_type": "tv",
-            "release_date": "2026-03-01"
           }
         },
         {
@@ -1307,10 +1307,10 @@
     },
     {
       "catalog_id": "apple-tv.movies",
-      "heading": "TOP Movies on Apple TV in Brazil on December 20, 2026",
+      "heading": "TOP Movies on Apple TV in Brazil on December 21, 2026",
       "category": "movies",
       "platform": "Apple TV",
-      "date": "December 20, 2026",
+      "date": "December 21, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1342,11 +1342,11 @@
         },
         {
           "rank": 4,
-          "title": "F1",
+          "title": "Fountain of Youth",
           "tmdb": {
-            "id": 911430,
+            "id": 1098006,
             "media_type": "movie",
-            "release_date": "2025-06-25"
+            "release_date": "2025-05-19"
           }
         },
         {
@@ -1360,20 +1360,20 @@
         },
         {
           "rank": 6,
-          "title": "Fountain of Youth",
-          "tmdb": {
-            "id": 1098006,
-            "media_type": "movie",
-            "release_date": "2025-05-19"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Mayday",
           "tmdb": {
             "id": 1137844,
             "media_type": "movie",
             "release_date": "2026-09-03"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "F1",
+          "tmdb": {
+            "id": 911430,
+            "media_type": "movie",
+            "release_date": "2025-06-25"
           }
         },
         {
@@ -1407,10 +1407,10 @@
     },
     {
       "catalog_id": "apple-tv.series",
-      "heading": "TOP TV Shows on Apple TV in Brazil on December 20, 2026",
+      "heading": "TOP TV Shows on Apple TV in Brazil on December 21, 2026",
       "category": "tv shows",
       "platform": "Apple TV",
-      "date": "December 20, 2026",
+      "date": "December 21, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1442,20 +1442,20 @@
         },
         {
           "rank": 4,
-          "title": "Timberlake",
-          "tmdb": {
-            "id": 343253,
-            "media_type": "tv",
-            "release_date": "2026-12-10"
-          }
-        },
-        {
-          "rank": 5,
           "title": "Silo",
           "tmdb": {
             "id": 125988,
             "media_type": "tv",
             "release_date": "2023-05-04"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Timberlake",
+          "tmdb": {
+            "id": 343253,
+            "media_type": "tv",
+            "release_date": "2026-12-10"
           }
         },
         {
@@ -1469,11 +1469,11 @@
         },
         {
           "rank": 7,
-          "title": "Bad Monkey",
+          "title": "Dark Matter",
           "tmdb": {
-            "id": 130853,
+            "id": 196322,
             "media_type": "tv",
-            "release_date": "2024-08-13"
+            "release_date": "2024-05-07"
           }
         },
         {
@@ -1487,11 +1487,11 @@
         },
         {
           "rank": 9,
-          "title": "Dark Matter",
+          "title": "Bad Monkey",
           "tmdb": {
-            "id": 196322,
+            "id": 130853,
             "media_type": "tv",
-            "release_date": "2024-05-07"
+            "release_date": "2024-08-13"
           }
         },
         {
@@ -1507,23 +1507,14 @@
     },
     {
       "catalog_id": "amazon.movies",
-      "heading": "TOP Movies on Amazon in Brazil on December 20, 2026",
+      "heading": "TOP Movies on Amazon in Brazil on December 21, 2026",
       "category": "movies",
       "platform": "Amazon",
-      "date": "December 20, 2026",
+      "date": "December 21, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Verity",
-          "tmdb": {
-            "id": 1283515,
-            "media_type": "movie",
-            "release_date": "2026-09-30"
-          }
-        },
-        {
-          "rank": 2,
           "title": "The Odyssey",
           "tmdb": {
             "id": 1368337,
@@ -1532,7 +1523,25 @@
           }
         },
         {
+          "rank": 2,
+          "title": "Verity",
+          "tmdb": {
+            "id": 1283515,
+            "media_type": "movie",
+            "release_date": "2026-09-30"
+          }
+        },
+        {
           "rank": 3,
+          "title": "Street Fighter",
+          "tmdb": {
+            "id": 1153576,
+            "media_type": "movie",
+            "release_date": "2026-10-13"
+          }
+        },
+        {
+          "rank": 4,
           "title": "Heart of the Beast",
           "tmdb": {
             "id": 1263337,
@@ -1541,21 +1550,12 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 5,
           "title": "The Hunger Games",
           "tmdb": {
             "id": 70160,
             "media_type": "movie",
             "release_date": "2012-03-12"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Street Fighter",
-          "tmdb": {
-            "id": 1153576,
-            "media_type": "movie",
-            "release_date": "2026-10-13"
           }
         },
         {
@@ -1569,11 +1569,11 @@
         },
         {
           "rank": 7,
-          "title": "Coyote vs. Acme",
+          "title": "Daniel and the Fiery Furnace",
           "tmdb": {
-            "id": 1204680,
+            "id": 1706702,
             "media_type": "movie",
-            "release_date": "2026-08-20"
+            "release_date": "2026-09-18"
           }
         },
         {
@@ -1587,30 +1587,30 @@
         },
         {
           "rank": 9,
-          "title": "Daniel and the Fiery Furnace",
+          "title": "Hope",
           "tmdb": {
-            "id": 1706702,
+            "id": 1058424,
             "media_type": "movie",
-            "release_date": "2026-09-18"
+            "release_date": "2026-07-15"
           }
         },
         {
           "rank": 10,
-          "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
+          "title": "Sexo e Destino",
           "tmdb": {
-            "id": 695721,
+            "id": 1618864,
             "media_type": "movie",
-            "release_date": "2023-11-15"
+            "release_date": "2026-05-21"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv-store.movies",
-      "heading": "TOP Movies on Apple TV Store in Brazil on December 20, 2026",
+      "heading": "TOP Movies on Apple TV Store in Brazil on December 21, 2026",
       "category": "movies",
       "platform": "Apple TV Store",
-      "date": "December 20, 2026",
+      "date": "December 21, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1624,29 +1624,29 @@
         },
         {
           "rank": 2,
-          "title": "Fast & Furious",
+          "title": "Indiana Jones and the Kingdom of the Crystal Skull",
           "tmdb": {
-            "id": 13804,
+            "id": 217,
             "media_type": "movie",
-            "release_date": "2009-04-02"
+            "release_date": "2008-05-21"
           }
         },
         {
           "rank": 3,
-          "title": "Dune",
-          "tmdb": {
-            "id": 438631,
-            "media_type": "movie",
-            "release_date": "2021-09-15"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Heart of the Beast",
           "tmdb": {
             "id": 1263337,
             "media_type": "movie",
             "release_date": "2026-09-23"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Dune",
+          "tmdb": {
+            "id": 438631,
+            "media_type": "movie",
+            "release_date": "2021-09-15"
           }
         },
         {
@@ -1687,30 +1687,30 @@
         },
         {
           "rank": 9,
-          "title": "The Housemaid",
-          "tmdb": {
-            "id": 1368166,
-            "media_type": "movie",
-            "release_date": "2025-12-18"
-          }
-        },
-        {
-          "rank": 10,
           "title": "Street Fighter",
           "tmdb": {
             "id": 1153576,
             "media_type": "movie",
             "release_date": "2026-10-13"
           }
+        },
+        {
+          "rank": 10,
+          "title": "Spider-Man: Brand New Day",
+          "tmdb": {
+            "id": 969681,
+            "media_type": "movie",
+            "release_date": "2026-07-29"
+          }
         }
       ]
     },
     {
       "catalog_id": "google.movies",
-      "heading": "TOP Movies on Google in Brazil on December 20, 2026",
+      "heading": "TOP Movies on Google in Brazil on December 21, 2026",
       "category": "movies",
       "platform": "Google",
-      "date": "December 20, 2026",
+      "date": "December 21, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1751,20 +1751,20 @@
         },
         {
           "rank": 5,
-          "title": "Resident Evil",
-          "tmdb": {
-            "id": 1423191,
-            "media_type": "movie",
-            "release_date": "2026-09-16"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Dune",
           "tmdb": {
             "id": 438631,
             "media_type": "movie",
             "release_date": "2021-09-15"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Resident Evil",
+          "tmdb": {
+            "id": 1423191,
+            "media_type": "movie",
+            "release_date": "2026-09-16"
           }
         },
         {
@@ -1796,21 +1796,21 @@
         },
         {
           "rank": 10,
-          "title": "Pride and Prejudice",
+          "title": "Verity",
           "tmdb": {
-            "id": 43818,
+            "id": 1283515,
             "media_type": "movie",
-            "release_date": "1940-07-26"
+            "release_date": "2026-09-30"
           }
         }
       ]
     },
     {
       "catalog_id": "globoplay.movies",
-      "heading": "TOP Movies on Globoplay in Brazil on December 20, 2026",
+      "heading": "TOP Movies on Globoplay in Brazil on December 21, 2026",
       "category": "movies",
       "platform": "Globoplay",
-      "date": "December 20, 2026",
+      "date": "December 21, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1851,24 +1851,6 @@
         },
         {
           "rank": 5,
-          "title": "Elite Squad: The Enemy Within",
-          "tmdb": {
-            "id": 47931,
-            "media_type": "movie",
-            "release_date": "2010-10-08"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Twilight",
-          "tmdb": {
-            "id": 8966,
-            "media_type": "movie",
-            "release_date": "2008-11-20"
-          }
-        },
-        {
-          "rank": 7,
           "title": "A Make or Break Holiday",
           "tmdb": {
             "id": 1547927,
@@ -1877,7 +1859,16 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 6,
+          "title": "Elite Squad: The Enemy Within",
+          "tmdb": {
+            "id": 47931,
+            "media_type": "movie",
+            "release_date": "2010-10-08"
+          }
+        },
+        {
+          "rank": 7,
           "title": "The Beachnickers",
           "tmdb": {
             "id": 494493,
@@ -1886,12 +1877,21 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Mãe Fora da Caixa",
+          "rank": 8,
+          "title": "Twilight",
           "tmdb": {
-            "id": 1248881,
+            "id": 8966,
             "media_type": "movie",
-            "release_date": "2025-11-27"
+            "release_date": "2008-11-20"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Joyeux Noel",
+          "tmdb": {
+            "id": 11661,
+            "media_type": "movie",
+            "release_date": "2005-11-09"
           }
         },
         {
@@ -1907,10 +1907,10 @@
     },
     {
       "catalog_id": "globoplay.series",
-      "heading": "TOP TV Shows on Globoplay in Brazil on December 20, 2026",
+      "heading": "TOP TV Shows on Globoplay in Brazil on December 21, 2026",
       "category": "tv shows",
       "platform": "Globoplay",
-      "date": "December 20, 2026",
+      "date": "December 21, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1999,10 +1999,10 @@
     },
     {
       "catalog_id": "globoplay.tv-shows-in-portuguese-brasil",
-      "heading": "TOP TV Shows (in Portuguese (Brasil)) on Globoplay in Brazil on December 20, 2026",
+      "heading": "TOP TV Shows (in Portuguese (Brasil)) on Globoplay in Brazil on December 21, 2026",
       "category": "tv shows (in portuguese (brasil))",
       "platform": "Globoplay",
-      "date": "December 20, 2026",
+      "date": "December 21, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -2099,10 +2099,10 @@
     },
     {
       "catalog_id": "claro-video.movies",
-      "heading": "TOP Movies on Claro Video in Brazil on December 20, 2026",
+      "heading": "TOP Movies on Claro Video in Brazil on December 21, 2026",
       "category": "movies",
       "platform": "Claro Video",
-      "date": "December 20, 2026",
+      "date": "December 21, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -2127,9 +2127,9 @@
           "rank": 3,
           "title": "Pride & Prejudice",
           "tmdb": {
-            "id": 43818,
+            "id": 4348,
             "media_type": "movie",
-            "release_date": "1940-07-26"
+            "release_date": "2005-09-16"
           }
         },
         {
@@ -2199,10 +2199,10 @@
     },
     {
       "catalog_id": "claro-video.series",
-      "heading": "TOP TV Shows on Claro Video in Brazil on December 20, 2026",
+      "heading": "TOP TV Shows on Claro Video in Brazil on December 21, 2026",
       "category": "tv shows",
       "platform": "Claro Video",
-      "date": "December 20, 2026",
+      "date": "December 21, 2026",
       "title_count": 10,
       "entries": [
         {
