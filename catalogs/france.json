@@ -1,16 +1,16 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/france/",
-  "page_title": "TOP 10 on Streaming in France on December 25, 2026",
+  "page_title": "TOP 10 on Streaming in France on December 26, 2026",
   "region": "france",
-  "date": "December 25, 2026",
-  "scraped_at_utc": "2026-12-25T20:50:22.255698+00:00",
+  "date": "December 26, 2026",
+  "scraped_at_utc": "2026-12-26T19:38:10.639801+00:00",
   "charts": [
     {
       "catalog_id": "netflix.movies",
-      "heading": "TOP Movies on Netflix in France on December 25, 2026",
+      "heading": "TOP Movies on Netflix in France on December 26, 2026",
       "category": "movies",
       "platform": "Netflix",
-      "date": "December 25, 2026",
+      "date": "December 26, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -33,20 +33,20 @@
         },
         {
           "rank": 3,
+          "title": "Proxies",
+          "tmdb": {
+            "id": 1623160,
+            "media_type": "movie",
+            "release_date": "2026-12-11"
+          }
+        },
+        {
+          "rank": 4,
           "title": "Top Gun: Maverick",
           "tmdb": {
             "id": 361743,
             "media_type": "movie",
             "release_date": "2022-05-21"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "The Grinch",
-          "tmdb": {
-            "id": 360920,
-            "media_type": "movie",
-            "release_date": "2018-11-08"
           }
         },
         {
@@ -60,20 +60,20 @@
         },
         {
           "rank": 6,
-          "title": "Proxies",
+          "title": "Dune",
           "tmdb": {
-            "id": 1623160,
+            "id": 438631,
             "media_type": "movie",
-            "release_date": "2026-12-11"
+            "release_date": "2021-09-15"
           }
         },
         {
           "rank": 7,
-          "title": "Les Blagues de Toto",
+          "title": "The Grinch",
           "tmdb": {
-            "id": 671047,
+            "id": 360920,
             "media_type": "movie",
-            "release_date": "2020-08-05"
+            "release_date": "2018-11-08"
           }
         },
         {
@@ -87,52 +87,34 @@
         },
         {
           "rank": 9,
-          "title": "Les Blagues de Toto 2 - classe verte",
+          "title": "Dune: Part Two",
           "tmdb": {
-            "id": 944387,
+            "id": 693134,
             "media_type": "movie",
-            "release_date": "2023-08-02"
+            "release_date": "2024-02-27"
           }
         },
         {
           "rank": 10,
-          "title": "Dune",
+          "title": "Mission: Cross 2",
           "tmdb": {
-            "id": 438631,
+            "id": 1579433,
             "media_type": "movie",
-            "release_date": "2021-09-15"
+            "release_date": "2026-12-25"
           }
         }
       ]
     },
     {
       "catalog_id": "netflix.series",
-      "heading": "TOP TV Shows on Netflix in France on December 25, 2026",
+      "heading": "TOP TV Shows on Netflix in France on December 26, 2026",
       "category": "tv shows",
       "platform": "Netflix",
-      "date": "December 25, 2026",
+      "date": "December 26, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Les caméras cachées de François Damiens",
-          "tmdb": {
-            "id": 342320,
-            "media_type": "tv",
-            "release_date": "2026-12-18"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "The Cage",
-          "tmdb": {
-            "id": 230003,
-            "media_type": "tv",
-            "release_date": "2024-11-08"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Emily in Paris",
           "tmdb": {
             "id": 82596,
@@ -141,16 +123,25 @@
           }
         },
         {
-          "rank": 4,
-          "title": "Hide and See!",
+          "rank": 2,
+          "title": "Les caméras cachées de François Damiens",
           "tmdb": {
-            "id": 320759,
+            "id": 342320,
             "media_type": "tv",
-            "release_date": "2026-12-17"
+            "release_date": "2026-12-18"
           }
         },
         {
-          "rank": 5,
+          "rank": 3,
+          "title": "The Cage",
+          "tmdb": {
+            "id": 230003,
+            "media_type": "tv",
+            "release_date": "2024-11-08"
+          }
+        },
+        {
+          "rank": 4,
           "title": "From",
           "tmdb": {
             "id": 124364,
@@ -159,7 +150,34 @@
           }
         },
         {
+          "rank": 5,
+          "title": "NFL Netflix Gameday: Christmas, Packers vs. Bears",
+          "tmdb": {
+            "id": 1890320,
+            "media_type": "movie",
+            "release_date": "2026-12-25"
+          }
+        },
+        {
           "rank": 6,
+          "title": "NFL Netflix Gameday: Christmas, Bills vs. Broncos",
+          "tmdb": {
+            "id": 1890343,
+            "media_type": "movie",
+            "release_date": "2026-12-25"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Hide and See!",
+          "tmdb": {
+            "id": 320759,
+            "media_type": "tv",
+            "release_date": "2026-12-17"
+          }
+        },
+        {
+          "rank": 8,
           "title": "Grifters",
           "tmdb": {
             "id": 336108,
@@ -168,16 +186,7 @@
           }
         },
         {
-          "rank": 7,
-          "title": "The Murder of JonBenét Ramsey",
-          "tmdb": {
-            "id": 270596,
-            "media_type": "tv",
-            "release_date": "2026-12-10"
-          }
-        },
-        {
-          "rank": 8,
+          "rank": 9,
           "title": "Between Lands",
           "tmdb": {
             "id": 233592,
@@ -186,31 +195,22 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Unaccustomed Earth",
-          "tmdb": {
-            "id": 289729,
-            "media_type": "tv",
-            "release_date": "2026-12-17"
-          }
-        },
-        {
           "rank": 10,
-          "title": "Trinity",
+          "title": "The Murder of JonBenét Ramsey",
           "tmdb": {
-            "id": 294607,
+            "id": 270596,
             "media_type": "tv",
-            "release_date": "2026-12-01"
+            "release_date": "2026-12-10"
           }
         }
       ]
     },
     {
       "catalog_id": "netflix.kids-movies",
-      "heading": "TOP Kids Movies on Netflix in France on December 25, 2026",
+      "heading": "TOP Kids Movies on Netflix in France on December 26, 2026",
       "category": "kids movies",
       "platform": "Netflix",
-      "date": "December 25, 2026",
+      "date": "December 26, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -224,20 +224,20 @@
         },
         {
           "rank": 2,
-          "title": "Les Blagues de Toto",
-          "tmdb": {
-            "id": 671047,
-            "media_type": "movie",
-            "release_date": "2020-08-05"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Ray Gunn",
           "tmdb": {
             "id": 940009,
             "media_type": "movie",
             "release_date": "2026-12-02"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Les Blagues de Toto",
+          "tmdb": {
+            "id": 671047,
+            "media_type": "movie",
+            "release_date": "2020-08-05"
           }
         },
         {
@@ -269,6 +269,15 @@
         },
         {
           "rank": 7,
+          "title": "Wonka",
+          "tmdb": {
+            "id": 787699,
+            "media_type": "movie",
+            "release_date": "2023-12-06"
+          }
+        },
+        {
+          "rank": 8,
           "title": "That Christmas",
           "tmdb": {
             "id": 645757,
@@ -277,7 +286,7 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 9,
           "title": "March of the Jaguars",
           "tmdb": {
             "id": 1487852,
@@ -286,31 +295,22 @@
           }
         },
         {
-          "rank": 9,
-          "title": "The Christmas Chronicles",
-          "tmdb": {
-            "id": 527435,
-            "media_type": "movie",
-            "release_date": "2018-11-22"
-          }
-        },
-        {
           "rank": 10,
-          "title": "Wonka",
+          "title": "Steps",
           "tmdb": {
-            "id": 787699,
+            "id": 1595124,
             "media_type": "movie",
-            "release_date": "2023-12-06"
+            "release_date": "2026-11-20"
           }
         }
       ]
     },
     {
       "catalog_id": "netflix.kids-tv-shows",
-      "heading": "TOP Kids TV Shows on Netflix in France on December 25, 2026",
+      "heading": "TOP Kids TV Shows on Netflix in France on December 26, 2026",
       "category": "kids tv shows",
       "platform": "Netflix",
-      "date": "December 25, 2026",
+      "date": "December 26, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -324,15 +324,6 @@
         },
         {
           "rank": 2,
-          "title": "The Boss Baby: Christmas Bonus",
-          "tmdb": {
-            "id": 1045944,
-            "media_type": "movie",
-            "release_date": "2022-12-06"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Asterix & Obelix: The Big Fight",
           "tmdb": {
             "id": 122781,
@@ -341,16 +332,7 @@
           }
         },
         {
-          "rank": 4,
-          "title": "Salish's 12 Games of Christmas",
-          "tmdb": {
-            "id": 341600,
-            "media_type": "tv",
-            "release_date": "2026-11-28"
-          }
-        },
-        {
-          "rank": 5,
+          "rank": 3,
           "title": "Hot Wheels Let's Race: Attack of the T-Rex",
           "tmdb": {
             "id": 1802674,
@@ -359,16 +341,7 @@
           }
         },
         {
-          "rank": 6,
-          "title": "Danny Go!",
-          "tmdb": {
-            "id": 258124,
-            "media_type": "tv",
-            "release_date": "2019-08-21"
-          }
-        },
-        {
-          "rank": 7,
+          "rank": 4,
           "title": "Paw Patrol",
           "tmdb": {
             "id": 57532,
@@ -377,16 +350,34 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Spike",
+          "rank": 5,
+          "title": "The Boss Baby: Christmas Bonus",
           "tmdb": {
-            "id": 168708,
+            "id": 1045944,
             "media_type": "movie",
-            "release_date": "2009-10-07"
+            "release_date": "2022-12-06"
           }
         },
         {
-          "rank": 9,
+          "rank": 6,
+          "title": "Salish's 12 Games of Christmas",
+          "tmdb": {
+            "id": 341600,
+            "media_type": "tv",
+            "release_date": "2026-11-28"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Danny Go!",
+          "tmdb": {
+            "id": 258124,
+            "media_type": "tv",
+            "release_date": "2019-08-21"
+          }
+        },
+        {
+          "rank": 8,
           "title": "Peppa Pig",
           "tmdb": {
             "id": 12225,
@@ -395,22 +386,31 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Tootuff",
+          "rank": 9,
+          "title": "Gabby's Dollhouse",
           "tmdb": {
-            "id": 66610,
+            "id": 111474,
             "media_type": "tv",
-            "release_date": "2001-04-04"
+            "release_date": "2021-01-05"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Simon",
+          "tmdb": {
+            "id": 79888,
+            "media_type": "tv",
+            "release_date": "2016-12-17"
           }
         }
       ]
     },
     {
       "catalog_id": "hbo-max.movies",
-      "heading": "TOP Movies on HBO Max in France on December 25, 2026",
+      "heading": "TOP Movies on HBO Max in France on December 26, 2026",
       "category": "movies",
       "platform": "HBO Max",
-      "date": "December 25, 2026",
+      "date": "December 26, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -433,15 +433,33 @@
         },
         {
           "rank": 3,
-          "title": "The Wild Robot",
+          "title": "Harry Potter and the Chamber of Secrets",
           "tmdb": {
-            "id": 1184918,
+            "id": 672,
             "media_type": "movie",
-            "release_date": "2024-09-12"
+            "release_date": "2002-11-13"
           }
         },
         {
           "rank": 4,
+          "title": "Harry Potter and the Prisoner of Azkaban",
+          "tmdb": {
+            "id": 673,
+            "media_type": "movie",
+            "release_date": "2004-05-31"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Finding Harry: The Craft Behind the Magic",
+          "tmdb": {
+            "id": 1662432,
+            "media_type": "movie",
+            "release_date": "2026-04-05"
+          }
+        },
+        {
+          "rank": 6,
           "title": "Arthur and the Invisibles",
           "tmdb": {
             "id": 9992,
@@ -450,16 +468,16 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Aquaman and the Lost Kingdom",
+          "rank": 7,
+          "title": "The Goonies",
           "tmdb": {
-            "id": 572802,
+            "id": 9340,
             "media_type": "movie",
-            "release_date": "2023-12-20"
+            "release_date": "1985-06-07"
           }
         },
         {
-          "rank": 6,
+          "rank": 8,
           "title": "Wonka",
           "tmdb": {
             "id": 787699,
@@ -468,53 +486,44 @@
           }
         },
         {
-          "rank": 7,
-          "title": "The Man in the Iron Mask",
-          "tmdb": {
-            "id": 9313,
-            "media_type": "movie",
-            "release_date": "1998-03-12"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Superman",
-          "tmdb": {
-            "id": 1061474,
-            "media_type": "movie",
-            "release_date": "2025-07-09"
-          }
-        },
-        {
           "rank": 9,
-          "title": "The Polar Express",
+          "title": "The Wild Robot",
           "tmdb": {
-            "id": 5255,
+            "id": 1184918,
             "media_type": "movie",
-            "release_date": "2004-11-10"
+            "release_date": "2024-09-12"
           }
         },
         {
           "rank": 10,
-          "title": "A Minecraft Movie",
+          "title": "Aquaman and the Lost Kingdom",
           "tmdb": {
-            "id": 950387,
+            "id": 572802,
             "media_type": "movie",
-            "release_date": "2025-03-31"
+            "release_date": "2023-12-20"
           }
         }
       ]
     },
     {
       "catalog_id": "hbo-max.series",
-      "heading": "TOP TV Shows on HBO Max in France on December 25, 2026",
+      "heading": "TOP TV Shows on HBO Max in France on December 26, 2026",
       "category": "tv shows",
       "platform": "HBO Max",
-      "date": "December 25, 2026",
+      "date": "December 26, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Harry Potter",
+          "tmdb": {
+            "id": 224377,
+            "media_type": "tv",
+            "release_date": "2026-12-25"
+          }
+        },
+        {
+          "rank": 2,
           "title": "South Park",
           "tmdb": {
             "id": 2190,
@@ -523,7 +532,7 @@
           }
         },
         {
-          "rank": 2,
+          "rank": 3,
           "title": "The Gilded Age",
           "tmdb": {
             "id": 81723,
@@ -532,7 +541,7 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 4,
           "title": "The Institute",
           "tmdb": {
             "id": 253372,
@@ -541,7 +550,7 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 5,
           "title": "Strike",
           "tmdb": {
             "id": 72748,
@@ -550,34 +559,7 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Silent Night",
-          "tmdb": {
-            "id": 305245,
-            "media_type": "tv",
-            "release_date": "2026-11-13"
-          }
-        },
-        {
           "rank": 6,
-          "title": "Alice",
-          "tmdb": {
-            "id": 494,
-            "media_type": "tv",
-            "release_date": "1976-08-31"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Gold Rush",
-          "tmdb": {
-            "id": 34634,
-            "media_type": "tv",
-            "release_date": "2010-12-03"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Harry Potter: Wizards of Baking",
           "tmdb": {
             "id": 254514,
@@ -586,7 +568,7 @@
           }
         },
         {
-          "rank": 9,
+          "rank": 7,
           "title": "Andrew Tate: Toxic Empire",
           "tmdb": {
             "id": 343245,
@@ -595,31 +577,49 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Deadliest Catch",
+          "rank": 8,
+          "title": "Silent Night",
           "tmdb": {
-            "id": 2612,
+            "id": 305245,
             "media_type": "tv",
-            "release_date": "2005-04-12"
+            "release_date": "2026-11-13"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Alice",
+          "tmdb": {
+            "id": 494,
+            "media_type": "tv",
+            "release_date": "1976-08-31"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Harry Potter: Hogwarts Tournament of Houses",
+          "tmdb": {
+            "id": 133723,
+            "media_type": "tv",
+            "release_date": "2021-11-28"
           }
         }
       ]
     },
     {
       "catalog_id": "hbo-max.overall",
-      "heading": "TOP Overall (from Amazon Channels) on HBO Max in France on December 25, 2026",
+      "heading": "TOP Overall (from Amazon Channels) on HBO Max in France on December 26, 2026",
       "category": "overall",
       "platform": "HBO Max",
-      "date": "December 25, 2026",
+      "date": "December 26, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "The Gilded Age",
+          "title": "Harry Potter",
           "tmdb": {
-            "id": 81723,
+            "id": 224377,
             "media_type": "tv",
-            "release_date": "2022-01-24"
+            "release_date": "2026-12-25"
           }
         },
         {
@@ -633,15 +633,6 @@
         },
         {
           "rank": 3,
-          "title": "Dune",
-          "tmdb": {
-            "id": 438631,
-            "media_type": "movie",
-            "release_date": "2021-09-15"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Harry Potter and the Chamber of Secrets",
           "tmdb": {
             "id": 672,
@@ -650,7 +641,7 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 4,
           "title": "Harry Potter and the Prisoner of Azkaban",
           "tmdb": {
             "id": 673,
@@ -659,7 +650,25 @@
           }
         },
         {
+          "rank": 5,
+          "title": "The Gilded Age",
+          "tmdb": {
+            "id": 81723,
+            "media_type": "tv",
+            "release_date": "2022-01-24"
+          }
+        },
+        {
           "rank": 6,
+          "title": "Dune",
+          "tmdb": {
+            "id": 438631,
+            "media_type": "movie",
+            "release_date": "2021-09-15"
+          }
+        },
+        {
+          "rank": 7,
           "title": "Harry Potter and the Goblet of Fire",
           "tmdb": {
             "id": 674,
@@ -668,7 +677,7 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 8,
           "title": "Harry Potter and the Order of the Phoenix",
           "tmdb": {
             "id": 675,
@@ -677,7 +686,7 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 9,
           "title": "Harry Potter and the Half-Blood Prince",
           "tmdb": {
             "id": 767,
@@ -686,31 +695,22 @@
           }
         },
         {
-          "rank": 9,
+          "rank": 10,
           "title": "The Institute",
           "tmdb": {
             "id": 253372,
             "media_type": "tv",
             "release_date": "2025-07-13"
           }
-        },
-        {
-          "rank": 10,
-          "title": "House of the Dragon",
-          "tmdb": {
-            "id": 94997,
-            "media_type": "tv",
-            "release_date": "2022-08-21"
-          }
         }
       ]
     },
     {
       "catalog_id": "disney.movies",
-      "heading": "TOP Movies on Disney+ in France on December 25, 2026",
+      "heading": "TOP Movies on Disney+ in France on December 26, 2026",
       "category": "movies",
       "platform": "Disney+",
-      "date": "December 25, 2026",
+      "date": "December 26, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -733,15 +733,6 @@
         },
         {
           "rank": 3,
-          "title": "Avengers: Endgame",
-          "tmdb": {
-            "id": 299534,
-            "media_type": "movie",
-            "release_date": "2019-04-24"
-          }
-        },
-        {
-          "rank": 4,
           "title": "The Grinch",
           "tmdb": {
             "id": 360920,
@@ -750,7 +741,7 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 4,
           "title": "Hoppers",
           "tmdb": {
             "id": 1327819,
@@ -759,16 +750,7 @@
           }
         },
         {
-          "rank": 6,
-          "title": "Avengers: Infinity War",
-          "tmdb": {
-            "id": 299536,
-            "media_type": "movie",
-            "release_date": "2018-04-25"
-          }
-        },
-        {
-          "rank": 7,
+          "rank": 5,
           "title": "Frozen",
           "tmdb": {
             "id": 109445,
@@ -777,21 +759,39 @@
           }
         },
         {
+          "rank": 6,
+          "title": "How the Grinch Stole Christmas",
+          "tmdb": {
+            "id": 8871,
+            "media_type": "movie",
+            "release_date": "2000-11-17"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "The Polar Express",
+          "tmdb": {
+            "id": 5255,
+            "media_type": "movie",
+            "release_date": "2004-11-10"
+          }
+        },
+        {
           "rank": 8,
+          "title": "Mickey's Once Upon a Christmas",
+          "tmdb": {
+            "id": 15400,
+            "media_type": "movie",
+            "release_date": "1999-10-31"
+          }
+        },
+        {
+          "rank": 9,
           "title": "Jumanji: Welcome to the Jungle",
           "tmdb": {
             "id": 353486,
             "media_type": "movie",
             "release_date": "2017-12-20"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Jumanji: The Next Level",
-          "tmdb": {
-            "id": 512200,
-            "media_type": "movie",
-            "release_date": "2019-12-04"
           }
         },
         {
@@ -807,10 +807,10 @@
     },
     {
       "catalog_id": "disney.series",
-      "heading": "TOP TV Shows on Disney+ in France on December 25, 2026",
+      "heading": "TOP TV Shows on Disney+ in France on December 26, 2026",
       "category": "tv shows",
       "platform": "Disney+",
-      "date": "December 25, 2026",
+      "date": "December 26, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -833,29 +833,29 @@
         },
         {
           "rank": 3,
-          "title": "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw",
+          "title": "Bluey Compilations",
           "tmdb": {
-            "id": 342075,
+            "id": 328337,
             "media_type": "tv",
-            "release_date": "2026-12-23"
+            "release_date": "2026-07-02"
           }
         },
         {
           "rank": 4,
+          "title": "Bluey",
+          "tmdb": {
+            "id": 82728,
+            "media_type": "tv",
+            "release_date": "2018-10-01"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Percy Jackson and the Olympians",
           "tmdb": {
             "id": 103540,
             "media_type": "tv",
             "release_date": "2023-12-19"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Dragon Ball Super: Beerus",
-          "tmdb": {
-            "id": 312359,
-            "media_type": "tv",
-            "release_date": "2026-10-11"
           }
         },
         {
@@ -869,6 +869,24 @@
         },
         {
           "rank": 7,
+          "title": "The Bridge",
+          "tmdb": {
+            "id": 45016,
+            "media_type": "tv",
+            "release_date": "2011-09-21"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw",
+          "tmdb": {
+            "id": 342075,
+            "media_type": "tv",
+            "release_date": "2026-12-23"
+          }
+        },
+        {
+          "rank": 9,
           "title": "Scrubs",
           "tmdb": {
             "id": 4556,
@@ -877,58 +895,40 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Bluey Compilations",
-          "tmdb": {
-            "id": 328337,
-            "media_type": "tv",
-            "release_date": "2026-07-02"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Bluey",
-          "tmdb": {
-            "id": 82728,
-            "media_type": "tv",
-            "release_date": "2018-10-01"
-          }
-        },
-        {
           "rank": 10,
-          "title": "9-1-1: Nashville",
+          "title": "The Simpsons",
           "tmdb": {
-            "id": 284838,
+            "id": 456,
             "media_type": "tv",
-            "release_date": "2025-10-09"
+            "release_date": "1989-12-17"
           }
         }
       ]
     },
     {
       "catalog_id": "amazon-prime.movies",
-      "heading": "TOP Movies on Amazon Prime in France on December 25, 2026",
+      "heading": "TOP Movies on Amazon Prime in France on December 26, 2026",
       "category": "movies",
       "platform": "Amazon Prime",
-      "date": "December 25, 2026",
+      "date": "December 26, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Sidelined 3: End Game",
-          "tmdb": {
-            "id": 1690098,
-            "media_type": "movie",
-            "release_date": "2026-11-26"
-          }
-        },
-        {
-          "rank": 2,
           "title": "The Man with the Bag",
           "tmdb": {
             "id": 1137888,
             "media_type": "movie",
             "release_date": "2026-12-02"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "Sidelined 3: End Game",
+          "tmdb": {
+            "id": 1690098,
+            "media_type": "movie",
+            "release_date": "2026-11-26"
           }
         },
         {
@@ -942,20 +942,20 @@
         },
         {
           "rank": 4,
-          "title": "The 12 Dates of Christmas",
-          "tmdb": {
-            "id": 1600653,
-            "media_type": "movie",
-            "release_date": "2026-12-31"
-          }
-        },
-        {
-          "rank": 5,
           "title": "Harry Potter and the Philosopher's Stone",
           "tmdb": {
             "id": 671,
             "media_type": "movie",
             "release_date": "2001-11-16"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "The 12 Dates of Christmas",
+          "tmdb": {
+            "id": 1600653,
+            "media_type": "movie",
+            "release_date": "2026-12-31"
           }
         },
         {
@@ -969,24 +969,6 @@
         },
         {
           "rank": 7,
-          "title": "Sidelined 2: Intercepted",
-          "tmdb": {
-            "id": 1429520,
-            "media_type": "movie",
-            "release_date": "2025-11-27"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Santa Claus Is a Stinker",
-          "tmdb": {
-            "id": 14645,
-            "media_type": "movie",
-            "release_date": "1982-08-25"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Harry Potter and the Prisoner of Azkaban",
           "tmdb": {
             "id": 673,
@@ -995,22 +977,40 @@
           }
         },
         {
-          "rank": 10,
+          "rank": 8,
           "title": "The Grinch",
           "tmdb": {
             "id": 360920,
             "media_type": "movie",
             "release_date": "2018-11-08"
           }
+        },
+        {
+          "rank": 9,
+          "title": "Sidelined: The QB and Me",
+          "tmdb": {
+            "id": 957119,
+            "media_type": "movie",
+            "release_date": "2025-02-06"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Harry Potter and the Goblet of Fire",
+          "tmdb": {
+            "id": 674,
+            "media_type": "movie",
+            "release_date": "2005-11-16"
+          }
         }
       ]
     },
     {
       "catalog_id": "amazon-prime.series",
-      "heading": "TOP TV Shows on Amazon Prime in France on December 25, 2026",
+      "heading": "TOP TV Shows on Amazon Prime in France on December 26, 2026",
       "category": "tv shows",
       "platform": "Amazon Prime",
-      "date": "December 25, 2026",
+      "date": "December 26, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1042,15 +1042,6 @@
         },
         {
           "rank": 4,
-          "title": "Campus Drivers",
-          "tmdb": {
-            "id": 303044,
-            "media_type": "tv",
-            "release_date": "2026-11-06"
-          }
-        },
-        {
-          "rank": 5,
           "title": "Blade Runner 2099",
           "tmdb": {
             "id": 171802,
@@ -1059,21 +1050,30 @@
           }
         },
         {
-          "rank": 6,
-          "title": "Off Campus",
+          "rank": 5,
+          "title": "Campus Drivers",
           "tmdb": {
-            "id": 273240,
+            "id": 303044,
             "media_type": "tv",
-            "release_date": "2026-05-13"
+            "release_date": "2026-11-06"
           }
         },
         {
-          "rank": 7,
+          "rank": 6,
           "title": "Mascarade",
           "tmdb": {
             "id": 338549,
             "media_type": "tv",
             "release_date": "2026-11-20"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Off Campus",
+          "tmdb": {
+            "id": 273240,
+            "media_type": "tv",
+            "release_date": "2026-05-13"
           }
         },
         {
@@ -1096,21 +1096,21 @@
         },
         {
           "rank": 10,
-          "title": "The Pendragon Cycle: Rise of the Merlin",
+          "title": "Reacher",
           "tmdb": {
-            "id": 235685,
+            "id": 108978,
             "media_type": "tv",
-            "release_date": "2026-01-22"
+            "release_date": "2022-02-03"
           }
         }
       ]
     },
     {
       "catalog_id": "paramount.movies",
-      "heading": "TOP Movies on Paramount+ in France on December 25, 2026",
+      "heading": "TOP Movies on Paramount+ in France on December 26, 2026",
       "category": "movies",
       "platform": "Paramount+",
-      "date": "December 25, 2026",
+      "date": "December 26, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1124,24 +1124,6 @@
         },
         {
           "rank": 2,
-          "title": "Spider Island",
-          "tmdb": {
-            "id": 1462861,
-            "media_type": "movie",
-            "release_date": "2026-08-27"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Top Gun: Maverick",
-          "tmdb": {
-            "id": 361743,
-            "media_type": "movie",
-            "release_date": "2022-05-21"
-          }
-        },
-        {
-          "rank": 4,
           "title": "One Mile: Chapter One",
           "tmdb": {
             "id": 1327688,
@@ -1150,7 +1132,16 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 3,
+          "title": "Spider Island",
+          "tmdb": {
+            "id": 1462861,
+            "media_type": "movie",
+            "release_date": "2026-08-27"
+          }
+        },
+        {
+          "rank": 4,
           "title": "One Mile: Chapter Two",
           "tmdb": {
             "id": 1327690,
@@ -1159,12 +1150,21 @@
           }
         },
         {
-          "rank": 6,
-          "title": "Mission: Impossible - The Final Reckoning",
+          "rank": 5,
+          "title": "Top Gun: Maverick",
           "tmdb": {
-            "id": 575265,
+            "id": 361743,
             "media_type": "movie",
-            "release_date": "2025-05-17"
+            "release_date": "2022-05-21"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Kraken",
+          "tmdb": {
+            "id": 1110034,
+            "media_type": "movie",
+            "release_date": "2026-02-06"
           }
         },
         {
@@ -1187,30 +1187,30 @@
         },
         {
           "rank": 9,
-          "title": "Kraken",
+          "title": "Mission: Impossible - The Final Reckoning",
           "tmdb": {
-            "id": 1110034,
+            "id": 575265,
             "media_type": "movie",
-            "release_date": "2026-02-06"
+            "release_date": "2025-05-17"
           }
         },
         {
           "rank": 10,
-          "title": "The Internship",
+          "title": "Daughter of the Wolf",
           "tmdb": {
-            "id": 1584215,
+            "id": 525657,
             "media_type": "movie",
-            "release_date": "2026-01-13"
+            "release_date": "2019-06-14"
           }
         }
       ]
     },
     {
       "catalog_id": "paramount.series",
-      "heading": "TOP TV Shows on Paramount+ in France on December 25, 2026",
+      "heading": "TOP TV Shows on Paramount+ in France on December 26, 2026",
       "category": "tv shows",
       "platform": "Paramount+",
-      "date": "December 25, 2026",
+      "date": "December 26, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1260,6 +1260,15 @@
         },
         {
           "rank": 6,
+          "title": "Frisco King",
+          "tmdb": {
+            "id": 296244,
+            "media_type": "tv",
+            "release_date": "2026-12-18"
+          }
+        },
+        {
+          "rank": 7,
           "title": "Dexter",
           "tmdb": {
             "id": 1405,
@@ -1268,7 +1277,7 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 8,
           "title": "Criminal Minds",
           "tmdb": {
             "id": 4057,
@@ -1277,21 +1286,12 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 9,
           "title": "Lioness",
           "tmdb": {
             "id": 113962,
             "media_type": "tv",
             "release_date": "2023-07-23"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Frisco King",
-          "tmdb": {
-            "id": 296244,
-            "media_type": "tv",
-            "release_date": "2026-12-18"
           }
         },
         {
@@ -1307,10 +1307,10 @@
     },
     {
       "catalog_id": "paramount.overall",
-      "heading": "TOP Overall (from Amazon Channels) on Paramount+ in France on December 25, 2026",
+      "heading": "TOP Overall (from Amazon Channels) on Paramount+ in France on December 26, 2026",
       "category": "overall",
       "platform": "Paramount+",
-      "date": "December 25, 2026",
+      "date": "December 26, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1324,20 +1324,20 @@
         },
         {
           "rank": 2,
+          "title": "Frisco King",
+          "tmdb": {
+            "id": 296244,
+            "media_type": "tv",
+            "release_date": "2026-12-18"
+          }
+        },
+        {
+          "rank": 3,
           "title": "MobLand",
           "tmdb": {
             "id": 247718,
             "media_type": "tv",
             "release_date": "2025-03-30"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Frenchie Shore",
-          "tmdb": {
-            "id": 239334,
-            "media_type": "tv",
-            "release_date": "2023-11-12"
           }
         },
         {
@@ -1351,11 +1351,11 @@
         },
         {
           "rank": 5,
-          "title": "Frisco King",
+          "title": "Frenchie Shore",
           "tmdb": {
-            "id": 296244,
+            "id": 239334,
             "media_type": "tv",
-            "release_date": "2026-12-18"
+            "release_date": "2023-11-12"
           }
         },
         {
@@ -1369,20 +1369,20 @@
         },
         {
           "rank": 7,
+          "title": "Yellowjackets",
+          "tmdb": {
+            "id": 117488,
+            "media_type": "tv",
+            "release_date": "2021-11-14"
+          }
+        },
+        {
+          "rank": 8,
           "title": "Fightland",
           "tmdb": {
             "id": 8840,
             "media_type": "tv",
             "release_date": "2026-07-31"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Marshals",
-          "tmdb": {
-            "id": 290856,
-            "media_type": "tv",
-            "release_date": "2026-03-01"
           }
         },
         {
@@ -1396,21 +1396,21 @@
         },
         {
           "rank": 10,
-          "title": "Dexter: Resurrection",
+          "title": "South Park",
           "tmdb": {
-            "id": 259909,
+            "id": 2190,
             "media_type": "tv",
-            "release_date": "2025-07-13"
+            "release_date": "1997-08-13"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.movies",
-      "heading": "TOP Movies on Apple TV in France on December 25, 2026",
+      "heading": "TOP Movies on Apple TV in France on December 26, 2026",
       "category": "movies",
       "platform": "Apple TV",
-      "date": "December 25, 2026",
+      "date": "December 26, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1433,15 +1433,6 @@
         },
         {
           "rank": 3,
-          "title": "Snoopy Presents: 12 Days of Snoopy",
-          "tmdb": {
-            "id": 1780407,
-            "media_type": "movie",
-            "release_date": "2026-11-12"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Mayday",
           "tmdb": {
             "id": 1137844,
@@ -1450,12 +1441,21 @@
           }
         },
         {
-          "rank": 5,
-          "title": "A Charlie Brown Christmas",
+          "rank": 4,
+          "title": "Spirited",
           "tmdb": {
-            "id": 13187,
+            "id": 632856,
             "media_type": "movie",
-            "release_date": "1965-12-09"
+            "release_date": "2022-11-10"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Snoopy Presents: 12 Days of Snoopy",
+          "tmdb": {
+            "id": 1780407,
+            "media_type": "movie",
+            "release_date": "2026-11-12"
           }
         },
         {
@@ -1469,20 +1469,20 @@
         },
         {
           "rank": 7,
-          "title": "Spirited",
+          "title": "A Charlie Brown Christmas",
           "tmdb": {
-            "id": 632856,
+            "id": 13187,
             "media_type": "movie",
-            "release_date": "2022-11-10"
+            "release_date": "1965-12-09"
           }
         },
         {
           "rank": 8,
-          "title": "Fountain of Youth",
+          "title": "Matchbox the Movie",
           "tmdb": {
-            "id": 1098006,
+            "id": 1148365,
             "media_type": "movie",
-            "release_date": "2025-05-19"
+            "release_date": "2026-10-05"
           }
         },
         {
@@ -1496,21 +1496,21 @@
         },
         {
           "rank": 10,
-          "title": "Matchbox the Movie",
+          "title": "Fountain of Youth",
           "tmdb": {
-            "id": 1148365,
+            "id": 1098006,
             "media_type": "movie",
-            "release_date": "2026-10-05"
+            "release_date": "2025-05-19"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.series",
-      "heading": "TOP TV Shows on Apple TV in France on December 25, 2026",
+      "heading": "TOP TV Shows on Apple TV in France on December 26, 2026",
       "category": "tv shows",
       "platform": "Apple TV",
-      "date": "December 25, 2026",
+      "date": "December 26, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1560,20 +1560,20 @@
         },
         {
           "rank": 6,
-          "title": "Timberlake",
-          "tmdb": {
-            "id": 343253,
-            "media_type": "tv",
-            "release_date": "2026-12-10"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Slow Horses",
           "tmdb": {
             "id": 95480,
             "media_type": "tv",
             "release_date": "2022-04-01"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Timberlake",
+          "tmdb": {
+            "id": 343253,
+            "media_type": "tv",
+            "release_date": "2026-12-10"
           }
         },
         {
@@ -1607,10 +1607,10 @@
     },
     {
       "catalog_id": "apple-tv.overall",
-      "heading": "TOP Overall (from Amazon Channels) on Apple TV in France on December 25, 2026",
+      "heading": "TOP Overall (from Amazon Channels) on Apple TV in France on December 26, 2026",
       "category": "overall",
       "platform": "Apple TV",
-      "date": "December 25, 2026",
+      "date": "December 26, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1633,11 +1633,11 @@
         },
         {
           "rank": 3,
-          "title": "Stick",
+          "title": "Way of the Warrior Kid",
           "tmdb": {
-            "id": 248830,
-            "media_type": "tv",
-            "release_date": "2025-06-03"
+            "id": 1280115,
+            "media_type": "movie",
+            "release_date": "2026-11-24"
           }
         },
         {
@@ -1651,24 +1651,6 @@
         },
         {
           "rank": 5,
-          "title": "Bad Monkey",
-          "tmdb": {
-            "id": 130853,
-            "media_type": "tv",
-            "release_date": "2024-08-13"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Timberlake",
-          "tmdb": {
-            "id": 343253,
-            "media_type": "tv",
-            "release_date": "2026-12-10"
-          }
-        },
-        {
-          "rank": 7,
           "title": "The Family Plan",
           "tmdb": {
             "id": 1029575,
@@ -1677,16 +1659,7 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Way of the Warrior Kid",
-          "tmdb": {
-            "id": 1280115,
-            "media_type": "movie",
-            "release_date": "2026-11-24"
-          }
-        },
-        {
-          "rank": 9,
+          "rank": 6,
           "title": "The Family Plan 2",
           "tmdb": {
             "id": 1363123,
@@ -1695,40 +1668,67 @@
           }
         },
         {
-          "rank": 10,
+          "rank": 7,
+          "title": "The Gorge",
+          "tmdb": {
+            "id": 950396,
+            "media_type": "movie",
+            "release_date": "2025-02-13"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Ghosted",
+          "tmdb": {
+            "id": 71739,
+            "media_type": "tv",
+            "release_date": "2017-10-01"
+          }
+        },
+        {
+          "rank": 9,
           "title": "Widow's Bay",
           "tmdb": {
             "id": 270476,
             "media_type": "tv",
             "release_date": "2026-04-28"
           }
+        },
+        {
+          "rank": 10,
+          "title": "F1",
+          "tmdb": {
+            "id": 911430,
+            "media_type": "movie",
+            "release_date": "2025-06-25"
+          }
         }
       ]
     },
     {
       "catalog_id": "amazon.movies",
-      "heading": "TOP Movies on Amazon in France on December 25, 2026",
+      "heading": "TOP Movies on Amazon in France on December 26, 2026",
       "category": "movies",
       "platform": "Amazon",
-      "date": "December 25, 2026",
+      "date": "December 26, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Home Alone",
+          "tmdb": {
+            "id": 771,
+            "media_type": "movie",
+            "release_date": "1990-11-16"
+          }
+        },
+        {
+          "rank": 2,
           "title": "Tombé du ciel",
           "tmdb": {
             "id": 1564831,
             "media_type": "movie",
             "release_date": "2026-08-12"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Dune: Part Two",
-          "tmdb": {
-            "id": 693134,
-            "media_type": "movie",
-            "release_date": "2024-02-27"
           }
         },
         {
@@ -1742,38 +1742,38 @@
         },
         {
           "rank": 4,
-          "title": "The Bridges of Madison County",
-          "tmdb": {
-            "id": 688,
-            "media_type": "movie",
-            "release_date": "1995-06-02"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Home Alone",
-          "tmdb": {
-            "id": 771,
-            "media_type": "movie",
-            "release_date": "1990-11-16"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Gran Torino",
-          "tmdb": {
-            "id": 13223,
-            "media_type": "movie",
-            "release_date": "2008-12-12"
-          }
-        },
-        {
-          "rank": 7,
           "title": "The Odyssey",
           "tmdb": {
             "id": 1368337,
             "media_type": "movie",
             "release_date": "2026-07-15"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Home Alone 2: Lost in New York",
+          "tmdb": {
+            "id": 772,
+            "media_type": "movie",
+            "release_date": "1992-11-15"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Dune: Part Two",
+          "tmdb": {
+            "id": 693134,
+            "media_type": "movie",
+            "release_date": "2024-02-27"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "French Fried Vacation 2",
+          "tmdb": {
+            "id": 33701,
+            "media_type": "movie",
+            "release_date": "1979-11-22"
           }
         },
         {
@@ -1787,43 +1787,34 @@
         },
         {
           "rank": 9,
-          "title": "Million Dollar Baby",
+          "title": "PAW Patrol: The Dino Movie",
           "tmdb": {
-            "id": 70,
+            "id": 1185806,
             "media_type": "movie",
-            "release_date": "2004-12-05"
+            "release_date": "2026-07-23"
           }
         },
         {
           "rank": 10,
-          "title": "Juror #2",
+          "title": "The End of Oak Street",
           "tmdb": {
-            "id": 1106739,
+            "id": 1101383,
             "media_type": "movie",
-            "release_date": "2024-10-30"
+            "release_date": "2026-08-12"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv-store.movies",
-      "heading": "TOP Movies on Apple TV Store in France on December 25, 2026",
+      "heading": "TOP Movies on Apple TV Store in France on December 26, 2026",
       "category": "movies",
       "platform": "Apple TV Store",
-      "date": "December 25, 2026",
+      "date": "December 26, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Man of Steel",
-          "tmdb": {
-            "id": 49521,
-            "media_type": "movie",
-            "release_date": "2013-06-12"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Harry Potter and the Philosopher's Stone",
           "tmdb": {
             "id": 671,
@@ -1832,16 +1823,7 @@
           }
         },
         {
-          "rank": 3,
-          "title": "Downton Abbey: A New Era",
-          "tmdb": {
-            "id": 820446,
-            "media_type": "movie",
-            "release_date": "2022-04-27"
-          }
-        },
-        {
-          "rank": 4,
+          "rank": 2,
           "title": "Spider-Man: Brand New Day",
           "tmdb": {
             "id": 969681,
@@ -1850,7 +1832,16 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 3,
+          "title": "Man of Steel",
+          "tmdb": {
+            "id": 49521,
+            "media_type": "movie",
+            "release_date": "2013-06-12"
+          }
+        },
+        {
+          "rank": 4,
           "title": "The Odyssey",
           "tmdb": {
             "id": 1368337,
@@ -1859,25 +1850,16 @@
           }
         },
         {
+          "rank": 5,
+          "title": "The Dog Stars",
+          "tmdb": {
+            "id": 1384216,
+            "media_type": "movie",
+            "release_date": "2026-08-26"
+          }
+        },
+        {
           "rank": 6,
-          "title": "The Godfather",
-          "tmdb": {
-            "id": 238,
-            "media_type": "movie",
-            "release_date": "1972-03-14"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Dirty Harry",
-          "tmdb": {
-            "id": 984,
-            "media_type": "movie",
-            "release_date": "1971-12-23"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Tombé du ciel",
           "tmdb": {
             "id": 1564831,
@@ -1886,7 +1868,7 @@
           }
         },
         {
-          "rank": 9,
+          "rank": 7,
           "title": "Dune: Part Two",
           "tmdb": {
             "id": 693134,
@@ -1895,31 +1877,49 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Back to the Future",
+          "rank": 8,
+          "title": "Dirty Harry",
           "tmdb": {
-            "id": 105,
+            "id": 984,
             "media_type": "movie",
-            "release_date": "1985-07-03"
+            "release_date": "1971-12-23"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Downton Abbey: A New Era",
+          "tmdb": {
+            "id": 820446,
+            "media_type": "movie",
+            "release_date": "2022-04-27"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "A Fistful of Dollars",
+          "tmdb": {
+            "id": 391,
+            "media_type": "movie",
+            "release_date": "1964-09-12"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv-store.series",
-      "heading": "TOP TV Shows on Apple TV Store in France on December 25, 2026",
+      "heading": "TOP TV Shows on Apple TV Store in France on December 26, 2026",
       "category": "tv shows",
       "platform": "Apple TV Store",
-      "date": "December 25, 2026",
+      "date": "December 26, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "MobLand",
+          "title": "Kaamelott",
           "tmdb": {
-            "id": 247718,
+            "id": 11466,
             "media_type": "tv",
-            "release_date": "2025-03-30"
+            "release_date": "2005-01-03"
           }
         },
         {
@@ -1933,33 +1933,24 @@
         },
         {
           "rank": 3,
-          "title": "Dune: Prophecy",
+          "title": "MobLand",
           "tmdb": {
-            "id": 90228,
+            "id": 247718,
             "media_type": "tv",
-            "release_date": "2024-11-17"
+            "release_date": "2025-03-30"
           }
         },
         {
           "rank": 4,
-          "title": "Reacher",
+          "title": "The Day of the Jackal",
           "tmdb": {
-            "id": 108978,
+            "id": 222766,
             "media_type": "tv",
-            "release_date": "2022-02-03"
+            "release_date": "2024-11-07"
           }
         },
         {
           "rank": 5,
-          "title": "Kaamelott",
-          "tmdb": {
-            "id": 11466,
-            "media_type": "tv",
-            "release_date": "2005-01-03"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Normal People",
           "tmdb": {
             "id": 89905,
@@ -1968,49 +1959,58 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Chicago Fire",
+          "rank": 6,
+          "title": "Dune: Prophecy",
           "tmdb": {
-            "id": 44006,
+            "id": 90228,
             "media_type": "tv",
-            "release_date": "2012-10-10"
+            "release_date": "2024-11-17"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "House of the Dragon",
+          "tmdb": {
+            "id": 94997,
+            "media_type": "tv",
+            "release_date": "2022-08-21"
           }
         },
         {
           "rank": 8,
-          "title": "Full House",
+          "title": "Gotham",
           "tmdb": {
-            "id": 4313,
+            "id": 60708,
             "media_type": "tv",
-            "release_date": "1987-09-22"
+            "release_date": "2014-09-22"
           }
         },
         {
           "rank": 9,
-          "title": "Succession",
+          "title": "The Act",
           "tmdb": {
-            "id": 76331,
+            "id": 82883,
             "media_type": "tv",
-            "release_date": "2018-06-03"
+            "release_date": "2019-03-20"
           }
         },
         {
           "rank": 10,
-          "title": "Kyle XY",
+          "title": "Supernatural",
           "tmdb": {
-            "id": 219,
+            "id": 1622,
             "media_type": "tv",
-            "release_date": "2006-06-26"
+            "release_date": "2005-09-13"
           }
         }
       ]
     },
     {
       "catalog_id": "google.movies",
-      "heading": "TOP Movies on Google in France on December 25, 2026",
+      "heading": "TOP Movies on Google in France on December 26, 2026",
       "category": "movies",
       "platform": "Google",
-      "date": "December 25, 2026",
+      "date": "December 26, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -2107,10 +2107,10 @@
     },
     {
       "catalog_id": "rakuten-tv.movies",
-      "heading": "TOP Movies on Rakuten TV in France on December 25, 2026",
+      "heading": "TOP Movies on Rakuten TV in France on December 26, 2026",
       "category": "movies",
       "platform": "Rakuten TV",
-      "date": "December 25, 2026",
+      "date": "December 26, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -2187,30 +2187,30 @@
         },
         {
           "rank": 9,
-          "title": "Dune: Part Two",
-          "tmdb": {
-            "id": 693134,
-            "media_type": "movie",
-            "release_date": "2024-02-27"
-          }
-        },
-        {
-          "rank": 10,
           "title": "Home Alone",
           "tmdb": {
             "id": 771,
             "media_type": "movie",
             "release_date": "1990-11-16"
           }
+        },
+        {
+          "rank": 10,
+          "title": "Dune: Part Two",
+          "tmdb": {
+            "id": 693134,
+            "media_type": "movie",
+            "release_date": "2024-02-27"
+          }
         }
       ]
     },
     {
       "catalog_id": "canal.overall",
-      "heading": "TOP Overall on Canal+ in France on December 25, 2026",
+      "heading": "TOP Overall on Canal+ in France on December 26, 2026",
       "category": "overall",
       "platform": "Canal+",
-      "date": "December 25, 2026",
+      "date": "December 26, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -2269,24 +2269,6 @@
         },
         {
           "rank": 7,
-          "title": "12 12 12",
-          "tmdb": {
-            "id": 254630,
-            "media_type": "tv",
-            "release_date": "2026-11-12"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Mortal Kombat II",
-          "tmdb": {
-            "id": 931285,
-            "media_type": "movie",
-            "release_date": "2026-05-06"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Golpes",
           "tmdb": {
             "id": 1447457,
@@ -2295,22 +2277,40 @@
           }
         },
         {
-          "rank": 10,
+          "rank": 8,
+          "title": "12 12 12",
+          "tmdb": {
+            "id": 254630,
+            "media_type": "tv",
+            "release_date": "2026-11-12"
+          }
+        },
+        {
+          "rank": 9,
           "title": "Nocturne",
           "tmdb": {
             "id": 292741,
             "media_type": "tv",
             "release_date": "2026-10-29"
           }
+        },
+        {
+          "rank": 10,
+          "title": "Mortal Kombat II",
+          "tmdb": {
+            "id": 931285,
+            "media_type": "movie",
+            "release_date": "2026-05-06"
+          }
         }
       ]
     },
     {
       "catalog_id": "canal.series",
-      "heading": "TOP TV Shows on Canal+ in France on December 25, 2026",
+      "heading": "TOP TV Shows on Canal+ in France on December 26, 2026",
       "category": "tv shows",
       "platform": "Canal+",
-      "date": "December 25, 2026",
+      "date": "December 26, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -2369,15 +2369,6 @@
         },
         {
           "rank": 7,
-          "title": "Marshals",
-          "tmdb": {
-            "id": 290856,
-            "media_type": "tv",
-            "release_date": "2026-03-01"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Stick",
           "tmdb": {
             "id": 248830,
@@ -2386,12 +2377,21 @@
           }
         },
         {
-          "rank": 9,
+          "rank": 8,
           "title": "The Gilded Age",
           "tmdb": {
             "id": 81723,
             "media_type": "tv",
             "release_date": "2022-01-24"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Marshals",
+          "tmdb": {
+            "id": 290856,
+            "media_type": "tv",
+            "release_date": "2026-03-01"
           }
         },
         {
@@ -2407,10 +2407,10 @@
     },
     {
       "catalog_id": "tf1.overall",
-      "heading": "TOP Overall on TF1 in France on December 25, 2026",
+      "heading": "TOP Overall on TF1 in France on December 26, 2026",
       "category": "overall",
       "platform": "TF1",
-      "date": "December 25, 2026",
+      "date": "December 26, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -2469,20 +2469,20 @@
         },
         {
           "rank": 7,
-          "title": "Condor",
-          "tmdb": {
-            "id": 71146,
-            "media_type": "tv",
-            "release_date": "2018-06-06"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Le Noël sans fin de la famille Berger",
           "tmdb": {
             "id": 1857264,
             "media_type": "movie",
             "release_date": "2025-12-24"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Condor",
+          "tmdb": {
+            "id": 71146,
+            "media_type": "tv",
+            "release_date": "2018-06-06"
           }
         },
         {
@@ -2507,10 +2507,10 @@
     },
     {
       "catalog_id": "tf1.movies",
-      "heading": "TOP Movies on TF1 in France on December 25, 2026",
+      "heading": "TOP Movies on TF1 in France on December 26, 2026",
       "category": "movies",
       "platform": "TF1",
-      "date": "December 25, 2026",
+      "date": "December 26, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -2551,11 +2551,11 @@
         },
         {
           "rank": 5,
-          "title": "Oppenheimer",
+          "title": "The Grinch",
           "tmdb": {
-            "id": 872585,
+            "id": 360920,
             "media_type": "movie",
-            "release_date": "2023-07-19"
+            "release_date": "2018-11-08"
           }
         },
         {
@@ -2596,21 +2596,21 @@
         },
         {
           "rank": 10,
-          "title": "Dirty Dancing",
+          "title": "Oppenheimer",
           "tmdb": {
-            "id": 88,
+            "id": 872585,
             "media_type": "movie",
-            "release_date": "1987-08-21"
+            "release_date": "2023-07-19"
           }
         }
       ]
     },
     {
       "catalog_id": "tf1.series",
-      "heading": "TOP TV Shows on TF1 in France on December 25, 2026",
+      "heading": "TOP TV Shows on TF1 in France on December 26, 2026",
       "category": "tv shows",
       "platform": "TF1",
-      "date": "December 25, 2026",
+      "date": "December 26, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -2707,10 +2707,10 @@
     },
     {
       "catalog_id": "tf1.reality-shows",
-      "heading": "TOP Reality Shows on TF1 in France on December 25, 2026",
+      "heading": "TOP Reality Shows on TF1 in France on December 26, 2026",
       "category": "reality shows",
       "platform": "TF1",
-      "date": "December 25, 2026",
+      "date": "December 26, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -2724,11 +2724,11 @@
         },
         {
           "rank": 2,
-          "title": "Miss France",
+          "title": "Les douze coups de Midi",
           "tmdb": {
-            "id": 204433,
+            "id": 205108,
             "media_type": "tv",
-            "release_date": "1986-12-31"
+            "release_date": "2010-06-28"
           }
         },
         {
@@ -2742,11 +2742,11 @@
         },
         {
           "rank": 4,
-          "title": "Les douze coups de Midi",
+          "title": "Miss France",
           "tmdb": {
-            "id": 205108,
+            "id": 204433,
             "media_type": "tv",
-            "release_date": "2010-06-28"
+            "release_date": "1986-12-31"
           }
         },
         {
@@ -2807,10 +2807,10 @@
     },
     {
       "catalog_id": "france-tv.overall",
-      "heading": "TOP Overall on france.tv in France on December 25, 2026",
+      "heading": "TOP Overall on france.tv in France on December 26, 2026",
       "category": "overall",
       "platform": "france.tv",
-      "date": "December 25, 2026",
+      "date": "December 26, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -2824,60 +2824,6 @@
         },
         {
           "rank": 2,
-          "title": "Prodiges",
-          "tmdb": {
-            "id": 114272,
-            "media_type": "tv",
-            "release_date": "2014-12-27"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Tom et Lola",
-          "tmdb": {
-            "id": 271084,
-            "media_type": "tv",
-            "release_date": "2024-10-01"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Swapped",
-          "tmdb": {
-            "id": 1007757,
-            "media_type": "movie",
-            "release_date": "2026-05-01"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Lucky Luke",
-          "tmdb": {
-            "id": 65392,
-            "media_type": "tv",
-            "release_date": "1984-10-20"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Mon petit doigt m'a dit...",
-          "tmdb": {
-            "id": 31329,
-            "media_type": "movie",
-            "release_date": "2005-04-13"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Permis de construire",
-          "tmdb": {
-            "id": 886563,
-            "media_type": "movie",
-            "release_date": "2021-11-15"
-          }
-        },
-        {
-          "rank": 8,
           "title": "The Good, the Bad and the Ugly",
           "tmdb": {
             "id": 429,
@@ -2886,7 +2832,7 @@
           }
         },
         {
-          "rank": 9,
+          "rank": 3,
           "title": "Tout le monde veut prendre sa place",
           "tmdb": {
             "id": 46272,
@@ -2895,22 +2841,76 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Death in Paradise",
+          "rank": 4,
+          "title": "N'oubliez pas les paroles!",
           "tmdb": {
-            "id": 41956,
+            "id": 219793,
             "media_type": "tv",
-            "release_date": "2011-10-25"
+            "release_date": "2007-12-15"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Le Père Noël aime les bêtises... et Bruno Guillon",
+          "tmdb": {
+            "id": 1882657,
+            "media_type": "movie",
+            "release_date": "2026-12-24"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Lucky Luke",
+          "tmdb": {
+            "id": 65392,
+            "media_type": "tv",
+            "release_date": "1984-10-20"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Swapped",
+          "tmdb": {
+            "id": 1007757,
+            "media_type": "movie",
+            "release_date": "2026-05-01"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "The Bridges of Madison County",
+          "tmdb": {
+            "id": 688,
+            "media_type": "movie",
+            "release_date": "1995-06-02"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Prodiges",
+          "tmdb": {
+            "id": 114272,
+            "media_type": "tv",
+            "release_date": "2014-12-27"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "C dans l'air",
+          "tmdb": {
+            "id": 76511,
+            "media_type": "tv",
+            "release_date": "2001-09-17"
           }
         }
       ]
     },
     {
       "catalog_id": "m6.overall",
-      "heading": "TOP Overall on M6+ in France on December 25, 2026",
+      "heading": "TOP Overall on M6+ in France on December 26, 2026",
       "category": "overall",
       "platform": "M6+",
-      "date": "December 25, 2026",
+      "date": "December 26, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -3003,10 +3003,10 @@
     },
     {
       "catalog_id": "m6.movies",
-      "heading": "TOP Movies on M6+ in France on December 25, 2026",
+      "heading": "TOP Movies on M6+ in France on December 26, 2026",
       "category": "movies",
       "platform": "M6+",
-      "date": "December 25, 2026",
+      "date": "December 26, 2026",
       "title_count": 9,
       "entries": [
         {
@@ -3094,10 +3094,10 @@
     },
     {
       "catalog_id": "m6.series",
-      "heading": "TOP TV Shows on M6+ in France on December 25, 2026",
+      "heading": "TOP TV Shows on M6+ in France on December 26, 2026",
       "category": "tv shows",
       "platform": "M6+",
-      "date": "December 25, 2026",
+      "date": "December 26, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -3194,10 +3194,10 @@
     },
     {
       "catalog_id": "m6.documentaries",
-      "heading": "TOP Documentaries on M6+ in France on December 25, 2026",
+      "heading": "TOP Documentaries on M6+ in France on December 26, 2026",
       "category": "documentaries",
       "platform": "M6+",
-      "date": "December 25, 2026",
+      "date": "December 26, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -3294,10 +3294,10 @@
     },
     {
       "catalog_id": "m6.reality-shows",
-      "heading": "TOP Reality Shows on M6+ in France on December 25, 2026",
+      "heading": "TOP Reality Shows on M6+ in France on December 26, 2026",
       "category": "reality shows",
       "platform": "M6+",
-      "date": "December 25, 2026",
+      "date": "December 26, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -3390,10 +3390,10 @@
     },
     {
       "catalog_id": "m6.entertainment-shows",
-      "heading": "TOP Entertainment Shows on M6+ in France on December 25, 2026",
+      "heading": "TOP Entertainment Shows on M6+ in France on December 26, 2026",
       "category": "entertainment shows",
       "platform": "M6+",
-      "date": "December 25, 2026",
+      "date": "December 26, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -3490,10 +3490,10 @@
     },
     {
       "catalog_id": "mgm.overall",
-      "heading": "TOP Overall (from Amazon Channels) on MGM in France on December 25, 2026",
+      "heading": "TOP Overall (from Amazon Channels) on MGM in France on December 26, 2026",
       "category": "overall",
       "platform": "MGM",
-      "date": "December 25, 2026",
+      "date": "December 26, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -3525,11 +3525,11 @@
         },
         {
           "rank": 4,
-          "title": "Stargate SG-1",
+          "title": "Stargate Universe",
           "tmdb": {
-            "id": 4629,
+            "id": 5148,
             "media_type": "tv",
-            "release_date": "1997-07-27"
+            "release_date": "2009-10-02"
           }
         },
         {
@@ -3543,33 +3543,15 @@
         },
         {
           "rank": 6,
-          "title": "Stargate Universe",
+          "title": "Stargate SG-1",
           "tmdb": {
-            "id": 5148,
+            "id": 4629,
             "media_type": "tv",
-            "release_date": "2009-10-02"
+            "release_date": "1997-07-27"
           }
         },
         {
           "rank": 7,
-          "title": "Teen Wolf: The Movie",
-          "tmdb": {
-            "id": 877703,
-            "media_type": "movie",
-            "release_date": "2023-01-18"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Over the Top",
-          "tmdb": {
-            "id": 1825,
-            "media_type": "movie",
-            "release_date": "1987-02-13"
-          }
-        },
-        {
-          "rank": 9,
           "title": "The Silence of the Lambs",
           "tmdb": {
             "id": 274,
@@ -3578,53 +3560,53 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Condor",
+          "rank": 8,
+          "title": "Hercules",
           "tmdb": {
-            "id": 71146,
+            "id": 2567,
             "media_type": "tv",
-            "release_date": "2018-06-06"
+            "release_date": "1998-08-31"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Over the Top",
+          "tmdb": {
+            "id": 1825,
+            "media_type": "movie",
+            "release_date": "1987-02-13"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Teen Wolf: The Movie",
+          "tmdb": {
+            "id": 877703,
+            "media_type": "movie",
+            "release_date": "2023-01-18"
           }
         }
       ]
     },
     {
       "catalog_id": "amazon-channels.overall",
-      "heading": "TOP Overall (from Amazon Channels) on Amazon Channels in France on December 25, 2026",
+      "heading": "TOP Overall (from Amazon Channels) on Amazon Channels in France on December 26, 2026",
       "category": "overall",
       "platform": "Amazon Channels",
-      "date": "December 25, 2026",
+      "date": "December 26, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Frenchie Shore",
+          "title": "Harry Potter",
           "tmdb": {
-            "id": 239334,
+            "id": 224377,
             "media_type": "tv",
-            "release_date": "2023-11-12"
+            "release_date": "2026-12-25"
           }
         },
         {
           "rank": 2,
-          "title": "Tulsa King",
-          "tmdb": {
-            "id": 153312,
-            "media_type": "tv",
-            "release_date": "2022-11-13"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "The Gilded Age",
-          "tmdb": {
-            "id": 81723,
-            "media_type": "tv",
-            "release_date": "2022-01-24"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Frisco King",
           "tmdb": {
             "id": 296244,
@@ -3633,16 +3615,7 @@
           }
         },
         {
-          "rank": 5,
-          "title": "The Madison",
-          "tmdb": {
-            "id": 225891,
-            "media_type": "tv",
-            "release_date": "2026-03-14"
-          }
-        },
-        {
-          "rank": 6,
+          "rank": 3,
           "title": "P-Valley",
           "tmdb": {
             "id": 87017,
@@ -3651,116 +3624,25 @@
           }
         },
         {
-          "rank": 7,
-          "title": "The Institute",
-          "tmdb": {
-            "id": 253372,
-            "media_type": "tv",
-            "release_date": "2025-07-13"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Nocturne",
-          "tmdb": {
-            "id": 292741,
-            "media_type": "tv",
-            "release_date": "2026-10-29"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "The Apothecary Diaries",
-          "tmdb": {
-            "id": 220542,
-            "media_type": "tv",
-            "release_date": "2023-10-22"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "12 12 12",
-          "tmdb": {
-            "id": 254630,
-            "media_type": "tv",
-            "release_date": "2026-11-12"
-          }
-        }
-      ]
-    },
-    {
-      "catalog_id": "crunchyroll.overall",
-      "heading": "TOP Overall (from Amazon Channels) on Crunchyroll in France on December 25, 2026",
-      "category": "overall",
-      "platform": "Crunchyroll",
-      "date": "December 25, 2026",
-      "title_count": 10,
-      "entries": [
-        {
-          "rank": 1,
-          "title": "The Apothecary Diaries",
-          "tmdb": {
-            "id": 220542,
-            "media_type": "tv",
-            "release_date": "2023-10-22"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "A Returner's Magic Should Be Special",
-          "tmdb": {
-            "id": 230050,
-            "media_type": "tv",
-            "release_date": "2023-10-08"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Black Clover",
-          "tmdb": {
-            "id": 73223,
-            "media_type": "tv",
-            "release_date": "2017-10-03"
-          }
-        },
-        {
           "rank": 4,
-          "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+          "title": "Tulsa King",
           "tmdb": {
-            "id": 313346,
+            "id": 153312,
             "media_type": "tv",
-            "release_date": "2026-10-07"
+            "release_date": "2022-11-13"
           }
         },
         {
           "rank": 5,
-          "title": "The World's Strongest Witch",
+          "title": "Frenchie Shore",
           "tmdb": {
-            "id": 321518,
+            "id": 239334,
             "media_type": "tv",
-            "release_date": "2026-10-07"
+            "release_date": "2023-11-12"
           }
         },
         {
           "rank": 6,
-          "title": "Firefly Wedding",
-          "tmdb": {
-            "id": 320909,
-            "media_type": "tv",
-            "release_date": "2026-10-09"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Solo Leveling",
-          "tmdb": {
-            "id": 127532,
-            "media_type": "tv",
-            "release_date": "2024-01-07"
-          }
-        },
-        {
-          "rank": 8,
           "title": "The Exiled Heavy Knight Knows How to Game the System",
           "tmdb": {
             "id": 270603,
@@ -3769,7 +3651,98 @@
           }
         },
         {
+          "rank": 7,
+          "title": "The Gilded Age",
+          "tmdb": {
+            "id": 81723,
+            "media_type": "tv",
+            "release_date": "2022-01-24"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "The Madison",
+          "tmdb": {
+            "id": 225891,
+            "media_type": "tv",
+            "release_date": "2026-03-14"
+          }
+        },
+        {
           "rank": 9,
+          "title": "Yellowjackets",
+          "tmdb": {
+            "id": 117488,
+            "media_type": "tv",
+            "release_date": "2021-11-14"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Fightland",
+          "tmdb": {
+            "id": 8840,
+            "media_type": "tv",
+            "release_date": "2026-07-31"
+          }
+        }
+      ]
+    },
+    {
+      "catalog_id": "crunchyroll.overall",
+      "heading": "TOP Overall (from Amazon Channels) on Crunchyroll in France on December 26, 2026",
+      "category": "overall",
+      "platform": "Crunchyroll",
+      "date": "December 26, 2026",
+      "title_count": 10,
+      "entries": [
+        {
+          "rank": 1,
+          "title": "The Exiled Heavy Knight Knows How to Game the System",
+          "tmdb": {
+            "id": 270603,
+            "media_type": "tv",
+            "release_date": "2026-07-03"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "Firefly Wedding",
+          "tmdb": {
+            "id": 320909,
+            "media_type": "tv",
+            "release_date": "2026-10-09"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "The Apothecary Diaries",
+          "tmdb": {
+            "id": 220542,
+            "media_type": "tv",
+            "release_date": "2023-10-22"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Black Clover",
+          "tmdb": {
+            "id": 73223,
+            "media_type": "tv",
+            "release_date": "2017-10-03"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Solo Leveling",
+          "tmdb": {
+            "id": 127532,
+            "media_type": "tv",
+            "release_date": "2024-01-07"
+          }
+        },
+        {
+          "rank": 6,
           "title": "Overgeared",
           "tmdb": {
             "id": 324502,
@@ -3778,22 +3751,49 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!",
+          "rank": 7,
+          "title": "The Iceblade Sorcerer Shall Rule the World",
           "tmdb": {
-            "id": 313068,
+            "id": 200777,
             "media_type": "tv",
-            "release_date": "2026-10-05"
+            "release_date": "2023-01-06"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "The Ogre's Bride",
+          "tmdb": {
+            "id": 293489,
+            "media_type": "tv",
+            "release_date": "2026-07-05"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+          "tmdb": {
+            "id": 313346,
+            "media_type": "tv",
+            "release_date": "2026-10-07"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "A Returner's Magic Should Be Special",
+          "tmdb": {
+            "id": 230050,
+            "media_type": "tv",
+            "release_date": "2023-10-08"
           }
         }
       ]
     },
     {
       "catalog_id": "mubi.overall",
-      "heading": "TOP Overall (from Amazon Channels) on MUBI in France on December 25, 2026",
+      "heading": "TOP Overall (from Amazon Channels) on MUBI in France on December 26, 2026",
       "category": "overall",
       "platform": "MUBI",
-      "date": "December 25, 2026",
+      "date": "December 26, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -3807,24 +3807,6 @@
         },
         {
           "rank": 2,
-          "title": "La mesías",
-          "tmdb": {
-            "id": 201420,
-            "media_type": "tv",
-            "release_date": "2023-10-11"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "A Bronx Tale",
-          "tmdb": {
-            "id": 1607,
-            "media_type": "movie",
-            "release_date": "1993-10-01"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Billy Elliot",
           "tmdb": {
             "id": 71,
@@ -3833,34 +3815,7 @@
           }
         },
         {
-          "rank": 5,
-          "title": "The Hunt",
-          "tmdb": {
-            "id": 514847,
-            "media_type": "movie",
-            "release_date": "2020-03-11"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Carlito's Way",
-          "tmdb": {
-            "id": 6075,
-            "media_type": "movie",
-            "release_date": "1993-11-10"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Teenage Sex and Death at Camp Miasma",
-          "tmdb": {
-            "id": 1240889,
-            "media_type": "movie",
-            "release_date": "2026-08-06"
-          }
-        },
-        {
-          "rank": 8,
+          "rank": 3,
           "title": "The Thing",
           "tmdb": {
             "id": 1091,
@@ -3869,31 +3824,76 @@
           }
         },
         {
-          "rank": 9,
-          "title": "The Non-Actor",
+          "rank": 4,
+          "title": "A Bronx Tale",
           "tmdb": {
-            "id": 1396608,
+            "id": 1607,
             "media_type": "movie",
-            "release_date": "2025-02-02"
+            "release_date": "1993-10-01"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Teenage Sex and Death at Camp Miasma",
+          "tmdb": {
+            "id": 1240889,
+            "media_type": "movie",
+            "release_date": "2026-08-06"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "La mesías",
+          "tmdb": {
+            "id": 201420,
+            "media_type": "tv",
+            "release_date": "2023-10-11"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Aftersun",
+          "tmdb": {
+            "id": 965150,
+            "media_type": "movie",
+            "release_date": "2022-10-21"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Blossoms Shanghai",
+          "tmdb": {
+            "id": 106841,
+            "media_type": "tv",
+            "release_date": "2023-12-27"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Lady Bird",
+          "tmdb": {
+            "id": 391713,
+            "media_type": "movie",
+            "release_date": "2017-09-01"
           }
         },
         {
           "rank": 10,
-          "title": "The Fall",
+          "title": "The Lighthouse",
           "tmdb": {
-            "id": 49010,
-            "media_type": "tv",
-            "release_date": "2013-05-12"
+            "id": 503919,
+            "media_type": "movie",
+            "release_date": "2019-10-18"
           }
         }
       ]
     },
     {
       "catalog_id": "lionsgate.overall",
-      "heading": "TOP Overall (from Amazon Channels) on Lionsgate+ in France on December 25, 2026",
+      "heading": "TOP Overall (from Amazon Channels) on Lionsgate+ in France on December 26, 2026",
       "category": "overall",
       "platform": "Lionsgate+",
-      "date": "December 25, 2026",
+      "date": "December 26, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -3952,6 +3952,15 @@
         },
         {
           "rank": 7,
+          "title": "Power Book IV: Force",
+          "tmdb": {
+            "id": 119845,
+            "media_type": "tv",
+            "release_date": "2022-02-06"
+          }
+        },
+        {
+          "rank": 8,
           "title": "The Gates",
           "tmdb": {
             "id": 32552,
@@ -3960,53 +3969,35 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Dirty Dancing",
+          "rank": 9,
+          "title": "War",
           "tmdb": {
-            "id": 88,
-            "media_type": "movie",
-            "release_date": "1987-08-21"
+            "id": 298852,
+            "media_type": "tv",
+            "release_date": "2026-10-02"
           }
         },
         {
-          "rank": 9,
+          "rank": 10,
           "title": "Never Back Down",
           "tmdb": {
             "id": 8456,
             "media_type": "movie",
             "release_date": "2008-03-04"
           }
-        },
-        {
-          "rank": 10,
-          "title": "The Girl Next Door",
-          "tmdb": {
-            "id": 10591,
-            "media_type": "movie",
-            "release_date": "2004-04-09"
-          }
         }
       ]
     },
     {
       "catalog_id": "ocs.overall",
-      "heading": "TOP Overall (from Amazon Channels) on OCS in France on December 25, 2026",
+      "heading": "TOP Overall (from Amazon Channels) on OCS in France on December 26, 2026",
       "category": "overall",
       "platform": "OCS",
-      "date": "December 25, 2026",
+      "date": "December 26, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Recap",
-          "tmdb": {
-            "id": 306567,
-            "media_type": "tv",
-            "release_date": null
-          }
-        },
-        {
-          "rank": 2,
           "title": "Le Flambeau, les aventuriers de Chupacabra",
           "tmdb": {
             "id": 202772,
@@ -4015,7 +4006,7 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 2,
           "title": "Santa Claus Is a Stinker",
           "tmdb": {
             "id": 14645,
@@ -4024,7 +4015,25 @@
           }
         },
         {
+          "rank": 3,
+          "title": "Recap",
+          "tmdb": {
+            "id": 306567,
+            "media_type": "tv",
+            "release_date": null
+          }
+        },
+        {
           "rank": 4,
+          "title": "Heartbreak Ridge",
+          "tmdb": {
+            "id": 10015,
+            "media_type": "movie",
+            "release_date": "1986-12-05"
+          }
+        },
+        {
+          "rank": 5,
           "title": "The Walking Dead: Dead City",
           "tmdb": {
             "id": 194583,
@@ -4033,21 +4042,12 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 6,
           "title": "Sur la route de papa",
           "tmdb": {
             "id": 1389410,
             "media_type": "movie",
             "release_date": "2025-06-18"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Shutter Island",
-          "tmdb": {
-            "id": 11324,
-            "media_type": "movie",
-            "release_date": "2010-02-14"
           }
         },
         {
@@ -4061,39 +4061,39 @@
         },
         {
           "rank": 8,
-          "title": "Neuilly Yo Mama!",
+          "title": "100 Million!",
           "tmdb": {
-            "id": 26691,
+            "id": 1309410,
             "media_type": "movie",
-            "release_date": "2009-08-12"
+            "release_date": "2025-03-26"
           }
         },
         {
           "rank": 9,
-          "title": "The Stronghold",
-          "tmdb": {
-            "id": 637534,
-            "media_type": "movie",
-            "release_date": "2021-08-18"
-          }
-        },
-        {
-          "rank": 10,
           "title": "Spartacus: House of Ashur",
           "tmdb": {
             "id": 240459,
             "media_type": "tv",
             "release_date": "2025-12-05"
           }
+        },
+        {
+          "rank": 10,
+          "title": "Neuilly Yo Mama!",
+          "tmdb": {
+            "id": 26691,
+            "media_type": "movie",
+            "release_date": "2009-08-12"
+          }
         }
       ]
     },
     {
       "catalog_id": "universal.overall",
-      "heading": "TOP Overall (from Amazon Channels) on Universal+ in France on December 25, 2026",
+      "heading": "TOP Overall (from Amazon Channels) on Universal+ in France on December 26, 2026",
       "category": "overall",
       "platform": "Universal+",
-      "date": "December 25, 2026",
+      "date": "December 26, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -4125,11 +4125,11 @@
         },
         {
           "rank": 4,
-          "title": "Wild Cards",
+          "title": "The Equalizer",
           "tmdb": {
-            "id": 240932,
+            "id": 4297,
             "media_type": "tv",
-            "release_date": "2024-01-10"
+            "release_date": "1985-09-18"
           }
         },
         {
@@ -4143,11 +4143,11 @@
         },
         {
           "rank": 6,
-          "title": "The Chronicles of Riddick",
+          "title": "Wild Cards",
           "tmdb": {
-            "id": 2789,
-            "media_type": "movie",
-            "release_date": "2004-06-11"
+            "id": 240932,
+            "media_type": "tv",
+            "release_date": "2024-01-10"
           }
         },
         {
@@ -4161,11 +4161,11 @@
         },
         {
           "rank": 8,
-          "title": "The Triangle",
+          "title": "The Chronicles of Riddick",
           "tmdb": {
-            "id": 9026,
-            "media_type": "tv",
-            "release_date": "2005-12-05"
+            "id": 2789,
+            "media_type": "movie",
+            "release_date": "2004-06-11"
           }
         },
         {
@@ -4179,11 +4179,11 @@
         },
         {
           "rank": 10,
-          "title": "Midnight, Texas",
+          "title": "The Core",
           "tmdb": {
-            "id": 67861,
-            "media_type": "tv",
-            "release_date": "2017-07-24"
+            "id": 9341,
+            "media_type": "movie",
+            "release_date": "2003-03-28"
           }
         }
       ]
